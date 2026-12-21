@@ -6,7 +6,8 @@ accelerators, pre-seed & seed VCs, venture studios, fellowships, angel syndicate
 prizes, and crowdfunding.
 
 Biopunk is a **resource, not a fund.** The investing happens at
-[haus.fund](https://haus.fund). The broader ecosystem lives at
+[haus.fund](https://haus.fund). The ecosystem hub is
+[biopunk.community](https://biopunk.community), and the wider house is
 [biopunk.house](https://biopunk.house).
 
 ## What is here
@@ -15,11 +16,14 @@ A fast, framework-free static site. Everything is plain HTML, CSS and JS, with n
 
 ```
 index.html          Landing page + the interactive Capital Map
+favicon.svg          Tab icon
 assets/styles.css    Styles (dark / neon-green / punk-pink brand)
 assets/data.js       THE DATA — the directory of funding sources (edit this to contribute)
 assets/app.js        Rendering, search, filtering, sorting, submit-form logic
+assets/og.png        Social preview image (Open Graph and Twitter)
 netlify.toml         Netlify config (www→apex redirect, headers, no-cache for data.js)
 _redirects           www→apex redirect
+LICENSE              MIT
 ```
 
 ## The data model
@@ -90,6 +94,10 @@ python3 -m http.server 8099    # then open http://127.0.0.1:8099
 Push to `main`. Netlify serves the repo root verbatim, and the map stays current because
 `assets/data.js` carries a no-cache header. `DEPLOYMENT.md` covers the domain, the caching
 rules and the form setup.
+
+## License
+
+[MIT](LICENSE). Copyright 2026 Elliot Roth.
 
 ---
 &copy; 2026 Biopunk · Building the map of the earliest capital for biotech.

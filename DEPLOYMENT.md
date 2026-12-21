@@ -43,8 +43,9 @@ Set in `netlify.toml`:
 - `assets/data.js` → `max-age=0, must-revalidate` (the map must always be current)
 - `*.html` → `max-age=0, must-revalidate`
 - other `/assets/*` → short cache with revalidation
-- Security headers apply site-wide: `X-Frame-Options`, `X-Content-Type-Options`,
-  `Referrer-Policy` and `Permissions-Policy`.
+- Security headers apply site-wide: `X-Frame-Options: DENY`,
+  `X-Content-Type-Options: nosniff`, `Referrer-Policy: strict-origin-when-cross-origin`,
+  and `Permissions-Policy: camera=(), microphone=(), geolocation=()`.
 
 ## Post-deploy checklist
 
