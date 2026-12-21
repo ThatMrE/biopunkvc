@@ -15,7 +15,7 @@
   --violet:        #B388FF;
   --text:          #FFFFFF;
   --muted:         #B0B0B0;
-  --muted-2:       #7C7C7C;
+  --muted-2:       #8A8A8A;
   --radius:        10px;
   --radius-sm:     6px;
   --maxw:          1240px;
@@ -314,7 +314,7 @@ section { padding: 70px 0; }
 
 footer { border-top: 1px solid var(--line); padding: 44px 0; color: var(--muted-2); font-size: 14px; }
 .footer-inner { display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap; }
-.footer-links { display: flex; gap: 20px; }
+.footer-links { display: flex; flex-wrap: wrap; gap: 12px 20px; max-width: 100%; }
 .footer-links a { color: var(--muted); }
 .footer-links a:hover { color: var(--green); text-shadow: none; }
 
