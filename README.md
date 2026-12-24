@@ -38,19 +38,24 @@ Every funding source in `assets/data.js` is one object:
   capital:"Mixed",                      // Non-dilutive | Equity | Convertible/SAFE | Mixed
   stage:  "Pre-seed–Seed",              // Idea | Pre-seed | Pre-seed–Seed | Seed
   amount: "$250K–$525K",                // check / grant size (free text)
-  geo:    "US (SF, NY)",                // geography
+  geo:    "US (SF, NY)",                // who can apply (free text)
+  region: "North America",              // Global | North America | Europe | Asia-Pacific | Latin America | Middle East | Africa
   focus:  "All biotech / deep-tech bio",
   url:    "https://indiebio.co",
   hq:     "San Francisco / New York (SOSV)",
   blurb:  "One sentence on what/whom they fund at the earliest stage.",
   call:   "Rolling",                    // Rolling | Cohorts | Recurring | Closed
-  sector: "Therapeutics"                // theme (auto-classified in build.js from focus/name/blurb)
+  sector: "Therapeutics"                // theme, see the sector list below
 }
 ```
 
-**Categories (`type`):** Accelerator · Pre-seed/Seed VC · Corporate VC · Venture Studio ·
-Government Grant · Philanthropic Grant · Fellowship · Angel/Syndicate ·
-Prize/Competition · Crowdfunding.
+**Categories (`type`):** Accelerator · Incubator/Lab Space · Pre-seed/Seed VC · Corporate VC ·
+Venture Studio · University/Gap Fund · Government Grant · Philanthropic Grant · Fellowship ·
+Angel/Syndicate · Prize/Competition · Crowdfunding · DeSci/DAO.
+
+**Region (`region`):** one of seven values. Use `Global` when the source accepts applicants
+from more than one region. The free-text `geo` field holds the detail, for example
+`US (Massachusetts)`.
 
 **Sectors (`sector`):** Therapeutics · Oncology & Immunology · Neuroscience · Rare & Genetic
 Disease · Longevity & Aging · Global & Infectious Health · Diagnostics & Devices · Genomics ·
@@ -58,8 +63,9 @@ Platforms & Tools · Digital & Data / TechBio · Synbio & Biomanufacturing · Ag
 Climate & Industrial Bio · Cross-cutting / All Biotech. Sector is a soft theme tag that comes
 from each entry's focus text, so you can slice the map by area. Category and Sector are
 separate axes: a "Pre-seed/Seed VC" can also be "Agtech & Food". The filter bar keeps
-Category and Sector visible and puts capital, stage, status and sort behind a "More filters"
-disclosure. Active filters appear as removable pills.
+Category and Sector visible and puts region, capital, stage, status and sort behind a
+"More filters" disclosure. Active filters appear as removable pills. The grid shows 60 cards
+at a time and a "Show more" button loads the next 60.
 
 **Application status (`call`):** `Rolling` (apply anytime) · `Cohorts` (batch intake) ·
 `Recurring` (cyclical call/RFA) · `Closed` (dormant). Each card shows this state and the

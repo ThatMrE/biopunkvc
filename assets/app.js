@@ -10,10 +10,15 @@
   var SOURCES = Array.isArray(MAP.sources) ? MAP.sources.slice() : [];
 
   var TYPES = [
-    "Accelerator", "Pre-seed/Seed VC", "Corporate VC", "Venture Studio",
-    "Government Grant", "Philanthropic Grant", "Fellowship", "Angel/Syndicate",
-    "Prize/Competition", "Crowdfunding"
+    "Accelerator", "Incubator/Lab Space", "Pre-seed/Seed VC", "Corporate VC", "Venture Studio",
+    "University/Gap Fund", "Government Grant", "Philanthropic Grant", "Fellowship",
+    "Angel/Syndicate", "Prize/Competition", "Crowdfunding", "DeSci/DAO"
   ];
+  var REGIONS = [
+    "Global", "North America", "Europe", "Asia-Pacific", "Latin America",
+    "Middle East", "Africa"
+  ];
+  var PAGE = 60; // cards rendered per "Show more" step
   var SECTORS = [
     "Therapeutics", "Oncology & Immunology", "Neuroscience", "Rare & Genetic Disease",
     "Longevity & Aging", "Global & Infectious Health", "Diagnostics & Devices",
@@ -27,9 +32,10 @@
   var CALLS = ["Rolling", "Cohorts", "Recurring", "Closed"];
 
   // ---- State ----
-  var state = { q: "", type: "", sector: "", capital: "", stage: "", call: "", openOnly: false, sort: "type" };
+  var state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", openOnly: false, sort: "type" };
+  var shown = PAGE;
   // which state keys are "advanced" (live in the collapsible panel)
-  var ADVANCED = ["capital", "stage", "call", "openOnly"];
+  var ADVANCED = ["region", "capital", "stage", "call", "openOnly"];
 
   // ---- Helpers ----
   function esc(s) {
@@ -56,12 +62,13 @@
   function matches(item) {
     if (state.type && item.type !== state.type) return false;
     if (state.sector && item.sector !== state.sector) return false;
+    if (state.region && item.region !== state.region) return false;
     if (state.capital && item.capital !== state.capital) return false;
     if (state.stage && item.stage !== state.stage) return false;
     if (state.call && item.call !== state.call) return false;
     if (state.openOnly && item.call === "Closed") return false;
     if (state.q) {
-      var hay = (item.name + " " + item.focus + " " + item.sector + " " + item.geo + " " +
+      var hay = (item.name + " " + item.focus + " " + item.sector + " " + item.geo + " " + (item.region || "") + " " +
                  item.hq + " " + item.blurb + " " + item.type + " " + item.capital + " " + item.stage).toLowerCase();
       var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
       for (var i = 0; i < terms.length; i++) { if (hay.indexOf(terms[i]) === -1) return false; }
@@ -122,6 +129,7 @@
     { key: "q",        label: "Search",   get: function () { return state.q ? '“' + state.q + '”' : ""; }, clear: function () { state.q = ""; var s = $("#search"); if (s) s.value = ""; } },
     { key: "type",     label: "Category", get: function () { return state.type; },    clear: function () { state.type = ""; sync("#f-type"); } },
     { key: "sector",   label: "Sector",   get: function () { return state.sector; },  clear: function () { state.sector = ""; sync("#f-sector"); } },
+    { key: "region",   label: "Region",   get: function () { return state.region; },  clear: function () { state.region = ""; sync("#f-region"); } },
     { key: "capital",  label: "Capital",  get: function () { return state.capital; }, clear: function () { state.capital = ""; sync("#f-capital"); } },
     { key: "stage",    label: "Stage",    get: function () { return state.stage; },   clear: function () { state.stage = ""; sync("#f-stage"); } },
     { key: "call",     label: "Status",   get: function () { return state.call; },    clear: function () { state.call = ""; sync("#f-status"); } },
@@ -155,12 +163,24 @@
   function render() {
     var list = SOURCES.filter(matches).sort(sortItems);
     countEl.innerHTML = '<b>' + list.length + '</b> of ' + SOURCES.length + ' sources';
-    gridEl.innerHTML = list.length
-      ? list.map(cardHTML).join("")
-      : '<div class="empty"><h3>No matches</h3><p>Try clearing a filter or broadening your search.</p></div>';
+    if (!list.length) {
+      gridEl.innerHTML = '<div class="empty"><h3>No matches</h3><p>Try clearing a filter or broadening your search.</p></div>';
+      return;
+    }
+    // Render in pages: a thousand cards at once makes every keystroke slow.
+    var html = list.slice(0, shown).map(cardHTML).join("");
+    var left = list.length - shown;
+    if (left > 0) {
+      html += '<div class="more-wrap"><button type="button" class="show-more" id="show-more">Show ' +
+        Math.min(PAGE, left) + ' more <span class="show-more-left">' + left + ' not shown</span></button></div>';
+    }
+    gridEl.innerHTML = html;
+    var btn = $("#show-more");
+    if (btn) btn.addEventListener("click", function () { shown += PAGE; render(); });
   }
 
-  function update() { renderPills(); render(); }
+  // A filter change starts again from the first page. "Show more" does not.
+  function update() { shown = PAGE; renderPills(); render(); }
 
   // ---- Selects ----
   function fillSelect(sel, values, allLabel, labelFn) {
@@ -175,9 +195,9 @@
   }
 
   function clearAll() {
-    state = { q: "", type: "", sector: "", capital: "", stage: "", call: "", openOnly: false, sort: state.sort };
+    state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", openOnly: false, sort: state.sort };
     ["#search"].forEach(function (s) { var e = $(s); if (e) e.value = ""; });
-    ["#f-type", "#f-sector", "#f-capital", "#f-stage", "#f-status"].forEach(sync);
+    ["#f-type", "#f-sector", "#f-region", "#f-capital", "#f-stage", "#f-status"].forEach(sync);
     var oo = $("#open-only"); if (oo) oo.checked = false;
     update();
   }
@@ -237,18 +257,27 @@
 
     var typeSel = $("#f-type");     if (typeSel) { typeSel.dataset.field = "type";    fillSelect(typeSel, TYPES, "All categories"); }
     var secSel  = $("#f-sector");   if (secSel)  { secSel.dataset.field = "sector";   fillSelect(secSel, SECTORS, "All sectors"); }
+    var regSel  = $("#f-region");   if (regSel)  { regSel.dataset.field = "region";   fillSelect(regSel, REGIONS, "Any region"); }
     var capSel  = $("#f-capital");  if (capSel)  { capSel.dataset.field = "capital";  fillSelect(capSel, CAPITALS, "Any capital type"); }
     var stgSel  = $("#f-stage");    if (stgSel)  { stgSel.dataset.field = "stage";    fillSelect(stgSel, STAGES, "Any stage"); }
     var calSel  = $("#f-status");   if (calSel)  { calSel.dataset.field = "call";     fillSelect(calSel, CALLS, "Any status", callLabel); }
 
     var s = $("#search");
-    if (s) s.addEventListener("input", function () { state.q = s.value.trim(); update(); });
+    if (s) {
+      s.placeholder = "Search " + SOURCES.length + " sources — name, focus, geography…";
+      var t = null;
+      s.addEventListener("input", function () {
+        clearTimeout(t);
+        t = setTimeout(function () { state.q = s.value.trim(); update(); }, 120);
+      });
+    }
     if (typeSel) typeSel.addEventListener("change", function () { state.type = typeSel.value; update(); });
     if (secSel)  secSel.addEventListener("change", function () { state.sector = secSel.value; update(); });
+    if (regSel)  regSel.addEventListener("change", function () { state.region = regSel.value; update(); });
     if (capSel)  capSel.addEventListener("change", function () { state.capital = capSel.value; update(); });
     if (stgSel)  stgSel.addEventListener("change", function () { state.stage = stgSel.value; update(); });
     if (calSel)  calSel.addEventListener("change", function () { state.call = calSel.value; update(); });
-    var sortSel = $("#f-sort"); if (sortSel) sortSel.addEventListener("change", function () { state.sort = sortSel.value; render(); });
+    var sortSel = $("#f-sort"); if (sortSel) sortSel.addEventListener("change", function () { state.sort = sortSel.value; shown = PAGE; render(); });
     var openOnly = $("#open-only"); if (openOnly) openOnly.addEventListener("change", function () { state.openOnly = openOnly.checked; update(); });
     var clr = $("#clear"); if (clr) clr.addEventListener("click", clearAll);
 

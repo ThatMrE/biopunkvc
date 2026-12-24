@@ -196,6 +196,10 @@ section { padding: 70px 0; }
   align-items: center; justify-content: center; padding: 0 5px; font-family: var(--ff-head);
 }
 .more-panel { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
+/* display:flex above would otherwise win over the hidden attribute and keep the panel open */
+.more-panel[hidden] { display: none; }
+/* On a phone the filter bar is too tall to pin: it would cover the results. */
+@media (max-width: 780px) { .controls { position: static; } }
 
 .active-pills { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 14px; }
 .pill {
@@ -260,6 +264,9 @@ section { padding: 70px 0; }
 .card[data-type="Angel/Syndicate"]    { border-left: 3px solid #FF8FB1; }
 .card[data-type="Prize/Competition"]  { border-left: 3px solid #FFD166; }
 .card[data-type="Crowdfunding"]       { border-left: 3px solid #9BE7FF; }
+.card[data-type="University/Gap Fund"]{ border-left: 3px solid #F4A261; }
+.card[data-type="Incubator/Lab Space"]{ border-left: 3px solid #C3F584; }
+.card[data-type="DeSci/DAO"]          { border-left: 3px solid #E39BFF; }
 
 .badge-type[data-type="Accelerator"]        { background: rgba(0,255,136,.15); color: var(--green); }
 .badge-type[data-type="Pre-seed/Seed VC"]   { background: rgba(255,51,102,.15); color: #ff6b8f; }
@@ -271,7 +278,14 @@ section { padding: 70px 0; }
 .badge-type[data-type="Angel/Syndicate"]    { background: rgba(255,143,177,.15); color: #FF8FB1; }
 .badge-type[data-type="Prize/Competition"]  { background: rgba(255,209,102,.14); color: #FFD166; }
 .badge-type[data-type="Crowdfunding"]       { background: rgba(155,231,255,.14); color: #9BE7FF; }
+.badge-type[data-type="University/Gap Fund"]{ background: rgba(244,162,97,.15); color: #F4A261; }
+.badge-type[data-type="Incubator/Lab Space"]{ background: rgba(195,245,132,.13); color: #C3F584; }
+.badge-type[data-type="DeSci/DAO"]          { background: rgba(227,155,255,.14); color: #E39BFF; }
 
+.more-wrap { grid-column: 1 / -1; display: flex; justify-content: center; padding: 8px 0 4px; }
+.show-more { background: transparent; border: 1px solid var(--green); color: var(--green); font-family: var(--ff-head); font-size: 15px; padding: 12px 22px; border-radius: 10px; cursor: pointer; display: inline-flex; align-items: center; gap: 12px; }
+.show-more:hover, .show-more:focus-visible { background: rgba(0,255,136,.1); }
+.show-more-left { color: var(--muted); font-size: 13px; font-family: var(--ff-body); }
 .empty { text-align: center; padding: 60px 20px; color: var(--muted); grid-column: 1 / -1; }
 .empty h3 { color: #fff; margin-bottom: 8px; }
 
