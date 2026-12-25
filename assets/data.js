@@ -64,6 +64,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "actnerlab",
+      "name": "ActnerLab (액트너랩)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Seed deep-tech and digital healthcare; TIPS operator; hardware and medtech",
+      "url": "https://www.actnerlab.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Seed accelerator and TIPS operator for deep-tech and digital-health startups. Portfolio includes ARA (rehabilitation), Thor Therapeutics (oncology) and listed EOFlow and Femtobiomed; latest recorded deal October 2025.",
+      "call": "Rolling"
+    },
+    {
       "id": "admare-tx-accelerator",
       "name": "adMare Tx Accelerator",
       "type": "Accelerator",
@@ -992,6 +1008,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "fast-track-agri-food-tech-startup-accelerator-cnt-tech-koat",
+      "name": "FAST TRACK Agri-Food Tech Startup Accelerator (CNT Tech / KOAT)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "₩100M–₩300M investment per company (subject to review)",
+      "geo": "South Korea (agri-food startups under 7 years and pre-founders)",
+      "region": "Asia-Pacific",
+      "focus": "Agriculture, food-tech, livestock and marine startups",
+      "url": "https://www.cntt.co.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Agri-food technology accelerator hosted by the agriculture ministry and the Korea Agriculture Technology Promotion Agency and run by CNT Tech. The 2026 cohort had 15 companies; applications ran 19 Feb–4 Mar 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "flat6labs",
       "name": "Flat6Labs",
       "type": "Accelerator",
@@ -1006,6 +1038,22 @@ window.CAPITAL_MAP = {
       "hq": "Cairo, Egypt",
       "blurb": "Seed and early-stage investor that runs accelerator programmes across the Middle East and Africa. It is one of six partners selected for Morocco's Startup Venture Building offer in 2026 and posted news through July 2026.",
       "call": "Cohorts"
+    },
+    {
+      "id": "foodland-ventures",
+      "name": "Foodland Ventures (扶田資本)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Taiwan and Asia-Pacific",
+      "region": "Asia-Pacific",
+      "focus": "Agri-food tech: alternative protein, aquaculture, smart farming, food biotech",
+      "url": "https://www.foodlandventures.com/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Taipei agri-food tech venture investor and accelerator. In 2026 it became a partner of Thailand's SPACE-F Year 7 and co-ran the Global Agrifood Innovation Championship with Taiwan Smart Agriweek.",
+      "call": "Rolling"
     },
     {
       "id": "fresh-start-foodtech-incubator",
@@ -1085,6 +1133,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.futurx.co.il/",
       "hq": "Ness Ziona, Israel",
       "blurb": "Israel Innovation Authority biotech incubator incepts early-stage biopharma ventures, funding them from concept to proof-of-concept.",
+      "call": "Rolling"
+    },
+    {
+      "id": "gangwon-ccei-bio-healthcare-nurturing-programme",
+      "name": "Gangwon CCEI Bio-Healthcare Nurturing Programme (강원창조경제혁신센터 바이오헬스케어 육성사업)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "South Korea (Gangwon focus; pre-founders and startups under 7 years)",
+      "region": "Asia-Pacific",
+      "focus": "Bio and healthcare startups: commercialisation funds, PoC, demo day",
+      "url": "https://ccei.creativekorea.or.kr/gangwon/",
+      "hq": "Gangwon, South Korea",
+      "blurb": "Accelerating programme of the Gangwon Creative Economy Innovation Center for bio and healthcare startups, with commercialisation funds, mentoring, institution-linked PoC and an investor demo day. The 2026 call ran 11 Mar–3 Apr.",
+      "call": "Recurring"
+    },
+    {
+      "id": "genaxis",
+      "name": "GenAxis (젠엑시스)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage startups incl. bio; TIPS operator; US bio investor programmes",
+      "url": "https://www.genaxis.co.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Seoul accelerator and TIPS operator with bio investments such as Orlandbio and Shinsung Biopharm (seed, Dec 2026). Ran a 2025 Boston investor-readiness programme for Gyeonggi bio and healthcare startups.",
       "call": "Rolling"
     },
     {
@@ -1440,6 +1520,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "innocube-handok",
+      "name": "InnoCube (이노큐브, Handok)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio/drug, medical device, diagnostics and digital health startups",
+      "url": "https://www.innocube.co.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Bio-healthcare accelerator backed by Handok and a TIPS operator. Ran the 2025 Severance–InnoCube Bio-Healthcare Competition with Yonsei Biohealth Technology Holdings, tied to a ₩9B joint fund.",
+      "call": "Recurring"
+    },
+    {
       "id": "innosphere-ventures-life-sciences-incubator",
       "name": "Innosphere Ventures Life Sciences Incubator",
       "type": "Accelerator",
@@ -1536,6 +1632,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "jnpmedi-partners",
+      "name": "JNPMEDI Partners (제이앤피메디파트너스)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "₩10M–₩1B (direct and matched)",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Pharma, biotech and medical-device startups from angel round to Series A",
+      "url": "https://www.jnpmedipartners.com/",
+      "hq": "Incheon, South Korea",
+      "blurb": "Pharma-bio accelerator affiliated with clinical-data company JNPMEDI. Runs a Biotech Venture School and demo days, formed a ₩1.5B open-innovation fund in Oct 2025 and runs KHIDI's 2026 research-idea challenge acceleration.",
+      "call": "Rolling"
+    },
+    {
       "id": "jumpstart-trailblazer-healthtech-accelerator",
       "name": "JumpStart Trailblazer HealthTech Accelerator",
       "type": "Accelerator",
@@ -1630,6 +1742,22 @@ window.CAPITAL_MAP = {
       "hq": "Cambridge, MA",
       "blurb": "Non-profit shared-lab launchpad renting fully-equipped bench-to-suite space to early biotech startups without taking equity. LabCentral First gives eligible first-time founders six months of free bench space.",
       "call": "Cohorts"
+    },
+    {
+      "id": "landseed-digital-health-accelerator-landseed-hall",
+      "name": "Landseed Digital Health Accelerator (聯新數位健康加速器 LANDSEED HALL+)",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "No cash; clinical validation sites and investor matching",
+      "geo": "Taiwan",
+      "region": "Asia-Pacific",
+      "focus": "Digital health, assistive therapy technology and exercise for older adults",
+      "url": "https://landseedhallplus.com.tw/",
+      "hq": "Taoyuan, Taiwan",
+      "blurb": "Hospital-backed accelerator of Landseed International Medical Group giving startups clinical and community validation sites, health data access and an annual demo day with investor matching. Applications reviewed case by case.",
+      "call": "Rolling"
     },
     {
       "id": "lifetech-brussels-medtech-accelerator",
@@ -1901,6 +2029,22 @@ window.CAPITAL_MAP = {
       "url": "https://novoagrifoodtech.com",
       "hq": "Bilbao, Spain",
       "blurb": "Twelve-week equity-free accelerator launched in August 2026 by Eatable Adventures with technology centre AZTI and the Provincial Council of Bizkaia. First-cohort applications ran to September 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "ntu-garage-and-ntu-accelerator-ntutec",
+      "name": "NTU Garage and NTU Accelerator (NTUTEC, 台大創創中心)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "No cash; mentoring, space and investor access",
+      "geo": "Taiwan (NTU-linked and other early teams)",
+      "region": "Asia-Pacific",
+      "focus": "Health & Bio is one of three focus areas, with AI/software and deep tech",
+      "url": "https://tec.ntu.edu.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "National Taiwan University Entrepreneurship Center runs NTU Garage for idea-stage teams and NTU Accelerator for teams with an MVP. Health & Bio is a stated focus; 2027 intake opens on a rolling basis from late Dec 2026.",
       "call": "Cohorts"
     },
     {
@@ -2208,6 +2352,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "sanabil-accelerator-by-500-global",
+      "name": "Sanabil Accelerator by 500 Global",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "MENA (programme in Riyadh)",
+      "region": "Middle East",
+      "focus": "12-week accelerator for MENA tech startups; health companies in each batch",
+      "url": "https://500.co/founders/mena/seed-accelerator",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "12-week Riyadh accelerator run by 500 Global with PIF-owned Sanabil Investments for MVP-stage startups. Batch 11 (April–July 2026) included a healthcare diagnostics company and Batch 12 a women's health app.",
+      "call": "Cohorts"
+    },
+    {
       "id": "saudi-biotechnology-accelerator-sba",
       "name": "Saudi Biotechnology Accelerator (SBA)",
       "type": "Accelerator",
@@ -2350,6 +2510,22 @@ window.CAPITAL_MAP = {
       "hq": "Bangkok, Thailand",
       "blurb": "Food tech incubator and accelerator run by Thailand's National Innovation Agency, Thai Union and Mahidol University with corporate partners. Batch 7 launched in May 2026.",
       "call": "Cohorts"
+    },
+    {
+      "id": "sparkbiolabs",
+      "name": "SparkBioLabs (스파크바이오랩)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio startups: PoC, clinical, regulatory support; shared lab via MediOpenLab",
+      "url": "https://www.sparkbiolabs.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "SparkLabs group's bio arm, registered as an accelerator with the Ministry of SMEs and Startups in December 2025. Selects bio startups on a rolling basis and runs shared lab space (MediOpenLab) in Seoul.",
+      "call": "Rolling"
     },
     {
       "id": "springboard-enterprises-women-s-health-accelerator",
@@ -2544,6 +2720,54 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "t-medic-accelerator",
+      "name": "T+ MedIC Accelerator (台灣醫⁺加速器)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "NT$660K total prize pool",
+      "geo": "Taiwan",
+      "region": "Asia-Pacific",
+      "focus": "Medtech and biomedical startups; AI medicine, clinical decision support",
+      "url": "https://twmedica.com/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Accelerator and competition set up by MacKay Memorial Hospital and Tri-Service General Hospital with two-stage courses, clinician mentors and hospital test sites. Fourteen teams reached the first final on 2 Nov 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "tacc-taiwan-accelerator-plus",
+      "name": "TAcc+ (Taiwan Accelerator Plus)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies (startup awards and subsidies)",
+      "geo": "Taiwan and international startups",
+      "region": "Global",
+      "focus": "Government accelerator; domains include health and AI, green tech, space",
+      "url": "https://startup.sme.gov.tw/taccplus/",
+      "hq": "New Taipei City, Taiwan",
+      "blurb": "Accelerator of the Ministry of Economic Affairs SME and Startup Administration with Create, Propel and Scale stages. Its tenth Create cohort of 30 teams, including health teams, presented in 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "taiwan-tech-arena-tta",
+      "name": "Taiwan Tech Arena (TTA, 臺灣科技新創基地)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "No cash; partner accelerator places, demo days and overseas programmes",
+      "geo": "Taiwan and international",
+      "region": "Global",
+      "focus": "Tech startups in all sectors; healthcare and biomedical is one track",
+      "url": "https://www.taiwanarena.tech/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "National Science and Technology Council startup hub that places teams with partner accelerators, including BE Health Ventures, and runs demo days and overseas delegations. Its 2027 accelerator partnership call opened 16 Dec 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "tampa-bay-wave-healthtech-x-accelerator",
       "name": "Tampa Bay Wave HealthTech|X Accelerator",
       "type": "Accelerator",
@@ -2557,6 +2781,22 @@ window.CAPITAL_MAP = {
       "url": "https://tampabaywave.org/healthtech",
       "hq": "Tampa, FL, USA",
       "blurb": "Zero-equity accelerator run by non-profit Tampa Bay Wave with partners including Tampa General Hospital, Moffitt, USF Health and Vanderbilt Health. Applications for the 2026 cohort ran 21 August to 18 September 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "taqadam-startup-accelerator-kaust-and-sab",
+      "name": "TAQADAM Startup Accelerator (KAUST and SAB)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "$40K grant on entry; showcase awards up to $100K",
+      "geo": "Global; startups must build in Saudi Arabia",
+      "region": "Global",
+      "focus": "Deep-tech accelerator; health, food and agriculture among sectors",
+      "url": "https://taqadam.kaust.edu.sa/",
+      "hq": "Thuwal, Saudi Arabia",
+      "blurb": "Six-month accelerator run by KAUST with Saudi Awwal Bank that gives zero-equity grants. The ninth cohort ran from Q4 2025 to Q2 2026; past health winners include Twinn Health (AI-read MRI).",
       "call": "Cohorts"
     },
     {
@@ -2688,6 +2928,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "tmu-biomed-accelerator",
+      "name": "TMU Biomed Accelerator (北醫生醫加速器)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Possible US$100K-$200K seed investment via TMUxBE (not guaranteed)",
+      "geo": "Taiwan and international",
+      "region": "Global",
+      "focus": "Precision health, AI in medicine and medical devices; prototype required",
+      "url": "https://www.tmubiomedaccelerator.com/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Taipei Medical University accelerator offering five to six months of one-to-one clinical mentoring in its hospital system. The 2026 programme ran March to August, charged a US$6,500 fee and closed applications on 19 Jan 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "ucsf-rosenman-institute-rosenman-innovators",
       "name": "UCSF Rosenman Institute (Rosenman Innovators)",
       "type": "Accelerator",
@@ -2813,6 +3069,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.venturelab.swiss/ventureleaders",
       "hq": "Schlieren, Switzerland",
       "blurb": "Each year Venturelab selects ten Swiss biotech startups for an investor roadshow in Boston; a Medtech edition also runs. The 2026 biotech roadshow took place 31 May to 5 June 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "venture-playground-biocube-and-golden-seed-challenge-korea-biotechnolo",
+      "name": "Venture Playground – BioCube and Golden Seed Challenge (Korea Biotechnology Industry Organization, 한국바이오협회)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind (founder training, mentoring, investor IR sessions)",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio founder training and seed-to-Series A investor IR for bio startups",
+      "url": "https://www.koreabio.org/ventureplayground",
+      "hq": "Seongnam, South Korea",
+      "blurb": "Startup platform of the Korea BIO association: BioCube training for pre-founders, mentoring toward TIPS, and Golden Seed Challenge IR for seed to Series A. In the first half of 2026, 24 companies pitched to investors.",
       "call": "Recurring"
     },
     {
@@ -3031,12 +3303,12 @@ window.CAPITAL_MAP = {
       "capital": "Non-dilutive",
       "stage": "Pre-seed–Seed",
       "amount": "One year of sponsored lab bench and membership at a partner incubator",
-      "geo": "US (Los Angeles), Singapore",
+      "geo": "US (Los Angeles), Singapore, South Korea",
       "region": "Global",
       "focus": "Sponsored incubator residency; BioLabs LA and NSG BioLabs",
       "url": "https://my.reviewr.com/s2/site/Amgen_x_Biolabs_LA_Golden_Ticket_Program_2026",
       "hq": "Thousand Oaks, CA, USA",
-      "blurb": "Amgen sponsors a year of incubator residency for early-stage startups. In 2026 it ran contests with BioLabs LA and NSG BioLabs in Singapore, where NETRI won in July 2026.",
+      "blurb": "Amgen sponsors a year of incubator residency for early-stage startups. In 2026 it ran contests with BioLabs LA and NSG BioLabs in Singapore, where NETRI won in July 2026. Amgen Korea and KHIDI run a yearly Korean contest.",
       "call": "Recurring"
     },
     {
@@ -3068,7 +3340,7 @@ window.CAPITAL_MAP = {
       "focus": "Shared R&D labs and incubation for biotech startups",
       "url": "https://www.atlatl.center/",
       "hq": "Shanghai, China",
-      "blurb": "Life science R&D and incubation platform with centres in Beijing, Shanghai, Shenzhen, Hong Kong and Singapore. Hosts pharma-sponsored startup prizes with Servier, Samsung Bioepis and Daiichi Sankyo in 2026.",
+      "blurb": "Life science R&D and incubation platform with centres in Beijing, Shanghai, Shenzhen, Hong Kong and Singapore. Hosts pharma-sponsored startup prizes with Servier, Samsung Bioepis and Daiichi Sankyo. Its Beijing incubator is linked to the Feibiao seed fund.",
       "call": "Rolling"
     },
     {
@@ -3472,6 +3744,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "foodpolis-youth-food-startup-center-korea-national-food-cluster",
+      "name": "FoodPolis Youth Food Startup Center (청년식품창업센터, Korea National Food Cluster)",
+      "type": "Incubator/Lab Space",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (space, pilot facilities, startup camps)",
+      "geo": "South Korea (pre-founders and early founders aged 19–39)",
+      "region": "Asia-Pacific",
+      "focus": "Food startups in the national food cluster at Iksan",
+      "url": "https://www.foodpolis.kr/",
+      "hq": "Iksan, South Korea",
+      "blurb": "Incubator of the Food Industry Promotion Agency of Korea in the Iksan national food cluster. Ran a 2026 resident call (17 Sep–16 Oct), youth food startup camps and the K-Food Startup Academy.",
+      "call": "Recurring"
+    },
+    {
       "id": "forward-biolabs",
       "name": "Forward BIOLABS",
       "type": "Incubator/Lab Space",
@@ -3486,6 +3774,22 @@ window.CAPITAL_MAP = {
       "hq": "Madison, WI, USA",
       "blurb": "Non-profit co-working lab network in Madison that gives startups equipped and maintained labs, training, safety and waste services and introductions to mentors and investors. Membership applications are open year-round.",
       "call": "Rolling"
+    },
+    {
+      "id": "garage-epoch-foundation",
+      "name": "Garage+ (Epoch Foundation)",
+      "type": "Incubator/Lab Space",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "No equity taken; free space and corporate matchmaking",
+      "geo": "Taiwan and global",
+      "region": "Global",
+      "focus": "Startups in digital health, AIoT, semiconductors and green tech",
+      "url": "https://www.garageplus.asia/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Zero-equity incubator of the Epoch Foundation that links startups with Taiwanese corporates and runs the Startup Global Program. Medical startups such as Penpeer and Singular Wings Medical were among its teams that raised funding in 2026.",
+      "call": "Cohorts"
     },
     {
       "id": "genopole",
@@ -3504,6 +3808,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "green-bio-venture-campus-koat",
+      "name": "Green Bio Venture Campus (그린바이오 벤처캠퍼스, KOAT)",
+      "type": "Incubator/Lab Space",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind (lab and office space, equipment, commercialisation support)",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Lab and office space for green-bio (agri-food biotechnology) ventures",
+      "url": "https://www.koat.or.kr/business/venture.do",
+      "hq": "Iksan, South Korea",
+      "blurb": "Government-built campus for green-bio ventures operated by the Korea Agriculture Technology Promotion Agency. Resident-company calls ran in 2026, alongside green-bio product commercialisation support.",
+      "call": "Recurring"
+    },
+    {
       "id": "greentown-labs",
       "name": "Greentown Labs",
       "type": "Incubator/Lab Space",
@@ -3520,6 +3840,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "gwanggyo-biohub-lab-station-gyeonggi-province-gbsa",
+      "name": "Gwanggyo Biohub Lab Station (광교 바이오허브 랩 스테이션, Gyeonggi Province / GBSA)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (wet/dry lab space up to 4 years, shared equipment, consulting)",
+      "geo": "South Korea (pre-founders and bio companies under 7 years)",
+      "region": "Asia-Pacific",
+      "focus": "Wet and dry labs for bio startups at Gyeonggi Bio Center, Suwon",
+      "url": "https://www.gbsa.or.kr/",
+      "hq": "Suwon, South Korea",
+      "blurb": "Lab space for bio startups on floors 7–8 of the Gyeonggi Bio Center, expanded in March 2026 from 14 to 24 resident companies. A call dated 18 Nov 2026 covers residency from Feb 2027.",
+      "call": "Recurring"
+    },
+    {
       "id": "health-incubator-helsinki",
       "name": "Health Incubator Helsinki",
       "type": "Incubator/Lab Space",
@@ -3534,6 +3870,22 @@ window.CAPITAL_MAP = {
       "hq": "Helsinki, Finland",
       "blurb": "Incubator run by the City of Helsinki for research-based health startups. Participation is free and takes no equity; 10–12 startups were sought for the programme period starting May 2026.",
       "call": "Cohorts"
+    },
+    {
+      "id": "hospital-open-lab-programme-mohw-khidi",
+      "name": "Hospital Open Lab Programme (개방형실험실 운영사업, MOHW / KHIDI)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (hospital lab access, clinician matching, joint research)",
+      "geo": "South Korea (health startups under 10 years and pre-founders)",
+      "region": "Asia-Pacific",
+      "focus": "Hospital-based open labs linking startups with clinicians",
+      "url": "https://www.khidi.or.kr/",
+      "hq": "Cheongju, South Korea",
+      "blurb": "Health ministry programme run by KHIDI that funds open labs inside university hospitals for startups. Korea University Guro Hospital took 2026 applications until 9 Feb; Dongguk University Ilsan Hospital ran a June 2026 call.",
+      "call": "Recurring"
     },
     {
       "id": "ikp-knowledge-park",
@@ -3616,6 +3968,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "k-bio-lab-hub-k",
+      "name": "K-Bio Lab Hub (K-바이오 랩허브)",
+      "type": "Incubator/Lab Space",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind (membership, shared equipment at reduced fees)",
+      "geo": "South Korea (early pharma-bio startups)",
+      "region": "Asia-Pacific",
+      "focus": "Lab-hub membership, shared research equipment and programmes in Songdo",
+      "url": "https://www.tipa.or.kr/",
+      "hq": "Incheon, South Korea",
+      "blurb": "National lab hub for pharma-bio startups being built in Songdo by the Ministry of SMEs and Startups, Incheon and Yonsei University, run by TIPA. Has 81 member startups; an equipment lab with 24 instruments opened Nov 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "k-bio-open-innovation-center-cha-biotech-cgb",
       "name": "K-Bio Open Innovation Center (CHA Biotech / CGB)",
       "type": "Incubator/Lab Space",
@@ -3632,6 +4000,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "kau-food-security-incubator-fsi",
+      "name": "KAU Food Security Incubator (FSI)",
+      "type": "Incubator/Lab Space",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind: labs, prototyping, mentoring",
+      "geo": "Saudi Arabia (King Abdulaziz University teams and food ventures)",
+      "region": "Middle East",
+      "focus": "Food science, functional foods, food safety and food-loss ventures",
+      "url": "https://kau.edu.sa/en/page/food-security-incubator-fsi",
+      "hq": "Jeddah, Saudi Arabia",
+      "blurb": "King Abdulaziz University incubator for food and food-security ventures. Gives access to labs for product development, prototyping, sensory evaluation and applied testing, plus regulatory guidance and mentoring.",
+      "call": "Rolling"
+    },
+    {
       "id": "kenya-climate-innovation-center-kcic",
       "name": "Kenya Climate Innovation Center (KCIC)",
       "type": "Incubator/Lab Space",
@@ -3646,6 +4030,22 @@ window.CAPITAL_MAP = {
       "hq": "Nairobi, Kenya",
       "blurb": "Incubator and financier for climate-focused small businesses in Kenya, including agribusiness. Reports more than 3,500 climate enterprises supported since 2012 and published programme updates through November 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "khidi-k-bic-korea-health-industry-innovation-startup-center",
+      "name": "KHIDI K-BIC (Korea Health Industry Innovation Startup Center, 보건산업혁신창업센터)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "In-kind (consulting, IR, member space)",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio-health pre-founders and startups under 7 years",
+      "url": "https://www.khidi.or.kr/kbic/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Government centre run by the Korea Health Industry Development Institute. Offers patent and regulatory consulting, the K-BIC STAR DAY investor pitch days, an investor-linkage programme and member space; 2026 calls ran March–July.",
+      "call": "Recurring"
     },
     {
       "id": "kiit-technology-business-incubator-kiit-tbi",
@@ -3678,6 +4078,38 @@ window.CAPITAL_MAP = {
       "hq": "Jeddah, Saudi Arabia",
       "blurb": "Specialised incubator at King Abdulaziz University's King Fahd Medical Research Center that helps researchers and health project teams turn ideas and research outputs into solutions that can be commercialised.",
       "call": "Rolling"
+    },
+    {
+      "id": "kribb-bio-venture-center-bvc",
+      "name": "KRIBB Bio Venture Center (한국생명공학연구원 바이오벤처센터, BVC)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (incubation space at a national research institute)",
+      "geo": "South Korea (pre-founders and bio companies under 3 years)",
+      "region": "Asia-Pacific",
+      "focus": "Technology-intensive bio startups incubated at KRIBB in Daejeon",
+      "url": "https://www.kribb.re.kr/",
+      "hq": "Daejeon, South Korea",
+      "blurb": "Incubator of the Korea Research Institute of Bioscience and Biotechnology for pre-founders and technology-intensive bio companies less than three years old. The 2026 resident call ran 16–27 March 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "lab-cloud-kolmar-biotech-formerly-woojung-bio-new-drug-cluster",
+      "name": "LAB CLOUD (Kolmar BioTech, formerly Woojung Bio New Drug Cluster)",
+      "type": "Incubator/Lab Space",
+      "sector": "Therapeutics",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Lab membership + seed investment for selected companies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Shared drug-discovery labs, non-clinical CRO access, TIPS recommendation",
+      "url": "https://www.labcloud.kr/",
+      "hq": "Hwaseong, South Korea",
+      "blurb": "Shared R&D centre in Dongtan run by Kolmar BioTech (Woojung Bio until July 2026), a TIPS operator. Offers labs, about 50 shared instruments, non-clinical support and initial investment; resident call ran in March 2026.",
+      "call": "Recurring"
     },
     {
       "id": "leiden-bio-science-park-unlock",
@@ -3728,6 +4160,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "nankang-biotech-incubation-center-nbic",
+      "name": "NanKang Biotech Incubation Center (NBIC, 南港生技育成中心)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Subsidised lab and office space; no cash",
+      "geo": "Taiwan",
+      "region": "Asia-Pacific",
+      "focus": "Pharma, medical-device and applied-biotech startups",
+      "url": "https://www.nbic.org.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Biotech incubator in Nangang Software Park set up by the Ministry of Economic Affairs and managed by the Development Center for Biotechnology, offering labs, shared equipment and fundraising and grant-application help.",
+      "call": "Rolling"
+    },
+    {
       "id": "ncats-bridgs-bridging-interventional-development-gaps",
       "name": "NCATS BrIDGs (Bridging Interventional Development Gaps)",
       "type": "Incubator/Lab Space",
@@ -3758,6 +4206,22 @@ window.CAPITAL_MAP = {
       "hq": "Bethesda, MD, USA",
       "blurb": "Not a grant: accepted projects get NCI discovery, preclinical and early clinical resources. Cycle 49 ran July–August 2025; cycles are ad hoc and no date for the next one was posted as of late 2026.",
       "call": "Recurring"
+    },
+    {
+      "id": "nhri-technology-transfer-and-incubation-center",
+      "name": "NHRI Technology Transfer and Incubation Center (國衛院技轉及育成中心)",
+      "type": "Incubator/Lab Space",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Incubation space and mentoring; no cash",
+      "geo": "Taiwan",
+      "region": "Asia-Pacific",
+      "focus": "Biomedical startups and National Health Research Institutes spin-offs",
+      "url": "https://ttic.nhri.edu.tw/",
+      "hq": "Zhunan, Miaoli, Taiwan",
+      "blurb": "Incubation centre of the National Health Research Institutes that hosts biomedical startups and NHRI spin-offs with space, technical support, mentor consulting and links to venture funding. Site updated through 2026.",
+      "call": "Rolling"
     },
     {
       "id": "novo-nordisk-bio-innovation-hub-golden-tickets",
@@ -3984,6 +4448,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "seoul-green-bio-hub-formerly-seoul-food-startup-center",
+      "name": "Seoul Green Bio Hub (서울그린바이오허브, formerly Seoul Food Startup Center)",
+      "type": "Incubator/Lab Space",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (office space, food R&D lab, mentoring, investor links)",
+      "geo": "South Korea (pre-founders and startups under 7 years)",
+      "region": "Asia-Pacific",
+      "focus": "Green-bio, agri-tech and food-tech startups; Seoul city incubator",
+      "url": "https://seoulfoodstartup.org/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Seoul city incubator in Gangdong Green Tower, reorganised from the Seoul Food Startup Center in Nov 2026. A call for about 12 resident companies ran 7–21 Dec 2026, with move-in from Feb 2027 for up to four years.",
+      "call": "Recurring"
+    },
+    {
       "id": "servier-golden-ticket",
       "name": "Servier Golden Ticket",
       "type": "Incubator/Lab Space",
@@ -4046,6 +4526,22 @@ window.CAPITAL_MAP = {
       "hq": "Lund, Sweden",
       "blurb": "Lund incubator (formerly SmiLe Incubator) with shared labs and an investment arm, SmiLe Inject Capital. Launched the Fundament 4 Future funding project with seven startups in February 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "snubh-healthcare-innovation-park-startup-incubation-center",
+      "name": "SNUBH Healthcare Innovation Park Startup Incubation Center (분당서울대학교병원 창업보육센터)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (paid space at ₩18,000/m² per month; clinical mentor matching)",
+      "geo": "South Korea (pre-founders and bio-healthcare companies under 7 years)",
+      "region": "Asia-Pacific",
+      "focus": "Hospital-based incubator for bio and healthcare startups",
+      "url": "https://www.snubh.org/",
+      "hq": "Seongnam, South Korea",
+      "blurb": "Incubator at Seoul National University Bundang Hospital's Healthcare Innovation Park offering space, clinician mentor matching and training. New-resident calls ran in March 2026, open to founders incorporating within three months.",
+      "call": "Recurring"
     },
     {
       "id": "supera-parque",
@@ -4192,6 +4688,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "zhongguancun-life-science-park-incubators",
+      "name": "Zhongguancun Life Science Park incubators (中关村生命科学园)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Beijing, China",
+      "region": "Asia-Pacific",
+      "focus": "Biomedical incubators, shared labs and park venture funds",
+      "url": "https://www.lifesciencepark.com.cn",
+      "hq": "Beijing, China",
+      "blurb": "Beijing life-science park with a biomedical incubator that has hosted 140+ start-ups, shared lab platforms and two RMB 500M park funds. District policies include free start-up space; 44 new projects were reported in Nov 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "1517-fund",
       "name": "1517 Fund",
       "type": "Pre-seed/Seed VC",
@@ -4221,6 +4733,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.2048.vc",
       "hq": "New York, NY, USA",
       "blurb": "Pre-seed and seed firm that closed an $82M Fund III in January 2026. Runs a Pre-Seed Fast Track with a decision in about 10 business days; 2025 biotech deals include Nionyx Bio and Romix Biosciences.",
+      "call": "Rolling"
+    },
+    {
+      "id": "3e-bioventures-capital",
+      "name": "3E Bioventures Capital (本草资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China, US",
+      "region": "Asia-Pacific",
+      "focus": "Biotech, medtech and diagnostics from seed stage",
+      "url": "https://www.3ebiovc.com",
+      "hq": "Beijing, China",
+      "blurb": "Life-science VC founded in 2015 with RMB and USD funds. Sole investor in a nucleic-acid drug company's angel round (May 2026) and a participant in Biowings Therapeutics' seed round (Dec 2026).",
       "call": "Rolling"
     },
     {
@@ -4640,6 +5168,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "apricot-capital",
+      "name": "Apricot Capital (杏泽资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early and growth-stage biopharma, devices and services",
+      "url": "http://www.apricot-capital.com",
+      "hq": "Shanghai, China",
+      "blurb": "Shanghai life-science investor founded in 2015 with six RMB funds. Led the seed round of siRNA company Vivatides (Aug 2025) and joined the angel round of 微滔生物 (Nov 2025).",
+      "call": "Rolling"
+    },
+    {
       "id": "arkin-bio-arkin-capital",
       "name": "Arkin Bio (Arkin Capital)",
       "type": "Pre-seed/Seed VC",
@@ -4861,6 +5405,22 @@ window.CAPITAL_MAP = {
       "url": "https://benfranklin.org/",
       "hq": "Philadelphia, Pennsylvania, USA",
       "blurb": "State-funded nonprofit makes earliest capital, counsel and connections investments into Pennsylvania life-science and biotech startups.",
+      "call": "Rolling"
+    },
+    {
+      "id": "better-bite-ventures",
+      "name": "Better Bite Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Agtech & Food",
+      "capital": "Convertible/SAFE",
+      "stage": "Pre-seed",
+      "amount": "$100K–$200K and up",
+      "geo": "Asia-Pacific",
+      "region": "Asia-Pacific",
+      "focus": "Alternative protein, sustainable ingredients, crop yield and food-waste startups",
+      "url": "https://www.betterbite.vc/",
+      "hq": "Asia-Pacific",
+      "blurb": "Asia-Pacific food, agriculture and climate fund that writes first cheques at founding, pre-seed and seed, usually on SAFEs. Has backed 34 startups; announced Greenitio in September 2025 and Terra Oleo in December 2025.",
       "call": "Rolling"
     },
     {
@@ -5264,6 +5824,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "casstar",
+      "name": "CASSTAR (中科创星)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Seed and angel rounds in hard tech, including biotechnology",
+      "url": "https://www.casstar.com.cn",
+      "hq": "Xi'an, China",
+      "blurb": "Hard-tech early-stage investor with offices in Xi'an, Beijing and Shanghai; biotechnology is a listed focus. Co-led seed rounds for an AI drug-discovery company (Aug 2026) and a biohybrid-intelligence company (Dec 2026).",
+      "call": "Rolling"
+    },
+    {
       "id": "catalio-capital-management",
       "name": "Catalio Capital Management",
       "type": "Pre-seed/Seed VC",
@@ -5293,6 +5869,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.chv.vc/",
       "hq": "Boston, MA, USA",
       "blurb": "Early-stage medtech investor that is often the first institutional backer at seed or Series A. Trackers show a seed deal in April 2025 and an Epitel investment in July 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "cenova-capital",
+      "name": "Cenova Capital (千骥资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Healthcare venture: biopharma, devices, AI drug discovery",
+      "url": "http://www.cenovaventures.com",
+      "hq": "Shanghai, China",
+      "blurb": "Healthcare venture firm. Co-led, with CASSTAR and one other fund, the near-RMB 100M seed round of AI drug discovery and virtual-cell company 深度细胞 in August 2026.",
       "call": "Rolling"
     },
     {
@@ -5373,6 +5965,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.clearcurrentcapital.com",
       "hq": "Vero Beach, FL",
       "blurb": "Backs founders at the earliest stages in plant-based, cultivated and fermentation food technology.",
+      "call": "Rolling"
+    },
+    {
+      "id": "cocoon-capital",
+      "name": "Cocoon Capital",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "$500K–$1.5M",
+      "geo": "Southeast Asia, India, Australia, Bangladesh",
+      "region": "Asia-Pacific",
+      "focus": "Deep-tech and enterprise-tech seed fund with medtech and biomaterials deals",
+      "url": "https://cocooncap.com/",
+      "hq": "Singapore",
+      "blurb": "Singapore pre-seed and seed fund for deep tech and enterprise tech. Led wound-care biomaterials spin-off Bioactivx's seed round in November 2025 and co-led its US$3M follow-on in August 2026; also backs ArrowBiome.",
       "call": "Rolling"
     },
     {
@@ -5568,6 +6176,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "daedeok-venture-partners-dvp",
+      "name": "Daedeok Venture Partners (대덕벤처파트너스, DVP)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea (Daejeon and Chungcheong focus)",
+      "region": "Asia-Pacific",
+      "focus": "Seed to Series A in deep tech, materials and bio; public-technology spinouts",
+      "url": "https://dvpdvp.com/",
+      "hq": "Daejeon, South Korea",
+      "blurb": "Daejeon venture firm and TIPS operator investing from seed to Series A, with bio holdings such as Medici Bio and Orgasis. Formed a ₩17B early-stage fund in October 2025.",
+      "call": "Rolling"
+    },
+    {
+      "id": "dalton-venture",
+      "name": "Dalton Venture (道彤投资)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage medical devices, neuromodulation and health services",
+      "url": "https://daltonventure.cn",
+      "hq": "Shanghai, China",
+      "blurb": "Shanghai healthcare investor focused on early-stage deals and buyouts. In Mar 2026 it was sole investor in a neuromodulation company's angel round and led an angel round for a wound-closure device maker.",
+      "call": "Rolling"
+    },
+    {
       "id": "daphni",
       "name": "daphni",
       "type": "Pre-seed/Seed VC",
@@ -5581,6 +6221,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.daphni.com",
       "hq": "Paris, France",
       "blurb": "Paris venture firm. Led Ternary Therapeutics' €4.1M seed (AI-designed molecular glues) in early 2026 and joined Graph Therapeutics' round in July 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "daylipartners",
+      "name": "DayliPartners (데일리파트너스)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio-healthcare venture funds; TIPS operator for early biotech",
+      "url": "https://www.dayli.partners/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Bio-healthcare venture firm and TIPS and Scale-up TIPS operator with holdings such as Aston Science, Breeze Bio and Galux. In 2026 it was raising a K-Bio vaccine fund and a fourth secondary fund.",
       "call": "Rolling"
     },
     {
@@ -5632,6 +6288,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "delian-capital",
+      "name": "Delian Capital (德联资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Healthcare and hard-tech venture, angel rounds onward",
+      "url": "http://www.bjdeliancap.com",
+      "hq": "Beijing, China",
+      "blurb": "Beijing venture firm investing in healthcare and hard tech. Co-led angel+ rounds of two brain-computer interface device companies, 华超神控 and 明视脑机, in 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "development-bank-of-wales-wales-technology-seed-fund",
       "name": "Development Bank of Wales – Wales Technology Seed Fund",
       "type": "Pre-seed/Seed VC",
@@ -5645,6 +6317,22 @@ window.CAPITAL_MAP = {
       "url": "https://developmentbank.wales/",
       "hq": "Cardiff, UK",
       "blurb": "Welsh Government-owned bank providing seed equity to technology start-ups, university spin-outs and IP-rich companies. Life-science deals include Antiverse (follow-on, March 2026) and Amped PCR.",
+      "call": "Rolling"
+    },
+    {
+      "id": "diamond-biofund",
+      "name": "Diamond BioFund (鑽石生技投資)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Taiwan and global",
+      "region": "Asia-Pacific",
+      "focus": "New drugs and medical technology, from laboratory stage to market",
+      "url": "https://www.diamondbiofund.com/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Taiwan Stock Exchange-listed evergreen biotech venture company that backs scientists and drug developers and takes investment proposals through its site. Co-hosted the Asia Pacific Biotech Investment Forum in July 2025.",
       "call": "Rolling"
     },
     {
@@ -5744,6 +6432,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "dsc-investment-dsc",
+      "name": "DSC Investment (DSC인베스트먼트)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage semiconductors/AI and bio-healthcare",
+      "url": "http://dscinvestment.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Listed venture capital firm that concentrates on early-stage rounds in AI/semiconductors and bio-healthcare, with a fast-track decision process. Continued investing through 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "e14-fund",
       "name": "E14 Fund",
       "type": "Pre-seed/Seed VC",
@@ -5789,6 +6493,22 @@ window.CAPITAL_MAP = {
       "url": "https://edgemed.vc/",
       "hq": "Or Yehuda, Israel",
       "blurb": "Medtech investor that launched a $70M fund in September 2024 for early-stage and later rounds, alongside its EdgeLabs incubator. Trackers list it leading a seed round for Synchrony Medical in February 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "efung-capital",
+      "name": "Efung Capital (倚锋资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China, global",
+      "region": "Asia-Pacific",
+      "focus": "Biopharma: new drugs, devices, AI and biomanufacturing, CXO",
+      "url": "https://www.efungcapital.com",
+      "hq": "Shenzhen, China",
+      "blurb": "Shenzhen biopharma-only investor founded in 2012. Its Zhuohua fund was sole investor in the angel+ round of a circular-mRNA in vivo CAR-T company in Dec 2025.",
       "call": "Rolling"
     },
     {
@@ -5853,6 +6573,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.elaia.com",
       "hq": "Paris, France",
       "blurb": "Closed its third deep-tech seed fund (DTS3) at €134M in March 2026, built with research institutions including Université PSL. Co-led Enodia Therapeutics' €20.7M seed in January 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "elev8-vc",
+      "name": "Elev8.vc",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Singapore and Southeast Asia",
+      "region": "Asia-Pacific",
+      "focus": "Deep-tech VC with a medtech vertical",
+      "url": "https://elev8.vc/",
+      "hq": "Singapore",
+      "blurb": "Singapore deep-tech VC with medtech as one of four verticals; holdings include AIM Biotech, Auristone, Medo and Mesh Bio. Led Auristone's US$4M seed in April 2024 and was raising a US$30M fund in January 2025.",
       "call": "Rolling"
     },
     {
@@ -5981,6 +6717,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.episode1.com",
       "hq": "London, UK",
       "blurb": "UK seed fund. An early backer of Sable Bio that invested again in its £2.7M pre-seed round in 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "everbright-biofund",
+      "name": "Everbright Biofund (永明生技投資)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "US$3M-$5M initial commitment",
+      "geo": "Taiwan, US",
+      "region": "Asia-Pacific",
+      "focus": "Medtech, biotech (new drugs, cell therapy) and healthtech",
+      "url": "https://everbright.fund/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Evergreen venture company initiated by the Research Center for Biotechnology and Medicine Policy in Dec 2024 with NT$3B initial capital. Invests from seed to Series B; seven portfolio companies as of Dec 2026.",
       "call": "Rolling"
     },
     {
@@ -6208,6 +6960,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "frees-fund",
+      "name": "Frees Fund (峰瑞资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage technology and life-science investing",
+      "url": "https://www.freesvc.com",
+      "hq": "Beijing and Shanghai, China",
+      "blurb": "Early-stage venture firm. Led the 2025 angel round of AI virtual-cell company 百曜科技 and followed on in 2026; also added to its stake in 渤因生物's angel+ round (May 2025).",
+      "call": "Rolling"
+    },
+    {
       "id": "fusion-fund",
       "name": "Fusion Fund",
       "type": "Pre-seed/Seed VC",
@@ -6240,6 +7008,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "futureplay",
+      "name": "FuturePlay (퓨처플레이)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Seed and pre-A deep tech incl. medical AI and biotech; TIPS operator",
+      "url": "https://futureplay.co/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Deep-tech accelerator and VC that invested ₩51.7B in 43 startups in 2025. Health and bio holdings include medical-AI startup NewbleAI (seed) and breast-cancer drug developer Oncolab.",
+      "call": "Rolling"
+    },
+    {
+      "id": "gaorong-ventures",
+      "name": "Gaorong Ventures (高榕创投)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Technology, consumer, and biotech and medical services",
+      "url": "https://www.gaorongvc.com",
+      "hq": "Beijing, China",
+      "blurb": "Venture firm founded in 2014 that lists biotech and medical services among its fields. Co-led the RMB 464M angel+ round of 主动科技 (Nov 2026) and joined the first round of AI drug discovery company Anew Labs (Sept 2026).",
+      "call": "Rolling"
+    },
+    {
       "id": "general-catalyst",
       "name": "General Catalyst",
       "type": "Pre-seed/Seed VC",
@@ -6269,6 +7069,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.genoavc.com",
       "hq": "San Francisco, CA",
       "blurb": "Seed and Series A firm backing bio-based companies at the convergence of biology and technology beyond therapeutics.",
+      "call": "Rolling"
+    },
+    {
+      "id": "global-ventures",
+      "name": "Global Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Middle East, Africa and emerging markets",
+      "region": "Middle East",
+      "focus": "Emerging-market VC; healthcare access and food and agriculture are named themes",
+      "url": "https://www.global.vc/",
+      "hq": "Dubai, UAE",
+      "blurb": "Dubai VC whose named themes include healthcare access and food and agriculture. Health holdings include Proximie, Helium Health, Altibbi and BioSapien, whose pre-Series A it led in December 2024; the round was extended in 2025.",
       "call": "Rolling"
     },
     {
@@ -6416,6 +7232,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "highlight-capital",
+      "name": "HighLight Capital (弘晖基金)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Healthcare and technology manufacturing, angel to growth",
+      "url": "https://www.hlc.com.cn",
+      "hq": "Shanghai, China",
+      "blurb": "Investor in healthcare and technology manufacturing. Led the angel round of virtual-cell data company 粒曼生物 (Oct 2026) and co-led an angel+ round of visual brain-computer interface company 明视脑机 (2026).",
+      "call": "Rolling"
+    },
+    {
       "id": "hongshan-hsg",
       "name": "HongShan (HSG)",
       "type": "Pre-seed/Seed VC",
@@ -6445,6 +7277,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.hoxtonventures.com",
       "hq": "London, UK",
       "blurb": "Early-stage London firm with biology investments. Reported as the pre-seed investor in Ephla Bio in October 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "huagai-capital",
+      "name": "Huagai Capital (华盖资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Healthcare among core sectors; angel to growth rounds",
+      "url": "https://www.huagaicapital.com",
+      "hq": "Beijing, China",
+      "blurb": "Beijing investment firm with healthcare among its core sectors. Led the RMB 100M+ angel round of AI virtual-cell company 华源智因 announced in November 2026.",
       "call": "Rolling"
     },
     {
@@ -6653,6 +7501,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.inkef.com/",
       "hq": "Amsterdam, Netherlands",
       "blurb": "Amsterdam venture firm backed by pension fund ABP that invests early in healthcare and technology companies across Europe; third-party trackers record deals from 2014 into 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "innoangel-fund",
+      "name": "Innoangel Fund (英诺天使基金)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Angel-stage hard tech; life-science and neurotech deals",
+      "url": "https://www.innoangel.com",
+      "hq": "Beijing, China",
+      "blurb": "Beijing angel fund founded in 2013. Led an angel+ round for 追光生物 (Jun 2025), joined a biocontrol company's angel round (Jan 2026) and an ultrasound brain-interface seed round (Jun 2026).",
       "call": "Rolling"
     },
     {
@@ -6880,6 +7744,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "k2vc",
+      "name": "K2VC (险峰)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Angel-stage funds, with one arm for life science and healthcare",
+      "url": "https://www.k2vc.com",
+      "hq": "Beijing, China",
+      "blurb": "Angel investor founded in 2010; its K2 淇云 arm, set up in 2016, invests only in early-stage life science and healthcare. K2 Evergreen joined the angel round of 赋澈生物 in February 2025.",
+      "call": "Rolling"
+    },
+    {
       "id": "kairos-ventures",
       "name": "Kairos Ventures",
       "type": "Pre-seed/Seed VC",
@@ -7088,6 +7968,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "lanchi-ventures",
+      "name": "Lanchi Ventures (蓝驰创投)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Neuroscience",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage technology, consumer and healthcare",
+      "url": "https://www.lanchivc.com",
+      "hq": "Beijing and Shanghai, China",
+      "blurb": "Early-stage venture firm that lists healthcare as one of three sectors. With Kangjun Capital, led successive tranches of the USD 10M+ angel round of brain-computer interface company 脑思科技 (May 2026).",
+      "call": "Rolling"
+    },
+    {
       "id": "launch-ny",
       "name": "Launch NY",
       "type": "Pre-seed/Seed VC",
@@ -7101,6 +7997,22 @@ window.CAPITAL_MAP = {
       "url": "https://launchny.org/",
       "hq": "Buffalo, NY, USA",
       "blurb": "Nonprofit venture development organisation that mentors and makes seed investments only in Upstate New York startups through its InvestLocal funds. It posted new activity through December 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "legend-star",
+      "name": "Legend Star (联想之星)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Angel investing in frontier tech and healthcare (biotech, devices)",
+      "url": "https://www.legendstar.com.cn",
+      "hq": "Beijing, China",
+      "blurb": "Early-stage investment and incubation arm of Legend Holdings, founded 2008, with 12 funds and 400+ investments. Healthcare is one of three focus areas; joined a brain-computer interface angel round in Aug 2026.",
       "call": "Rolling"
     },
     {
@@ -7344,6 +8256,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "lyfe-capital",
+      "name": "LYFE Capital (济峰资本)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China, global",
+      "region": "Asia-Pacific",
+      "focus": "Healthcare-only investor; mostly later stage, some angel rounds",
+      "url": "https://www.lyfecapital.com",
+      "hq": "Shanghai, China",
+      "blurb": "Healthcare-only investment firm with offices in Asia and the US. Mainly invests at later stages, but joined the RMB 330M angel round of brain-computer interface company 主动科技 in August 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "madica",
       "name": "Madica",
       "type": "Pre-seed/Seed VC",
@@ -7408,6 +8336,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "matrix-partners-china",
+      "name": "Matrix Partners China (经纬创投)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage venture across technology and healthcare",
+      "url": "https://www.matrixpartners.com.cn",
+      "hq": "Beijing, China",
+      "blurb": "Early-stage venture firm with a healthcare team. Led the angel round of ultrasound brain-computer interface company 华超神控, announced in June 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "mbx-capital",
       "name": "MBX Capital",
       "type": "Pre-seed/Seed VC",
@@ -7421,6 +8365,22 @@ window.CAPITAL_MAP = {
       "url": "https://mbxcapital.com",
       "hq": "USA",
       "blurb": "Early-stage life sciences venture firm that said in December 2025 it had passed $100M in capital commitments. Backs companies working on complex disease linked to toxins and synthetic exposures.",
+      "call": "Rolling"
+    },
+    {
+      "id": "med-fine-capital",
+      "name": "Med-Fine Capital (幂方健康基金)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Healthcare-only fund: biopharma, cell therapy, devices, from seed stage",
+      "url": "http://www.medfinecapital.com",
+      "hq": "Shanghai, China",
+      "blurb": "Healthcare-focused venture fund. Co-led, with Hony Capital, the RMB 100M+ seed round of cell-therapy developer 天宜康医药 announced in March 2026.",
       "call": "Rolling"
     },
     {
@@ -7629,6 +8589,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.modivc.com",
       "hq": "Houston, TX",
       "blurb": "Backs early companies at the intersection of AI, biology, and medicine from the Texas Medical Center.",
+      "call": "Rolling"
+    },
+    {
+      "id": "mosaic-venture-lab-mvl-mosaic-seed-fund",
+      "name": "Mosaic Venture Lab (MVL) / Mosaic Seed Fund",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Taiwan",
+      "region": "Asia-Pacific",
+      "focus": "Deep-tech and healthcare seed investing with NDF co-investment; accelerators",
+      "url": "https://mvl.biz/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Taipei accelerator operator and seed investor whose portfolio includes TrustUs Bioscience, JelloX, InFocus Therapeutics and PETcision. Its seed fund led the NT$60M seed round of NHRI spin-off Taiwan Universe BioMedicine in 2025.",
+      "call": "Rolling"
+    },
+    {
+      "id": "national-development-fund-business-angel-investment-program",
+      "name": "National Development Fund Business Angel Investment Program (國發基金創業天使投資方案)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Up to NT$20M first investment (NT$100M cumulative)",
+      "geo": "Taiwan (or foreign startups operating mainly in Taiwan)",
+      "region": "Asia-Pacific",
+      "focus": "Government co-investment alongside angels; all sectors incl. biomedical",
+      "url": "https://www.angelinvestment.org.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "National Development Fund scheme run by TVCA that co-invests with angel investors in startups under 8 years old. Budget was doubled to NT$10B in Nov 2025 and applications are accepted until end-2030.",
       "call": "Rolling"
     },
     {
@@ -7888,6 +8880,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "nuwa-capital",
+      "name": "Nuwa Capital",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "GCC, wider MENA and Türkiye",
+      "region": "Middle East",
+      "focus": "Early-stage VC with healthtech, mental health, agritech and foodtech holdings",
+      "url": "https://www.nuwacapital.io/",
+      "hq": "Dubai, UAE",
+      "blurb": "Dubai early-stage VC whose portfolio filters include healthtech, mental health, agritech and foodtech (Tuhoon, Mascotte Health). Joined agritech Aydi's $7.5M seed in September 2025.",
+      "call": "Rolling"
+    },
+    {
       "id": "nzgcp-aspire-nz-seed-fund",
       "name": "NZGCP Aspire NZ Seed Fund",
       "type": "Pre-seed/Seed VC",
@@ -8032,6 +9040,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "oriza-holdings",
+      "name": "Oriza Holdings (元禾控股)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "State-backed direct funds and seed arm (Oriza Seed); healthcare and tech",
+      "url": "https://www.oriza.com.cn/",
+      "hq": "Suzhou, China",
+      "blurb": "State-backed investment group in Suzhou Industrial Park; its Oriza Seed arm invests in healthcare and technology. Led the angel+ round of 小闯医疗 (May 2026) and joined the seed round of 生鹜医药 (Dec 2026).",
+      "call": "Rolling"
+    },
+    {
       "id": "osage-university-partners",
       "name": "Osage University Partners",
       "type": "Pre-seed/Seed VC",
@@ -8045,6 +9069,22 @@ window.CAPITAL_MAP = {
       "url": "https://osageuniversitypartners.com",
       "hq": "Bala Cynwyd, PA, USA",
       "blurb": "Invests in spinouts from its partner universities, from seed to growth, in life science and technology. Made new investments in 2026 and manages the Penn–BioNTech seed fund.",
+      "call": "Rolling"
+    },
+    {
+      "id": "otf-scale-oman-future-fund",
+      "name": "OTF Scale (Oman Future Fund)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Idea",
+      "amount": "Up to OMR 40,000 first cheque",
+      "geo": "Oman (Omani founders)",
+      "region": "Middle East",
+      "focus": "Ideation-stage cheques; agritech, foodtech, deep tech and health in scope",
+      "url": "https://www.otf.om/",
+      "hq": "Muscat, Oman",
+      "blurb": "Ideation-stage fund of the Oman Future Fund that writes first cheques of up to OMR 40,000 before a product exists. Sector-open; its 41-company portfolio includes foodtech and healthtech startups.",
       "call": "Rolling"
     },
     {
@@ -8173,6 +9213,22 @@ window.CAPITAL_MAP = {
       "url": "https://pfnyc.org/innovation-and-investments",
       "hq": "New York, NY, USA",
       "blurb": "Investment arm of the Partnership for New York City; it has put $205M into 190+ companies and over $50M into commercial life sciences, including bringing IndieBio to New York. PitchBook lists a March 2026 deal.",
+      "call": "Rolling"
+    },
+    {
+      "id": "pathfinder-h",
+      "name": "Pathfinder H (패스파인더에이치)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage funds incl. green bio (microbiome, alt-food, seeds) and agri-food",
+      "url": "https://www.pathfinderh.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Venture capital firm founded by Money Today in 2016 that mainly backs early-stage companies. Runs agri-food and green-bio funds and was picked in March 2026 as a GP for the agri-food fund of funds (foodtech, green bio).",
       "call": "Rolling"
     },
     {
@@ -8736,6 +9792,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "schmidt",
+      "name": "Schmidt (슈미트)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage mobility, bio, deep tech and digital transformation; TIPS operator",
+      "url": "https://schmidt.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Early-stage investor and TIPS operator owned by DSC Investment, with bio as one of four stated focus areas. Made 16 investments in the year to December 2026; portfolio includes drug developer NEX-I.",
+      "call": "Rolling"
+    },
+    {
       "id": "scifounders",
       "name": "SciFounders",
       "type": "Pre-seed/Seed VC",
@@ -8845,6 +9917,22 @@ window.CAPITAL_MAP = {
       "url": "https://sfccapital.com",
       "hq": "London, UK",
       "blurb": "Seed investor combining an SEIS fund with an angel syndicate. Its site counts 64 medtech companies in the portfolio and cites PitchBook data naming it the UK's most active SEIS fund in 2026. Founders apply online.",
+      "call": "Rolling"
+    },
+    {
+      "id": "shenzhen-capital-group",
+      "name": "Shenzhen Capital Group (深创投)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "State-backed venture group; health industry among its core sectors",
+      "url": "https://www.szvc.com.cn",
+      "hq": "Shenzhen, China",
+      "blurb": "Shenzhen state-backed venture group whose portfolio includes Akeso, RemeGen and BGI. Invested in the angel round of brain-science company 朋睿脑科学 with the Greater Bay Area venture guidance fund (Oct 2026).",
       "call": "Rolling"
     },
     {
@@ -8973,6 +10061,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.speedinvest.com",
       "hq": "Vienna, Austria",
       "blurb": "Pan-European pre-seed and seed firm with sector teams for health and deep tech. Led Rivia's €3M seed (AI analysis for therapy development).",
+      "call": "Rolling"
+    },
+    {
+      "id": "startup-qatar-investment-program-qatar-development-bank",
+      "name": "Startup Qatar Investment Program (Qatar Development Bank)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Up to $1.1M (START); up to $5.5M (GROW)",
+      "geo": "Global; startups launching in or expanding to Qatar",
+      "region": "Global",
+      "focus": "State seed and growth funding; healthtech and agritech are priority sectors",
+      "url": "https://startupqatar.qa/en/investment-program",
+      "hq": "Doha, Qatar",
+      "blurb": "QDB-run programme that funds tech startups with a proof of concept or MVP that set up in Qatar. HealthTech and AgriTech are listed priority sectors; QDB joined healthcare-education startup Dawraty's $2M seed in September 2026.",
       "call": "Rolling"
     },
     {
@@ -9264,6 +10368,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "trinity-innovation-bioventure-singapore-tibs",
+      "name": "Trinity Innovation Bioventure Singapore (TIBS)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Singapore and Asia",
+      "region": "Asia-Pacific",
+      "focus": "Biomedical VC; leads seed rounds for Singapore therapeutics spin-offs",
+      "url": "https://www.trinity-fund.com.sg/",
+      "hq": "Singapore",
+      "blurb": "Licensed biomedical VC fund in the Trinity Innovation Fund group, founded in 2018. Co-led Duke-NUS spin-off Brano Therapeutics' US$6.8M seed in May 2026 and earlier led seed rounds for Tetris Therapeutics and Axcynsis.",
+      "call": "Rolling"
+    },
+    {
       "id": "tubitak-bigg-1812-investment-based-entrepreneurship-programme",
       "name": "TÜBİTAK BiGG (1812 Investment-Based Entrepreneurship Programme)",
       "type": "Pre-seed/Seed VC",
@@ -9440,6 +10560,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "vertex-ventures-china",
+      "name": "Vertex Ventures China (祥峰投资)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage technology and healthcare, including medical devices",
+      "url": "https://www.vertexventures.cn",
+      "hq": "Beijing and Shanghai, China",
+      "blurb": "China arm of the Vertex Holdings venture network; portfolio includes Chipscreen Biosciences and Edge Medical. Sole investor in the angel round of neuromodulation device company 易刻医疗 (Oct 2025).",
+      "call": "Rolling"
+    },
+    {
       "id": "vi-partners",
       "name": "Vi Partners",
       "type": "Pre-seed/Seed VC",
@@ -9453,6 +10589,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.vipartners.ch/",
       "hq": "Altendorf, Switzerland",
       "blurb": "Swiss VC founded with ETH Zurich and McKinsey that invests at seed and Series A. Announced a first close of its Vi-26 fund (target CHF 150M) in January 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "vision-ventures",
+      "name": "Vision Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Saudi Arabia and MENA",
+      "region": "Middle East",
+      "focus": "Sector-agnostic early-stage VC with healthtech, medtech and agritech holdings",
+      "url": "https://visionvc.co/",
+      "hq": "Dammam, Saudi Arabia",
+      "blurb": "Saudi early-stage VC investing at pre-seed to Series A through equity or convertible notes. Its portfolio page tags healthtech, medtech and agritech companies; it led Madeed's $400K pre-seed in January 2026.",
       "call": "Rolling"
     },
     {
@@ -9677,6 +10829,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.ysioscapital.com/",
       "hq": "San Sebastián, Spain",
       "blurb": "Spanish biotech VC. Launched InceptionBio in March 2026, a €100M-target company-creation fund anchored by CDTI to build biotechs from Spanish science, alongside its BioFund vehicles.",
+      "call": "Rolling"
+    },
+    {
+      "id": "yuanbio-venture-capital",
+      "name": "Yuanbio Venture Capital (元生创投)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage drug discovery, medical devices and diagnostics",
+      "url": "https://www.bioventure.com.cn",
+      "hq": "Suzhou, China",
+      "blurb": "Healthcare VC based at Suzhou BioBAY that invests from angel stage. Led angel rounds for a bispecific-antibody developer (Dec 2025) and an ophthalmic laser company (Apr 2026).",
       "call": "Rolling"
     },
     {
@@ -9936,6 +11104,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "celltrion-open-innovation-program-with-seoul-bio-hub",
+      "name": "Celltrion Open Innovation Program (with Seoul Bio Hub)",
+      "type": "Corporate VC",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio and medical startups with technology matching Celltrion R&D needs",
+      "url": "https://www.celltrion.com/ko-kr",
+      "hq": "Incheon, South Korea",
+      "blurb": "Annual programme in which Celltrion selects about four startups for a year of joint research and scale-up support at Seoul Bio Hub. The 2025 cohort was MustBio, Therazyne, Galux and Portrai; a fourth cohort followed in 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "charles-river-incubator-program",
       "name": "Charles River Incubator Program",
       "type": "Corporate VC",
@@ -9968,6 +11152,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "cj-cheiljedang-frontier-labs",
+      "name": "CJ CheilJedang FRONTIER LABS (프론티어랩스)",
+      "type": "Corporate VC",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Up to ₩300M initial; follow-on available",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Agri-food startups: ingredients, alternative foods, distribution, F&B",
+      "url": "https://www.cj.co.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "CJ CheilJedang's agri-food accelerator run with CJ Investment and Mark & Company. Batch 6 (announced Aug 2026) picked four startups from about 260 applicants, each eligible for up to ₩300M plus mentoring.",
+      "call": "Cohorts"
+    },
+    {
       "id": "corteva-catalyst",
       "name": "Corteva Catalyst",
       "type": "Corporate VC",
@@ -9997,6 +11197,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.csl.com/research-and-development/awards-grants-and-initiatives/csl-rai",
       "hq": "Melbourne, Australia",
       "blurb": "Annual CSL call that funds early-stage research at universities, institutes and start-ups with up to US$400,000 over two years. The 2026 round took abstracts until February 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "daewoong-innobear-contest",
+      "name": "Daewoong Innobear Contest (대웅 이노베어 공모전)",
+      "type": "Corporate VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Drugs, gene/cell therapy, organoids, DDS, medtech and pet health startups",
+      "url": "https://slashpage.com/dw-innobear",
+      "hq": "Seoul, South Korea",
+      "blurb": "Daewoong Pharmaceutical's open-innovation contest with three tracks: pre-founder and incorporation support (TIPS-linked), strategic equity investment, and joint research. Fifth round took applications to 28 Feb 2026.",
       "call": "Recurring"
     },
     {
@@ -10076,7 +11292,7 @@ window.CAPITAL_MAP = {
       "focus": "Therapeutics",
       "url": "https://www.lilly.com/science/partners/catalyze-360",
       "hq": "Indianapolis",
-      "blurb": "Engages preclinical biotechs early with Gateway Labs space, strategic capital and R&D access across therapeutic areas.",
+      "blurb": "Engages preclinical biotechs early with Gateway Labs space, strategic capital and R&D access across therapeutic areas. Gateway Labs opened a Beijing site in March 2025, its first outside the US.",
       "call": "Rolling"
     },
     {
@@ -10109,6 +11325,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.gv.com",
       "hq": "Mountain View",
       "blurb": "Alphabet's fund backs life-science and health startups from seed onward, with physician and PhD investing partners.",
+      "call": "Rolling"
+    },
+    {
+      "id": "industrial-technology-investment-corporation-itic",
+      "name": "Industrial Technology Investment Corporation (ITIC, 創新工業技術移轉公司)",
+      "type": "Corporate VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Taiwan and global",
+      "region": "Asia-Pacific",
+      "focus": "ITRI venture arm; biotech/health is one of its portfolio sectors",
+      "url": "https://itic.com.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Venture capital arm of the Industrial Technology Research Institute, founded in 1979, investing across stages including ITRI spin-offs. Lists Biotech/Health as a portfolio sector and joined Ascendo Biotechnology's Series A in 2026.",
       "call": "Rolling"
     },
     {
@@ -10158,6 +11390,22 @@ window.CAPITAL_MAP = {
       "hq": "Tokyo, Japan",
       "blurb": "Kirin Holdings' JPY 5 billion corporate venture fund for health science startups, run with Global Brain. Its site shows activity in 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "l-camp-future-food-lotte-ventures",
+      "name": "L-CAMP Future Food (미래식단, Lotte Ventures)",
+      "type": "Corporate VC",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "PoC funding up to ₩7M + investment linkage",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Foodtech startups: new foods, manufacturing, distribution, by-product upcycling",
+      "url": "https://www.lotteventures.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Foodtech open-innovation programme of Lotte Ventures and the Korea Agriculture Technology Promotion Agency with Lotte Wellfood and Lotte R&D Center. The sixth cohort took applications to 31 March 2026.",
+      "call": "Cohorts"
     },
     {
       "id": "labcorp-venture-fund",
@@ -10333,6 +11581,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.merck.com/research/business-development-and-licensing/mrl-ventures-fund/",
       "hq": "Cambridge, MA",
       "blurb": "Merck's early-stage fund creates and backs seed and preclinical therapeutics companies across all modalities from breakthrough science.",
+      "call": "Rolling"
+    },
+    {
+      "id": "naver-d2sf",
+      "name": "NAVER D2SF",
+      "type": "Corporate VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea, US",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage tech startups incl. digital health and health AI",
+      "url": "https://d2sf.naver.com/ko",
+      "hq": "Seongnam, South Korea",
+      "blurb": "NAVER's early-stage investment arm. Health holdings include Soundable Health and Nuvilab (follow-on, March 2026), Doing Lab, Atommerce and Amo Lab; NAVER said it would keep sourcing early startups in 2026.",
       "call": "Rolling"
     },
     {
@@ -10640,6 +11904,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "viva-bioinnovator",
+      "name": "Viva BioInnovator (维亚生物创新中心)",
+      "type": "Corporate VC",
+      "sector": "Therapeutics",
+      "capital": "Mixed",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China, global",
+      "region": "Asia-Pacific",
+      "focus": "Equity-for-services incubation of drug discovery start-ups",
+      "url": "https://www.vivabioinnovator.com",
+      "hq": "Shanghai, China",
+      "blurb": "Investment and incubation arm of CRO Viva Biotech (1873.HK). Provides cash and in-kind drug discovery services in exchange for equity; 93 companies invested and incubated by the end of 2025, per the 2025 annual report.",
+      "call": "Rolling"
+    },
+    {
       "id": "vylor-edge",
       "name": "Vylor Edge",
       "type": "Corporate VC",
@@ -10670,6 +11950,22 @@ window.CAPITAL_MAP = {
       "hq": "Dhahran, Saudi Arabia",
       "blurb": "Aramco's US$500M venture fund providing seed and growth funding. Led a US$10M pre-Series A round for cell-therapy manufacturing company Kure Cells in October 2025 and a US$3M seed round for KAUST spinout Terraxy in 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "yuhan-innovation-program-yip",
+      "name": "Yuhan Innovation Program (YIP, 유한 이노베이션 프로그램)",
+      "type": "Corporate VC",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to ₩100M per project",
+      "geo": "South Korea (university and public research institute scientists)",
+      "region": "Asia-Pacific",
+      "focus": "Basic research: drug target discovery, platform technology, synthesis methods",
+      "url": "https://www.yuhan.co.kr/Online_Research/Notice/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Yuhan Corporation's open-innovation call for basic researchers, run since 2022. The fourth call (May 2025) selected 13 projects, bringing the total to 76; promising projects get follow-on research support.",
+      "call": "Recurring"
     },
     {
       "id": "zeiss-ventures",
@@ -11008,6 +12304,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "celltech-innovation-celltech-accelerator-celltech-fund-i",
+      "name": "CellTech Innovation (CellTech Accelerator / CellTech Fund I)",
+      "type": "Venture Studio",
+      "sector": "Therapeutics",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Taiwan, Japan, Asia",
+      "region": "Asia-Pacific",
+      "focus": "Cell and gene therapy and regenerative-medicine startups",
+      "url": "https://genecelltech.com/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Cell and gene therapy accelerator and venture studio with a dedicated fund, offering preclinical, GMP/GTP and clinical guidance. Its site lists portfolio companies and shows applications as open.",
+      "call": "Rolling"
+    },
+    {
       "id": "cites-centro-de-innovacion-tecnologica-empresarial-y-social",
       "name": "CITES (Centro de Innovación Tecnológica, Empresarial y Social)",
       "type": "Venture Studio",
@@ -11248,6 +12560,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "myriad-partners",
+      "name": "Myriad Partners (미리어드파트너스)",
+      "type": "Venture Studio",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Planned company creation and acceleration for bio/medical ventures",
+      "url": "https://www.myriadpn.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Bio-specialist accelerator that builds companies through planned venture creation and runs the Myriad accelerator programme. Chosen in April 2025 as a GP for the Korea Fund of Funds early-stage small-fund track.",
+      "call": "Rolling"
+    },
+    {
       "id": "neosci-ventures-nsv",
       "name": "NeoSci Ventures (NSV)",
       "type": "Venture Studio",
@@ -11309,6 +12637,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.orangegrovebio.com",
       "hq": "Cincinnati, OH, USA",
       "blurb": "Creates and funds preclinical therapeutics companies around technologies licensed from partner universities such as the University of Chicago and Cincinnati Children's, run by an in-house development team.",
+      "call": "Rolling"
+    },
+    {
+      "id": "origgin-ventures-origgin-capital",
+      "name": "Origgin Ventures (Origgin Capital)",
+      "type": "Venture Studio",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Idea",
+      "amount": "Varies (pre-seed)",
+      "geo": "Singapore and Asia (university and research-institute IP)",
+      "region": "Asia-Pacific",
+      "focus": "Venture co-creation from university IP; medtech and agri-food among sectors",
+      "url": "https://www.origgin.com/",
+      "hq": "Singapore",
+      "blurb": "Deep-tech venture creator that co-founds spin-offs from university research and funds them at pre-seed. Its S$30M Fund 2, launched in July 2025, lists medtech and agri-food among target sectors for up to 50 startups.",
       "call": "Rolling"
     },
     {
@@ -11389,6 +12733,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.samsaracap.com",
       "hq": "Palo Alto, CA",
       "blurb": "Takes a long-term company-building approach, partnering with scientist-entrepreneurs to translate advances into new therapeutics companies.",
+      "call": "Rolling"
+    },
+    {
+      "id": "sanabil-venture-studio-by-redesign-health",
+      "name": "Sanabil Venture Studio by Redesign Health",
+      "type": "Venture Studio",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Idea",
+      "amount": "Varies (formation capital; first company raised $2.5M pre-seed)",
+      "geo": "Saudi Arabia",
+      "region": "Middle East",
+      "focus": "Healthcare company creation with founders in the Kingdom",
+      "url": "https://www.redesignhealth.com/sanabil-studio-by-redesign-health",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "Healthcare venture studio set up in January 2025 by PIF-owned Sanabil Investments and Redesign Health to launch at least 20 companies. Provides formation capital; first company Nuxera AI took a $2.5M pre-seed in October 2025.",
       "call": "Rolling"
     },
     {
@@ -12544,6 +13904,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "korea-university-technology-holdings",
+      "name": "Korea University Technology Holdings (고려대학교기술지주)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Seed investment in university-linked startups; large bio/medical share",
+      "url": "https://www.kuholdings.co.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Korea University's technology holding company; most of its roughly 100 investments are seed rounds and many are bio/medical. Seed-funded AEAC Bio in Nov 2026 and signed a bio-health startup pact with JNPMEDI in Jan 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "kst-holdings",
+      "name": "KST Holdings (한국과학기술지주)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "₩50M–₩1.5B",
+      "geo": "South Korea (companies built on government research institute technology)",
+      "region": "Asia-Pacific",
+      "focus": "Seed and pre-A for spinouts of public research institutes, incl. advanced bio",
+      "url": "https://www.kstholdings.co.kr/",
+      "hq": "Daejeon, South Korea",
+      "blurb": "Technology holding company set up in 2013 by government-funded research institutes. Founds and funds spinouts at seed and pre-A; bio holdings include Healthbiome and Ecurebio (KRIBB technology, 2026).",
+      "call": "Rolling"
+    },
+    {
       "id": "kyoto-university-innovation-capital-kyoto-icap",
       "name": "Kyoto University Innovation Capital (Kyoto-iCAP)",
       "type": "University/Gap Fund",
@@ -12558,6 +13950,22 @@ window.CAPITAL_MAP = {
       "hq": "Kyoto, Japan",
       "blurb": "Kyoto University's wholly owned VC arm. Established its third fund (Innovation Kyoto 2026 LP, up to JPY 20B, 15-year life) in 2026 to back deep-tech university start-ups.",
       "call": "Rolling"
+    },
+    {
+      "id": "live-ventures-duke-nus-medical-school",
+      "name": "LIVE Ventures (Duke-NUS Medical School)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Idea",
+      "amount": "Project awards from a S$20M pool; S$500K first spin-off investment",
+      "geo": "Singapore (Duke-NUS research and spin-offs)",
+      "region": "Asia-Pacific",
+      "focus": "Post-proof-of-concept project funding and spin-off investment",
+      "url": "https://www.duke-nus.edu.sg/innovation/teams/live-ventures",
+      "hq": "Singapore",
+      "blurb": "S$20M incubator launched by Duke-NUS in July 2024 to fund research projects one to two years past proof of concept and to invest in spin-offs. Made its first direct investment, S$500K into Brano Therapeutics, in May 2026.",
+      "call": "Recurring"
     },
     {
       "id": "lsec-venture-grant-program-uc-berkeley",
@@ -12685,6 +14093,22 @@ window.CAPITAL_MAP = {
       "url": "https://cfe.umich.edu/mbvf",
       "hq": "Ann Arbor, MI, USA",
       "blurb": "University of Michigan fund that makes seed equity investments, typically $100K–$300K, in life science startups with U-M licensed intellectual property.",
+      "call": "Rolling"
+    },
+    {
+      "id": "mirae-holdings",
+      "name": "Mirae Holdings (미래과학기술지주)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea (KAIST, UNIST, GIST and DGIST research-based startups)",
+      "region": "Asia-Pacific",
+      "focus": "Seed deep-tech spinouts of four science institutes; bio investments",
+      "url": "https://miraeholding.com/",
+      "hq": "Daejeon, South Korea",
+      "blurb": "Joint technology holding company of KAIST, UNIST, GIST and DGIST and a TIPS operator. Invests at seed in research spinouts, including bio companies Liflex Science, Arcgen Biosciences and Apollon; new funds formed in 2025.",
       "call": "Rolling"
     },
     {
@@ -13104,6 +14528,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "pku-bth-biopic-seed-project",
+      "name": "PKU BTH-BIOPIC Seed Project (北京大学京津冀生物医学前沿创新中心种子项目)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "RMB 1M per project",
+      "geo": "China (Peking University researchers)",
+      "region": "Asia-Pacific",
+      "focus": "Translational biomedical projects by Peking University faculty",
+      "url": "https://bth.biopic.pku.edu.cn",
+      "hq": "Tianjin, China",
+      "blurb": "Seed projects of the biomedical innovation centre built by Peking University and Tianjin's Beichen District. RMB 1M per project for up to three years, open to Peking University faculty; the 2026 call closed 31 Aug 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "polytechnique-ventures-ii",
       "name": "Polytechnique Ventures II",
       "type": "University/Gap Fund",
@@ -13118,6 +14558,22 @@ window.CAPITAL_MAP = {
       "hq": "Palaiseau, France",
       "blurb": "Alumni-backed fund for the École Polytechnique ecosystem, at €28M in July 2026 toward a €30M–€40M target. Set aside 5% for pre-seed cheques; portfolio includes biotechs bYoRNA and One Biosciences.",
       "call": "Rolling"
+    },
+    {
+      "id": "postech-holdings",
+      "name": "POSTECH Holdings (포스텍홀딩스)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea (startups under 7 years; strong in Pohang/Daegu-Gyeongbuk)",
+      "region": "Asia-Pacific",
+      "focus": "Seed investment and TIPS linkage for deep tech incl. bio-healthcare",
+      "url": "https://www.postechholdings.com/",
+      "hq": "Pohang, South Korea",
+      "blurb": "POSTECH's technology holding company and a TIPS operator since 2016, investing mainly at seed with a large bio-healthcare share. Named a regional TIPS operator in Sept 2025; ran a deep-tech call (bio included) to 21 June 2026.",
+      "call": "Recurring"
     },
     {
       "id": "programa-inova-fiocruz",
@@ -13232,6 +14688,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "riyadh-valley-company-rvc-king-saud-university",
+      "name": "Riyadh Valley Company (RVC, King Saud University)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Saudi Arabia; global via funds",
+      "region": "Middle East",
+      "focus": "KSU investment arm; biotech and healthcare is a named venture sector",
+      "url": "https://rvc.com.sa/en/investments/venture-capital-investments/",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "Investment arm of King Saud University with biotechnology and healthcare as a named venture sector. Backed the KSU–SparkLabs early-stage fund (first cohort graduated September 2026) and runs the KSU Angel Investors Program.",
+      "call": "Rolling"
+    },
+    {
       "id": "roberts-innovation-fund-yale-ventures",
       "name": "Roberts Innovation Fund (Yale Ventures)",
       "type": "University/Gap Fund",
@@ -13261,6 +14733,54 @@ window.CAPITAL_MAP = {
       "url": "https://www.sfu.ca/sfunews/stories/2026/05/sfu-launches--15m-fund-with-inbc-to-invest-in-spin-off-ventures-.html",
       "hq": "Burnaby, Canada",
       "blurb": "Fund announced on 12 May 2026 by Simon Fraser University with a C$7.5M commitment matched by provincial investor InBC. Backs ventures from SFU researchers, students and alumni in life sciences, deep tech and cleantech.",
+      "call": "Rolling"
+    },
+    {
+      "id": "shenzhen-bay-laboratory-proof-of-concept-fund",
+      "name": "Shenzhen Bay Laboratory Proof-of-Concept Fund (深圳湾实验室概念验证基金)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to RMB 3M per project",
+      "geo": "Shenzhen, China",
+      "region": "Asia-Pacific",
+      "focus": "Target validation, drug discovery and device prototypes",
+      "url": "https://www.szbl.ac.cn",
+      "hq": "Shenzhen, China",
+      "blurb": "Funds proof-of-concept work in life information, biomedicine and medical devices by Shenzhen Bay Laboratory and SMART teams and external partners. Open all year with quarterly review; companies co-fund at least 50%.",
+      "call": "Rolling"
+    },
+    {
+      "id": "sjtu-biomedical-proof-of-concept-center",
+      "name": "SJTU Biomedical Proof-of-Concept Center (上海交通大学生物医药概念验证中心)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "China (Shanghai Jiao Tong University teams)",
+      "region": "Asia-Pacific",
+      "focus": "Proof-of-concept projects in biomedicine and medical engineering",
+      "url": "https://aitri.sjtu.edu.cn",
+      "hq": "Shanghai, China",
+      "blurb": "Shanghai-government-backed proof-of-concept centre at Shanghai Jiao Tong University. Issued project calls in May and November 2025 for staff and student teams; its first batch funded more than ten projects.",
+      "call": "Recurring"
+    },
+    {
+      "id": "snu-technology-holdings",
+      "name": "SNU Technology Holdings (서울대학교기술지주)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage investment, TIPS and accelerating for SNU-linked startups",
+      "url": "https://snutechholdings.snu.ac.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Seoul National University's investment arm, founded 2008. Invests early in SNU-linked and other startups, operates TIPS and an accelerating programme, and takes investment-review requests online; made 35 investments in 2024.",
       "call": "Rolling"
     },
     {
@@ -13309,6 +14829,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.uio.no/english/research/strategic-research-areas/life-science/innovation/spark/",
       "hq": "Oslo, Norway",
       "blurb": "Two-year innovation programme led by UiO:Life Science with Inven2, modelled on Stanford SPARK, giving milestone-based funding and industry mentors. The 2025 round's results came in February 2026; the next call closed in November.",
+      "call": "Recurring"
+    },
+    {
+      "id": "spark-taiwan",
+      "name": "SPARK Taiwan (生醫與醫材轉譯加值人才培訓計畫)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Taiwan (anchor universities and their research teams)",
+      "region": "Asia-Pacific",
+      "focus": "Biomedical and medtech translation training and project funding",
+      "url": "https://www.spark.org.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "NSTC programme modelled on Stanford SPARK that funds anchor universities to coach and fund translational drug and device teams toward licensing or spin-offs. The 2026 SPARK Anchor University call closed 8 June 2026.",
       "call": "Recurring"
     },
     {
@@ -13952,6 +15488,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "yonsei-university-biohealth-technology-holdings",
+      "name": "Yonsei University BioHealth Technology Holdings (연세대학교 바이오헬스기술지주회사)",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio-health spinouts and startups around Yonsei Health System (Severance)",
+      "url": "https://ysubioholdings.com/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Bio-health technology holding company of Yonsei University, founded 2021. Co-manages the ₩9B Severance–InnoCube fund, ran a 2025 startup competition with InnoCube and made seed investments in 2025 and 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "a-star",
       "name": "A*STAR",
       "type": "Government Grant",
@@ -13998,6 +15550,22 @@ window.CAPITAL_MAP = {
       "hq": "Saskatoon, Canada",
       "blurb": "Self-replenishing fund run by Saskatchewan's bioscience association since 1989, backed by federal and provincial funding under a 2023–28 plan. Invests in tranches tied to milestones.",
       "call": "Rolling"
+    },
+    {
+      "id": "agri-food-venture-nurturing-support-koat",
+      "name": "Agri-Food Venture Nurturing Support (농식품 벤처육성 지원사업, KOAT)",
+      "type": "Government Grant",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Commercialisation funds for agri-food pre-founders and startups",
+      "url": "https://www.a-startups.or.kr/",
+      "hq": "Iksan, South Korea",
+      "blurb": "Korea Agriculture Technology Promotion Agency programme with separate 2026 calls for pre-founders, startups and advanced-technology ventures (21 Jan–23 Feb 2026). The agency also runs agri-food accelerators and green-bio support.",
+      "call": "Recurring"
     },
     {
       "id": "alberta-innovates-accelerating-innovations-into-care-aice",
@@ -14238,6 +15806,22 @@ window.CAPITAL_MAP = {
       "hq": "US (BARDA, HHS)",
       "blurb": "BARDA DRIVe's EZ-BAA (awards under $750K) funds early health-security technologies, but all EZ-BAA areas of interest are closed as of Dec 2026; only Plus-phase abstracts from prior awardees are accepted.",
       "call": "Closed"
+    },
+    {
+      "id": "bio-i-corps",
+      "name": "Bio I-Corps (바이오아이코어사업)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind (training and travel costs; no matching for pre-founder teams)",
+      "geo": "South Korea (bio pre-founder teams and startups under 7 years)",
+      "region": "Asia-Pacific",
+      "focus": "Customer-discovery training in Korea and the US for bio founder teams",
+      "url": "https://www.k-startup.go.kr/",
+      "hq": "Daejeon, South Korea",
+      "blurb": "Government-backed I-Corps programme for bio teams: intensive early-stage training in Korea, about two weeks of US-based training and BIO USA participation. The 2026 call ran 10 Feb–11 Mar 2026.",
+      "call": "Recurring"
     },
     {
       "id": "bioinnovate-africa",
@@ -14496,6 +16080,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "challenge-for-all-in-bio-ministry-of-smes-and-startups",
+      "name": "Challenge for All in Bio (모두의 챌린지 바이오, Ministry of SMEs and Startups)",
+      "type": "Government Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "Up to ₩100M",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Bio startups matched with Yuhan, GC Biopharma and Chong Kun Dang for PoC",
+      "url": "https://www.k-startup.go.kr/",
+      "hq": "Sejong, South Korea",
+      "blurb": "Public-private open-innovation call announced June 2026. Selected bio startups get up to ₩100M in commercialisation funds plus mentoring and proof-of-concept work with Yuhan, GC Biopharma or Chong Kun Dang.",
+      "call": "Recurring"
+    },
+    {
       "id": "cihr",
       "name": "CIHR",
       "type": "Government Grant",
@@ -14736,6 +16336,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "dips-1000-bio-track-kit",
+      "name": "DIPS 1000+ Bio Track (초격차 스타트업 프로젝트 바이오 분야, KIT)",
+      "type": "Government Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "Up to ₩600M over 3 years",
+      "geo": "South Korea (startups within 10 years of founding)",
+      "region": "Asia-Pacific",
+      "focus": "Deep-tech bio and new-drug startups; commercialisation funds and R&D links",
+      "url": "https://www.kitox.re.kr/",
+      "hq": "Daejeon, South Korea",
+      "blurb": "Ministry of SMEs and Startups deep-tech programme whose bio (life science and new drug) track is run by the Korea Institute of Toxicology. The 2026 call closed 23 Jan and 19 companies were selected in April 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "dod-sbir-sttr-defense-health-agency-chem-bio-defense-army-afwerx-darpa",
       "name": "DoD SBIR/STTR (Defense Health Agency, Chem-Bio Defense, Army, AFWERX, DARPA)",
       "type": "Government Grant",
@@ -14830,6 +16446,22 @@ window.CAPITAL_MAP = {
       "hq": "Fort Belvoir, VA, USA",
       "blurb": "Defense Threat Reduction Agency's standing announcement (HDTRA125S0001, FY2025–2034) for research on diagnostics, medical countermeasures and detection. New topics were added in January 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "early-stage-startup-package-deep-tech-bio-health-track-incheon-ccei",
+      "name": "Early-Stage Startup Package – Deep Tech Bio·Health Track (초기창업패키지 딥테크 바이오·헬스, Incheon CCEI)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Avg ₩130M, up to ₩150M",
+      "geo": "South Korea (startups up to 3 years old)",
+      "region": "Asia-Pacific",
+      "focus": "Commercialisation grants for deep-tech bio and health startups",
+      "url": "https://ccei.creativekorea.or.kr/incheon/",
+      "hq": "Incheon, South Korea",
+      "blurb": "Ministry of SMEs and Startups grant for startups up to three years old. Incheon Creative Economy Innovation Center runs the 2026 deep-tech bio·health track, selecting about 30 startups with commercialisation funds.",
+      "call": "Recurring"
     },
     {
       "id": "eic-accelerator",
@@ -16576,6 +18208,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "nstc-applied-research-seedling-project",
+      "name": "NSTC Applied Research Seedling Project (應用型研究育苗專案計畫)",
+      "type": "Government Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Taiwan (university and research-institute investigators)",
+      "region": "Asia-Pacific",
+      "focus": "Drug and medical-device translational projects; cancer and major diseases",
+      "url": "https://www.nstc.gov.tw/bio/ch",
+      "hq": "Taipei, Taiwan",
+      "blurb": "NSTC Life Sciences call that funds applied drug and medical-device research intended to move into industry and seed new companies. The 2026 (ROC 115) call closed 2 March 2026 with projects starting 1 July 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "nstc-research-to-startup-program",
+      "name": "NSTC Research-to-Startup Program (科研創業計畫: 萌芽案 / 拔尖案)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "~NT$8M (Germination) or ~NT$15M (Elite) per year",
+      "geo": "Taiwan (university and research-institute teams)",
+      "region": "Asia-Pacific",
+      "focus": "Academic spin-off formation grants; biomedical cases accepted",
+      "url": "https://exp.stpi.narl.org.tw/project/TGP/index",
+      "hq": "Taipei, Taiwan",
+      "blurb": "National Science and Technology Council grants that take academic research to a commercial prototype and spin-off company. Round 115-2 took applications in Jan-Feb 2026; drug or device cases needing approval apply to the Elite track.",
+      "call": "Recurring"
+    },
+    {
       "id": "nsw-biosciences-fund",
       "name": "NSW Biosciences Fund",
       "type": "Government Grant",
@@ -17070,6 +18734,22 @@ window.CAPITAL_MAP = {
       "hq": "Riyadh, Saudi Arabia",
       "blurb": "National body for health research funding in Saudi Arabia. Lists grants and initiatives such as an applied-outcomes programme for specialised diseases (2024–2025) and a disability research funding initiative.",
       "call": "Recurring"
+    },
+    {
+      "id": "sbir-taiwan-small-business-innovation-research",
+      "name": "SBIR Taiwan (Small Business Innovation Research, 小型企業創新研發計畫)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Phase 1 up to NT$1.5M; Phase 2 up to NT$12M",
+      "geo": "Taiwan (registered SMEs)",
+      "region": "Asia-Pacific",
+      "focus": "R&D grants for SMEs in any industry, including biotech and pharma",
+      "url": "https://sbir.sme.gov.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Ministry of Economic Affairs SME and Startup Administration grant for small-company R&D, open year-round with monthly review batches. Caps were raised in 2026 to NT$1.5M for Phase 1 and NT$12M for Phase 2.",
+      "call": "Rolling"
     },
     {
       "id": "sbri-healthcare",
@@ -18896,6 +20576,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "daewoong-foundation-young-medical-scientist-research-grant",
+      "name": "Daewoong Foundation Young Medical Scientist Research Grant (대웅재단 신진의과학자 학술연구지원사업)",
+      "type": "Philanthropic Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to ₩50M per project",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Research projects by early-career medical scientists; IP stays with researcher",
+      "url": "https://www.daewoongfoundation.or.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Daewoong Foundation grant for young medical scientists. Twenty projects were selected in January 2026 with up to ₩50M each, and a new call ran in Oct–Nov 2026; results belong to the researchers.",
+      "call": "Recurring"
+    },
+    {
       "id": "damon-runyon-cancer-research-foundation",
       "name": "Damon Runyon Cancer Research Foundation",
       "type": "Philanthropic Grant",
@@ -20320,6 +22016,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "lim-sung-ki-foundation-rare-disease-research-grant",
+      "name": "Lim Sung-ki Foundation Rare Disease Research Grant (임성기재단 희귀난치성질환 연구지원사업)",
+      "type": "Philanthropic Grant",
+      "sector": "Rare & Genetic Disease",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to ₩200M per year for 3 years",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Basic and clinical research on rare intractable diseases",
+      "url": "https://www.limfoundation.or.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Foundation named for Hanmi Pharmaceutical's founder. Its annual rare-disease call (1 May–31 July) funds work from disease mechanism to target and candidate discovery; 2025 and 2026 awards each gave ₩600M over three years.",
+      "call": "Recurring"
+    },
+    {
       "id": "longevity-impetus-grants-norn-group",
       "name": "Longevity Impetus Grants (Norn Group)",
       "type": "Philanthropic Grant",
@@ -21472,6 +23184,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "samsung-future-technology-development-program",
+      "name": "Samsung Future Technology Development Program (삼성미래기술육성사업)",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "South Korea (researchers at Korean universities and public institutes)",
+      "region": "Asia-Pacific",
+      "focus": "Basic science (incl. life science), materials and ICT research proposals",
+      "url": "https://www.samsungstf.org/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Samsung-funded programme running since 2013 that had backed 880 research projects with ₩1.14 trillion by November 2025. Selects projects in half-yearly rounds; 2025 second-half awards included biomedical device research.",
+      "call": "Recurring"
+    },
+    {
       "id": "sarcoma-foundation-of-america",
       "name": "Sarcoma Foundation of America",
       "type": "Philanthropic Grant",
@@ -21661,6 +23389,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.stroke.org.uk/research/our-funding-schemes",
       "hq": "London, UK",
       "blurb": "UK charity funding stroke research through project grants and fellowship schemes under a 2026–2031 strategy.",
+      "call": "Recurring"
+    },
+    {
+      "id": "suh-kyungbae-science-foundation",
+      "name": "Suh Kyungbae Science Foundation (서경배과학재단)",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to ₩500M per year for 5 years",
+      "geo": "South Korea (early-career Korean life scientists)",
+      "region": "Asia-Pacific",
+      "focus": "Long-term basic life-science research by newly independent investigators",
+      "url": "https://www.suhf.org/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Private foundation funded by Amorepacific chairman Suh Kyungbae. Selects a few early-career life scientists each year for five-year grants; three chosen in 2025 and four in 2026.",
       "call": "Recurring"
     },
     {
@@ -22720,6 +24464,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "posco-science-fellowship",
+      "name": "POSCO Science Fellowship (포스코사이언스펠로십)",
+      "type": "Fellowship",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "₩100M over 2 years",
+      "geo": "South Korea (faculty within 36 months of appointment at Korean universities)",
+      "region": "Asia-Pacific",
+      "focus": "Early-career scientists in basic science incl. life science",
+      "url": "https://www.postf.org/science/purpose",
+      "hq": "Seoul, South Korea",
+      "blurb": "POSCO TJ Park Foundation fellowship for newly appointed faculty in mathematics, physics, chemistry, life science and applied fields. The 18th cohort of 32 fellows was named in October 2026 after a March–May call.",
+      "call": "Recurring"
+    },
+    {
       "id": "royal-academy-of-engineering-enterprise-fellowships",
       "name": "Royal Academy of Engineering Enterprise Fellowships",
       "type": "Fellowship",
@@ -23104,6 +24864,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "angelcentral",
+      "name": "AngelCentral",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies (member syndicates)",
+      "geo": "Singapore and Southeast Asia",
+      "region": "Asia-Pacific",
+      "focus": "Generalist angel network; first biotech syndicate closed in 2026",
+      "url": "https://www.angelcentral.co/",
+      "hq": "Singapore",
+      "blurb": "Singapore angel network with pitch days, workshops and syndication; members have invested over $40M. Closed its first biotech syndicate, into immunotherapy startup RyboDyn's seed round, in July 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "angellist-biotech-syndicates",
       "name": "AngelList (biotech syndicates)",
       "type": "Angel/Syndicate",
@@ -23197,6 +24973,22 @@ window.CAPITAL_MAP = {
       "url": "https://archangelsonline.com",
       "hq": "Edinburgh, UK",
       "blurb": "Angel syndicate operating since 1992 that backs Scottish B2B technology and life sciences companies. It reported £41.1M raised for Scottish companies in 2025 with co-investors, including a seed round for 1nhaler.",
+      "call": "Rolling"
+    },
+    {
+      "id": "ard-partners",
+      "name": "Ard Partners (아드파트너스)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "South Korea",
+      "region": "Asia-Pacific",
+      "focus": "Doctor-led project funds for bio-healthcare ventures",
+      "url": "https://www.ardpartners.co.kr/",
+      "hq": "Seongnam, South Korea",
+      "blurb": "Investment group of about 100 physicians (MD Angels) that forms a private project fund of up to 49 members for each bio-healthcare deal. Reported ₩32B deployed across 19 active portfolio companies in July 2026.",
       "call": "Rolling"
     },
     {
@@ -23680,6 +25472,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "doha-tech-angels-dta",
+      "name": "Doha Tech Angels (DTA)",
+      "type": "Angel/Syndicate",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "$25K–$250K (reported)",
+      "geo": "Qatar, MENA and emerging markets",
+      "region": "Middle East",
+      "focus": "Angel club; digital health is a recurring portfolio theme",
+      "url": "https://dta.qa/",
+      "hq": "Doha, Qatar",
+      "blurb": "Qatari angel investment club with monthly pitch nights for seed to Series A tech startups. Health holdings include Droobi Health, Tuhoon, MedEasy, Praava Health and Oladoc; a February 2026 deal is on record.",
+      "call": "Rolling"
+    },
+    {
       "id": "dubai-angel-investors",
       "name": "Dubai Angel Investors",
       "type": "Angel/Syndicate",
@@ -23741,6 +25549,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.equitygap.co.uk",
       "hq": "Edinburgh, UK",
       "blurb": "Angel syndicate matching private investors with early-stage Scottish companies, often alongside Scottish Enterprise. Backed lentiviral vector company Lentitek's £725K round.",
+      "call": "Rolling"
+    },
+    {
+      "id": "falak-angels-falak-investment-hub",
+      "name": "Falak Angels (Falak Investment Hub)",
+      "type": "Angel/Syndicate",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Saudi Arabia and MENA",
+      "region": "Middle East",
+      "focus": "Angel network and syndicates; healthtech among sectors backed",
+      "url": "https://falak.sa/en",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "Riyadh angel network run by Falak Investment Hub with bi-monthly pitch events, syndicates and its AngelSpace platform. Health deals include Thakaa Med (September 2024) and BookaHospi (December 2025).",
       "call": "Rolling"
     },
     {
@@ -24336,6 +26160,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "ntutec-angels",
+      "name": "NTUTEC Angels (台大天使會)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies (members invest individually)",
+      "geo": "Taiwan",
+      "region": "Asia-Pacific",
+      "focus": "Early-stage startups pitching via NTUTEC, incl. biotech and medtech",
+      "url": "https://tec.ntu.edu.tw/en/angel",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Angel club of NTU's Entrepreneurship Center whose fee-paying members hear early-stage pitches and invest individually. Its page lists a biotech AI-diagnostics deal in 2025 Q4 and a surgical-navigation deal in 2026 Q1.",
+      "call": "Rolling"
+    },
+    {
       "id": "nufund-venture-group",
       "name": "NuFund Venture Group",
       "type": "Angel/Syndicate",
@@ -24589,6 +26429,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.startangels.ch",
       "hq": "Zurich, Switzerland",
       "blurb": "Non-profit Swiss angel network with 150+ members and monthly pitch events. Medtech is a named focus; latest tracked deal is Scanvio Medical's seed round in July 2025.",
+      "call": "Rolling"
+    },
+    {
+      "id": "sustainable-impact-capital-sic",
+      "name": "Sustainable Impact Capital (SIC 永續影響力投資)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Taiwan and global",
+      "region": "Asia-Pacific",
+      "focus": "Impact angel network; healthcare and agri-tech among six focus sectors",
+      "url": "https://sicglobal.net/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Angel network of entrepreneur-investors founded in 2022 with chapters in Taipei, Kaohsiung, Taichung, Singapore and Silicon Valley. Portfolio includes CancerFree Biotech; holds monthly pitch events, some with TMU Biomed Accelerator.",
       "call": "Rolling"
     },
     {
@@ -25008,6 +26864,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "china-innovation-and-entrepreneurship-competition-biomedicine-and-synb",
+      "name": "China Innovation and Entrepreneurship Competition, biomedicine and synbio tracks (中国创新创业大赛)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "National start-up competition with biomedicine and biomanufacturing finals",
+      "url": "http://www.cxcyds.com",
+      "hq": "Beijing, China",
+      "blurb": "National start-up competition, in its 15th edition in 2026, with a biomedicine sector final and a synthetic biology and biomanufacturing track whose awards were given in Changde on 30 Nov 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "china-medical-device-innovation-and-entrepreneurship-competition",
+      "name": "China Medical Device Innovation and Entrepreneurship Competition (中国医疗器械创新创业大赛)",
+      "type": "Prize/Competition",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Medical device start-ups and teams; start-up and growth groups",
+      "url": "https://innomd.com/cmddec.html",
+      "hq": "China",
+      "blurb": "Annual national competition for medical device projects, run with the China Science and Technology Development Foundation. Eight editions drew 6,007 projects and gave 726 prizes; the 9th held its growth-group final in Oct 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "cleantech-open",
       "name": "Cleantech Open",
       "type": "Prize/Competition",
@@ -25136,6 +27024,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "fiti-innovation-and-entrepreneurship-program",
+      "name": "FITI Innovation and Entrepreneurship Program (創新創業激勵計畫)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "NT$10K-NT$200K stage awards; NT$1M startup fund for winners",
+      "geo": "Taiwan (student and academic research teams)",
+      "region": "Asia-Pacific",
+      "focus": "Academic startup teams; health/medical and innovative-technology tracks",
+      "url": "https://fiti.stpi.niar.org.tw/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "NSTC-backed six-month training and competition run twice a year by NIAR's STPI, with a health/medical track for drugs and devices. Cannova Bio was among the 2026 first-round winners of the NT$1M startup fund.",
+      "call": "Cohorts"
+    },
+    {
       "id": "food-planet-prize-curt-bergfors-foundation",
       "name": "Food Planet Prize (Curt Bergfors Foundation)",
       "type": "Prize/Competition",
@@ -25149,6 +27053,22 @@ window.CAPITAL_MAP = {
       "url": "https://foodplanetprize.org",
       "hq": "Stockholm, Sweden",
       "blurb": "Annual prize for projects, companies and researchers reshaping the food system. Nominations are open and a 2027 longlist is being assembled.",
+      "call": "Recurring"
+    },
+    {
+      "id": "foodtech-challenge-uae",
+      "name": "FoodTech Challenge (UAE)",
+      "type": "Prize/Competition",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "$2M prize pool shared by four winners",
+      "geo": "Global; solutions for the UAE and arid regions",
+      "region": "Global",
+      "focus": "Food-security and agri-tech startups for hot, arid climates",
+      "url": "https://www.foodtechchallenge.com/",
+      "hq": "Abu Dhabi, UAE",
+      "blurb": "Global competition for early-stage food and agriculture technology suited to arid environments. The third edition drew 1,200+ entries and named four winners in January 2026, including biochar firm HyveGeo and insect-protein firm Flybox.",
       "call": "Recurring"
     },
     {
@@ -25181,6 +27101,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.genscript.com",
       "hq": "Piscataway, NJ, USA",
       "blurb": "Global pitch competition announced 8 October 2026. Up to six finalists pitch at a GenScript event during JPM Week in January 2027; the winner gets GenScript wet-lab data credits and NVIDIA Brev credits.",
+      "call": "Recurring"
+    },
+    {
+      "id": "grand-k-startup-school-seoul-hongneung-innopolis-kist",
+      "name": "GRaND-K Startup School (Seoul Hongneung Innopolis, KIST)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Idea",
+      "amount": "Prizes up to ₩20M (₩110M pool); seed review ₩200M–₩500M",
+      "geo": "South Korea (pre-founders and startups under 3 years)",
+      "region": "Asia-Pacific",
+      "focus": "Bio-health and deep-tech founders in the Hongneung research cluster",
+      "url": "https://www.innopolis.or.kr/",
+      "hq": "Seoul, South Korea",
+      "blurb": "Six-week startup school and competition of the Hongneung special R&D zone led by KIST with Korea and Kyung Hee universities. The 2026 edition took 60 teams and links winners to seed investment review and TIPS.",
       "call": "Recurring"
     },
     {
@@ -25261,6 +27197,22 @@ window.CAPITAL_MAP = {
       "url": "https://hello-tomorrow.org",
       "hq": "Paris, France",
       "blurb": "Global deep-tech startup competition: free to enter, track winners get coaching and investor access, and the Grand Winner receives a EUR 200K equity investment from sister fund Deepbright Ventures (no longer an equity-free cash prize).",
+      "call": "Recurring"
+    },
+    {
+      "id": "hicool-global-entrepreneur-competition-hicool",
+      "name": "HICOOL Global Entrepreneur Competition (HICOOL全球创业大赛)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Global (projects landing in Beijing)",
+      "region": "Global",
+      "focus": "Beijing start-up competition with biotech and health tracks",
+      "url": "https://www.hicool.com",
+      "hq": "Beijing, China",
+      "blurb": "Annual Beijing competition for start-up projects from any country. The 2026 Fengtai division covered biotechnology and health with 120+ projects; winners that set up in the district get funding, office space and housing support.",
       "call": "Recurring"
     },
     {
@@ -25584,6 +27536,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "pharmaessentia-innovation-award",
+      "name": "PharmaEssentia Innovation Award (藥華藥創新獎)",
+      "type": "Prize/Competition",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "US$200K prize pool; US$100K grand prize",
+      "geo": "Taiwan, Japan",
+      "region": "Asia-Pacific",
+      "focus": "Biomedical startups: new drugs, AI drug discovery, cell therapy",
+      "url": "https://tech-tokyo.org/pharmaessentiainnovationaward2026/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Startup competition launched in 2026 by PharmaEssentia with Japan's TECH Tokyo. About 40 teams from Taiwan and Japan applied; Everfront Biotech won the US$100K grand prize in July 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "readydetect-prize-barda-biotools-innovator-vanguard",
       "name": "ReadyDetect Prize (BARDA / BioTools Innovator VANGUARD)",
       "type": "Prize/Competition",
@@ -25598,6 +27566,22 @@ window.CAPITAL_MAP = {
       "hq": "Washington, DC, USA",
       "blurb": "Prize competition launched June 2026 by BARDA's VANGUARD hub. Up to five concept-stage winners get $100K each and up to three prototype-stage winners $1.5M each. Applications closed 31 July 2026.",
       "call": "Closed"
+    },
+    {
+      "id": "research-idea-technology-commercialization-challenge-khidi",
+      "name": "Research Idea Technology Commercialization Challenge (연구 아이디어 기술사업화 챌린지, KHIDI)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "South Korea (researchers aged 39 or under)",
+      "region": "Asia-Pacific",
+      "focus": "Bio-health research ideas from young researchers; finalists get acceleration",
+      "url": "https://www.khidi.or.kr/",
+      "hq": "Cheongju, South Korea",
+      "blurb": "Competition launched in 2026 by the Ministry of Health and Welfare and KHIDI for young people with bio-health research ideas. 134 teams entered, 20 finalists received acceleration and 15 teams won awards in December 2026.",
+      "call": "Recurring"
     },
     {
       "id": "rice-business-plan-competition",
@@ -25677,6 +27661,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.starsofscience.com/",
       "hq": "Doha, Qatar",
       "blurb": "Qatar Foundation's televised innovation competition, in which Arab inventors develop prototypes with mentors and compete for seed funding. Season 17 aired in September and October 2025.",
+      "call": "Recurring"
+    },
+    {
+      "id": "taipei-biotech-awards",
+      "name": "Taipei Biotech Awards (臺北生技獎)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "NT$6M total; NT$800K gold, NT$300K silver, NT$100K bronze per category",
+      "geo": "Taiwan (companies registered in Taiwan)",
+      "region": "Asia-Pacific",
+      "focus": "Medical devices, pharmaceuticals, applied biotech and cross-domain innovation",
+      "url": "https://www.biodriven.taipei/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Annual competition of Taipei City's Department of Economic Development, run by the China Productivity Center, with innovation-technology categories open to domestic biotech companies of any age. The 2026 edition drew 151 entries.",
       "call": "Recurring"
     },
     {
@@ -26077,6 +28077,22 @@ window.CAPITAL_MAP = {
       "url": "https://startupxplore.com/en",
       "hq": "Valencia, Spain",
       "blurb": "Investment platform where members co-invest with lead investors; it reports €23M+ invested in 90+ operations. In December 2026 it listed an open early-stage raise for biotech company MATCH biosystems.",
+      "call": "Rolling"
+    },
+    {
+      "id": "tpex-go-incubation-board-for-startup-and-acceleration-firms-gisa",
+      "name": "TPEx Go Incubation Board for Startup and Acceleration Firms (GISA, 創櫃板)",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Up to NT$30M per pre-registration offering (waivable)",
+      "geo": "Taiwan (unlisted micro and small innovative companies)",
+      "region": "Asia-Pacific",
+      "focus": "Equity fundraising board; biotech/medical and agricultural firms register",
+      "url": "https://www.tpex.org.tw/storage/about_event/gisaplus/index.htm",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Taipei Exchange board where unlisted innovative companies get free coaching and raise equity from the public or angels without public-company registration. Biotech firm Hong Run Biotech registered in Dec 2025.",
       "call": "Rolling"
     },
     {
