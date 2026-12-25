@@ -48,6 +48,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "aceleradora-litoral",
+      "name": "Aceleradora Litoral",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Argentina (Santa Fe / Litoral region)",
+      "region": "Latin America",
+      "focus": "Science-based companies: biotech, agtech, health, nanotech",
+      "url": "https://www.aceleradoralitoral.com.ar/",
+      "hq": "Santa Fe, Argentina",
+      "blurb": "Science-based business accelerator linked to Universidad Nacional del Litoral and CONICET that invests through Litoral Ventures. Portfolio includes Bioheuris, BioSynaptica and Infira; takes startup applications on its site.",
+      "call": "Rolling"
+    },
+    {
       "id": "admare-tx-accelerator",
       "name": "adMare Tx Accelerator",
       "type": "Accelerator",
@@ -62,6 +78,22 @@ window.CAPITAL_MAP = {
       "hq": "Montreal / Toronto, Canada",
       "blurb": "adMare accelerates promising early-stage Canadian therapeutics ventures with capital, drug-development expertise, lab space and milestone-driven support.",
       "call": "Rolling"
+    },
+    {
+      "id": "africa-health-excon-healthtech-accelerator-africa-cdc-and-africa-excon",
+      "name": "Africa Health ExCon HealthTech Accelerator (Africa CDC and Africa ExCon)",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Mixed",
+      "stage": "Pre-seed",
+      "amount": "Varies",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "Early-stage African health startups with at least an MVP",
+      "url": "https://accelerator.africahealthexcon.com/",
+      "hq": "Cairo, Egypt",
+      "blurb": "Six-month online accelerator co-hosted by Africa CDC and Africa Health ExCon, with one in-person event, mentoring, seed funding and a demo day. The 2026 call was open April to June, with the accelerator running August to December.",
+      "call": "Cohorts"
     },
     {
       "id": "aggie-venture-accelerator-uc-davis",
@@ -96,6 +128,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "agrinovus-indiana-velocity-accelerator",
+      "name": "AgriNovus Indiana Velocity Accelerator",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "$25K prize per track ($75K total)",
+      "geo": "Open to students, startups and companies; based in Indiana",
+      "region": "North America",
+      "focus": "Agbioscience: bioinnovation, farmer-focused innovation, food is health",
+      "url": "https://agrinovusindiana.com/velocity/",
+      "hq": "Indianapolis, IN, USA",
+      "blurb": "Five-month agbioscience accelerator run by AgriNovus Indiana. The second cohort of 12 startups in three tracks was named in 2026 and competed for $75K in cash prizes at a Demo Day on 19 November 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "agtech-accelerator-endeavor-argentina-and-iica",
+      "name": "AgTech Accelerator (Endeavor Argentina and IICA)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "In-kind; free",
+      "geo": "Americas (taught in Spanish)",
+      "region": "Europe",
+      "focus": "Agtech startups with a validated business model and traction",
+      "url": "https://www.endeavor.org.ar/programas/agtech-accelerator/",
+      "hq": "Buenos Aires, Argentina",
+      "blurb": "Free virtual programme of six expert sessions and round tables for 20 agtech startups from across the Americas. The 2026 call ran 10 February to 8 March 2026 and the programme started in March.",
+      "call": "Cohorts"
+    },
+    {
       "id": "ai-biohub-accelerator-labcentral-c10-labs",
       "name": "AI BioHub Accelerator (LabCentral × C10 Labs)",
       "type": "Accelerator",
@@ -109,6 +173,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.labcentral.org/ai-biohub",
       "hq": "Cambridge, MA, USA",
       "blurb": "12-week accelerator run by LabCentral and C10 Labs, backed by a $1.9M MassTech Sector Spark grant. Inaugural class ran in 2025; second cohort began in spring 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "alphalab-health-innovation-works-and-allegheny-health-network",
+      "name": "AlphaLab Health (Innovation Works and Allegheny Health Network)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Up to $100K",
+      "geo": "USA; based in Pittsburgh",
+      "region": "North America",
+      "focus": "Healthcare and life-science startups; includes a neuroscience track",
+      "url": "https://www.ahn.org/health-care-professionals/alphalab-health",
+      "hq": "Pittsburgh, PA, USA",
+      "blurb": "Health and life-science track of Innovation Works' AlphaLab accelerator, run with Allegheny Health Network, with capital, clinical mentors and BSL-1 labs. AlphaLab named 20 startups across its tracks for 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "amaz-aceleradora-de-impacto",
+      "name": "AMAZ Aceleradora de Impacto",
+      "type": "Accelerator",
+      "sector": "Climate & Industrial Bio",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Brazilian Amazon",
+      "region": "Latin America",
+      "focus": "Bioeconomy and forest-based impact businesses",
+      "url": "https://amaz.org.br/",
+      "hq": "Manaus, Brazil",
+      "blurb": "Accelerator and investor for impact businesses in the Amazon, coordinated by Idesam, with a focus on bioeconomy value chains. Ran a 2025 business call and reported portfolio news through November 2026.",
       "call": "Cohorts"
     },
     {
@@ -176,6 +272,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "be-accelerator-be-health-ventures",
+      "name": "BE Accelerator (BE Health Ventures)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Mixed",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Global; clinical validation in Taiwan",
+      "region": "Global",
+      "focus": "Medtech, digital health, surgical technology and AI in medicine",
+      "url": "https://www.behealthventures.com/",
+      "hq": "Taipei, Taiwan",
+      "blurb": "Accelerator and VC based at Taiwan Tech Arena that runs clinical proof-of-concept batches with Taipei Medical University, Show Chwan and Kaohsiung Medical University hospitals. Held a Demo Day in July 2026; 2027 batch is recruiting.",
+      "call": "Cohorts"
+    },
+    {
       "id": "berkeley-skydeck",
       "name": "Berkeley SkyDeck",
       "type": "Accelerator",
@@ -189,6 +301,22 @@ window.CAPITAL_MAP = {
       "url": "https://skydeck.berkeley.edu",
       "hq": "Berkeley, CA",
       "blurb": "Six-month cohort invests roughly $200K via SAFE for ~7.5%, adding advisors and in-kind resources to science founders.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "berytech",
+      "name": "Berytech",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Lebanon",
+      "region": "Middle East",
+      "focus": "Agri-food, cleantech and technology startups",
+      "url": "https://berytech.org/",
+      "hq": "Beirut, Lebanon",
+      "blurb": "Lebanese innovation hub that runs incubation, acceleration and competition programmes, including agri-food and cleantech tracks, with donor funding. In 2026 it concluded its 46-month Lebanon Innovate programme.",
       "call": "Cohorts"
     },
     {
@@ -253,6 +381,22 @@ window.CAPITAL_MAP = {
       "url": "https://bioenterprise.ca/",
       "hq": "Guelph, Canada",
       "blurb": "National agri-tech commercialisation non-profit. In May 2026 it received up to C$7M in federal funding to redistribute through its Clean Agri-Tech Accelerator, which opened intakes later in 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "biohealth-innovation-eir-programme-and-crab-trap-competition",
+      "name": "BioHealth Innovation (EIR programme and Crab Trap Competition)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; competition prize varies",
+      "geo": "Maryland, Virginia and Washington DC, USA",
+      "region": "North America",
+      "focus": "Biohealth startups in the BioHealth Capital Region",
+      "url": "https://www.biohealthinnovation.org/",
+      "hq": "Rockville, MD, USA",
+      "blurb": "Regional innovation intermediary whose entrepreneurs-in-residence help startups with commercial strategy and non-dilutive funding. Its Crab Trap pitch competition was held at the regional forum in September 2026.",
       "call": "Recurring"
     },
     {
@@ -366,6 +510,22 @@ window.CAPITAL_MAP = {
       "hq": "Daejeon, South Korea",
       "blurb": "Korean deep-tech accelerator with a portfolio of about 400 start-ups; bio and healthcare were 9% of 2025 investments. Raised KRW 10B in December 2025 and is a TIPS operator.",
       "call": "Rolling"
+    },
+    {
+      "id": "brisbane-medtech-global-accelerator",
+      "name": "Brisbane MedTech Global Accelerator",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "In-kind",
+      "geo": "Brisbane, Australia",
+      "region": "Asia-Pacific",
+      "focus": "Emerging medtech and biotech companies preparing to raise global capital",
+      "url": "https://choose.brisbane.qld.au/business/key-industries/health/medtech/accelerator-program",
+      "hq": "Brisbane, Australia",
+      "blurb": "Six-month programme of the Brisbane Economic Development Agency with Life Science Nation that prepares local companies for a global fundraising campaign. Nine companies were selected for the fifth cohort (2026/27).",
+      "call": "Cohorts"
     },
     {
       "id": "c-camp-centre-for-cellular-and-molecular-platforms",
@@ -496,6 +656,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "coelevate-sfh-access",
+      "name": "CoElevate (SFH Access)",
+      "type": "Accelerator",
+      "sector": "Global & Infectious Health",
+      "capital": "Equity",
+      "stage": "Idea",
+      "amount": "US$5,000–10,000 for 10–20% equity",
+      "geo": "West Africa",
+      "region": "Africa",
+      "focus": "WASH, pharmaceutical R&D, pharmatech and non-communicable diseases",
+      "url": "https://sfhaccess.com/",
+      "hq": "Abuja, Nigeria",
+      "blurb": "Catalytic innovation fund of SFH Access. Its Fund 2 call for WASH and pharma R&D ventures opened in September 2026, offering milestone-based capital, mentorship, regulatory guidance and pilot sites.",
+      "call": "Cohorts"
+    },
+    {
       "id": "conception-x",
       "name": "Conception X",
       "type": "Accelerator",
@@ -510,6 +686,22 @@ window.CAPITAL_MAP = {
       "hq": "London, UK",
       "blurb": "Nine-month Venture Scientist 100 programme that runs alongside the PhD for about 100 researcher-founders a year, with coaching and investment for top teams. Applications for Spring 2027 cohorts opened in late 2026.",
       "call": "Cohorts"
+    },
+    {
+      "id": "connect-springboard-san-diego",
+      "name": "Connect Springboard (San Diego)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; no equity or fees",
+      "geo": "San Diego and Southern California, USA",
+      "region": "North America",
+      "focus": "Life-science and high-tech founders",
+      "url": "https://connect.org/springboard/",
+      "hq": "San Diego, CA, USA",
+      "blurb": "No-cost advising programme of non-profit Connect for life-science and high-tech founders who have made some progress building and funding their company. Takes no equity and accepts applications on a rolling basis.",
+      "call": "Rolling"
     },
     {
       "id": "craash-barcelona-biocat",
@@ -560,6 +752,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "cultivator-agtech-accelerator",
+      "name": "Cultivator AGTECH ACCELERATOR",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; travel support, no equity",
+      "geo": "Canada and UK",
+      "region": "Global",
+      "focus": "Agtech startups where technology meets the farm gate",
+      "url": "https://www.cultivator.ca/agtech-accelerator",
+      "hq": "Regina, Canada",
+      "blurb": "Three-month hybrid accelerator run by Cultivator with partners including Farm Credit Canada, AGT Foods, Bayer and Olds College. No equity or fees. Cohort 6 applications are open to 10 January 2027.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "cure-middle-east-health-accelerator",
+      "name": "Cure Middle East Health Accelerator",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Middle East (final week in Doha, Qatar)",
+      "region": "Middle East",
+      "focus": "Health, biotech and health-tech startups seeking regional adoption",
+      "url": "https://wewillcure.com/",
+      "hq": "New York, NY, USA (programme run in Doha, Qatar)",
+      "blurb": "Accelerator run by Cure, the Deerfield-backed healthcare innovation campus, for health startups entering the Middle East. Its second cohort of eight startups was announced in December 2026, with a Demo Day at Web Summit Qatar 2027.",
+      "call": "Cohorts"
+    },
+    {
       "id": "cureator-brandon-biocatalyst",
       "name": "CUREator (Brandon BioCatalyst)",
       "type": "Accelerator",
@@ -589,6 +813,38 @@ window.CAPITAL_MAP = {
       "url": "https://baselarea.swiss/program/dayone/",
       "hq": "Basel, Switzerland",
       "blurb": "Equity-free three-month accelerator run by Basel Area Business & Innovation. The 2026 call closed in May 2026 with 15 startups to be selected.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "deep-tech-industria-cni-and-sebrae",
+      "name": "Deep Tech Indústria (CNI and Sebrae)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind acceleration",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Deep techs for industry: health, biodiversity, probiotics, microbiome, beauty",
+      "url": "https://cni.portaldaindustria.com.br/para-sua-empresa/deep-tech-industria",
+      "hq": "Brasília, Brazil",
+      "blurb": "Programme of CNI and Sebrae that connects science-based startups with large companies. Batches 2 and 3, with pharma company Biolab on health ecosystems and on biodiversity, probiotics and microbiome, take applications to 29 January 2027.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "delaware-innovation-space-science-inc-accelerator-and-first-fund",
+      "name": "Delaware Innovation Space (Science Inc. accelerator and First Fund)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed",
+      "amount": "$30K–$120K convertible loan; up to $240K incl. lab resources",
+      "geo": "USA; First Fund recipients locate in Delaware",
+      "region": "North America",
+      "focus": "Early-stage life science, cleantech and advanced materials startups",
+      "url": "https://www.innovationspace.org/",
+      "hq": "Wilmington, DE, USA",
+      "blurb": "Non-profit at DuPont's Experimental Station. Its four-month Science Inc. accelerator ran a life sciences track from August 2026, and its First Fund gives a convertible loan of cash plus lab space and equipment.",
       "call": "Cohorts"
     },
     {
@@ -622,6 +878,22 @@ window.CAPITAL_MAP = {
       "hq": "Sandwich, Kent, UK",
       "blurb": "Founder programme at the Discovery Park science campus with mentoring and investor readiness training. The sixth cohort of 11 startups began in March 2026. The campus also runs the £3M Discovery Park Ventures fund.",
       "call": "Cohorts"
+    },
+    {
+      "id": "district-3-innovation-hub-biotech-programme",
+      "name": "District 3 Innovation Hub (Biotech programme)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind; free, no equity",
+      "geo": "Quebec, Canada",
+      "region": "North America",
+      "focus": "Biopharma, agri-food, clean technology and biomaterials startups",
+      "url": "https://district3.co/",
+      "hq": "Montreal, Canada",
+      "blurb": "Innovation hub at Concordia University whose biotech programme supports early-stage science startups with coaching, a prototyping lab and workspace. Services are free, no equity is taken and IP stays with founders.",
+      "call": "Rolling"
     },
     {
       "id": "drive-massbio-and-scbio-formerly-massbiodrive",
@@ -720,6 +992,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "flat6labs",
+      "name": "Flat6Labs",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by programme",
+      "geo": "Middle East and North Africa",
+      "region": "Middle East",
+      "focus": "Generalist seed programmes and funds in Egypt, Tunisia, Saudi Arabia and others",
+      "url": "https://flat6labs.com/",
+      "hq": "Cairo, Egypt",
+      "blurb": "Seed and early-stage investor that runs accelerator programmes across the Middle East and Africa. It is one of six partners selected for Morocco's Startup Venture Building offer in 2026 and posted news through July 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "fresh-start-foodtech-incubator",
       "name": "Fresh Start FoodTech Incubator",
       "type": "Accelerator",
@@ -734,6 +1022,54 @@ window.CAPITAL_MAP = {
       "hq": "Kiryat Shmona, Israel",
       "blurb": "Israel Innovation Authority-licensed food tech incubator backed by Tnuva, Tempo and OurCrowd. US fund Siddhi Capital joined its investor consortium in October 2025.",
       "call": "Rolling"
+    },
+    {
+      "id": "fuel-accelerator-healthtech",
+      "name": "Fuel Accelerator HealthTech",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "In-kind; no equity or fees",
+      "geo": "Global; in person in Northwest Arkansas",
+      "region": "Global",
+      "focus": "Healthtech startups seeking pilots with health systems and corporates",
+      "url": "https://www.fuelaccelerator.com/",
+      "hq": "Bentonville, AR, USA",
+      "blurb": "Ten-week equity-free accelerator that pairs healthtech startups with corporate and health-system partners in Northwest Arkansas. Its fourth HealthTech cohort of eight startups ran March to May 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "fusion-and-a-squared-digital-health-track",
+      "name": "Fusion and A-Squared Digital Health Track",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Convertible/SAFE",
+      "stage": "Pre-seed",
+      "amount": "$500K via SAFEs",
+      "geo": "Israeli-led startups targeting the US market",
+      "region": "Global",
+      "focus": "Pre-seed healthcare IT and tech-enabled health services companies",
+      "url": "https://fusion-vc.com/digital-health-track-with-arkin",
+      "hq": "Tel Aviv, Israel",
+      "blurb": "Investment track and accelerator run by Fusion VC with A-Squared (Arkin). Offers $400K on a capped SAFE plus $100K on an uncapped SAFE to Israeli-led digital health startups, with a Tel Aviv kickoff and a 2026 US roadshow.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "futurize-incubator",
+      "name": "Futurize Incubator",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "In-kind",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "African health ventures: early cancer and NCD detection, AI healthcare access",
+      "url": "https://www.futurize.studio/incubator",
+      "hq": "London, UK",
+      "blurb": "Five-month hybrid incubator that takes pre-seed African health teams from tested prototype to launch and investor readiness, ending with a pitch at a summit in Nairobi. The 2026 cohort has 13 teams; 2027 applications open 1 April 2027.",
+      "call": "Cohorts"
     },
     {
       "id": "futurx",
@@ -784,6 +1120,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "glocal-game-changers",
+      "name": "Glocal (Game Changers)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "US$100K–US$500K",
+      "geo": "Latin America",
+      "region": "Latin America",
+      "focus": "Agtech, foodtech, climate tech and agricultural biotechnology",
+      "url": "https://www.glocalmanagers.com/",
+      "hq": "Rosario, Argentina",
+      "blurb": "Agri-food accelerator and early-stage fund founded in 2015. Its Game Changers programme invests up to US$500K; the 2026 final pitch had finalists from Colombia, Peru, Brazil, Mexico and Argentina.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "hackathon-sus-desafio-tecnologico-para-o-sus-sebrae-and-ministry-of-he",
+      "name": "Hackathon SUS – Desafio Tecnológico para o SUS (Sebrae and Ministry of Health)",
+      "type": "Accelerator",
+      "sector": "Oncology & Immunology",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Up to R$100K per startup; prizes of R$30K–R$100K",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Deep-tech startups with oncology devices and solutions for the public system",
+      "url": "https://www.gov.br/saude/pt-br/acesso-a-informacao/participacao-social/chamamentos-publicos/2026/chamamento-publico-no-01-2026-sctie/edital",
+      "hq": "Brasília, Brazil",
+      "blurb": "Challenge run by Sebrae and Brazil's Ministry of Health under the Inova SUS call. Selects 15 startups, three per region, for six months of acceleration. The 2026 call took applications from 30 April to 10 June 2026.",
+      "call": "Closed"
+    },
+    {
       "id": "hatch-blue",
       "name": "Hatch Blue",
       "type": "Accelerator",
@@ -816,6 +1184,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "health-founders-estonia-tartu-science-park",
+      "name": "Health Founders Estonia (Tartu Science Park)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Estonia",
+      "region": "Europe",
+      "focus": "Healthtech teams from idea to export; DEFINE, DEVELOP and GROW tracks",
+      "url": "https://teaduspark.ee/en/incubation/health-tech-accelerator/",
+      "hq": "Tartu, Estonia",
+      "blurb": "Government-supported healthtech accelerator run by Tartu Science Park with the University of Tartu, TalTech and Tallinn Science Park. The 24-week DEFINE track takes early teams with an idea; Batch II selected 39 teams.",
+      "call": "Cohorts"
+    },
+    {
       "id": "health-wildcatters",
       "name": "Health Wildcatters",
       "type": "Accelerator",
@@ -829,6 +1213,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.healthwildcatters.com/",
       "hq": "Dallas, TX, USA",
       "blurb": "Healthcare seed accelerator founded in 2013. The 2026 class of 10 startups ran September to November in Dallas.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "healthstart-madri-d",
+      "name": "healthstart madri+d",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "€5K in services; up to €10K more for the top five",
+      "geo": "Community of Madrid, Spain",
+      "region": "Europe",
+      "focus": "Health technology projects from clinicians, researchers and entrepreneurs",
+      "url": "https://www.madrimasd.org/healthstart/",
+      "hq": "Madrid, Spain",
+      "blurb": "Programme of Fundación para el Conocimiento madri+d that turns health technology ideas into startups through training and mentoring. The 2026 call ran 30 April to 25 May 2026; the final event is in April 2027.",
       "call": "Cohorts"
     },
     {
@@ -864,6 +1264,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "hta-heartx-formerly-healthtech-arkansas",
+      "name": "HTA HeartX (formerly HealthTech Arkansas)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Convertible/SAFE",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Global; pilots in Arkansas hospitals",
+      "region": "Global",
+      "focus": "Cardiovascular medtech and healthtech",
+      "url": "https://hta.health/",
+      "hq": "Little Rock, AR, USA",
+      "blurb": "Annual cardiovascular accelerator that guarantees each admitted company at least one hospital pilot or trial and invests through a SAFE or convertible note. Applications for the 2026 cohort opened in February 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "hub-apta-apta-builder",
+      "name": "Hub APTA (APTA Builder)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Chile",
+      "region": "Latin America",
+      "focus": "University spin-offs and science-based startups, incl. health and agriculture",
+      "url": "https://hubapta.com/",
+      "hq": "Santiago, Chile",
+      "blurb": "Technology transfer hub of Chilean universities. Its APTA Builder accelerator picked 20 science-based startups for the 2026 edition, and the fifth edition, which adds longevity as a focus, takes applications to 1 March 2027.",
+      "call": "Cohorts"
+    },
+    {
       "id": "hub71-plus-life-sciences",
       "name": "Hub71+ Life Sciences",
       "type": "Accelerator",
@@ -877,6 +1309,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.hub71.com/",
       "hq": "Abu Dhabi, UAE",
       "blurb": "Abu Dhabi's specialist ecosystem giving early biotech, medtech and digital-health founders funding, labs and regulatory access.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "hudsonalpha-agtech-accelerator-gener8tor",
+      "name": "HudsonAlpha AgTech Accelerator (gener8tor)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "$100K ($50K for 5% equity plus optional $50K note)",
+      "geo": "Global; in person in Huntsville, Alabama",
+      "region": "Global",
+      "focus": "Agriculture startups, including plant genomics, breeding and crop diversity",
+      "url": "https://www.gener8tor.com/investment-accelerators/hudsonalpha-agtech/",
+      "hq": "Huntsville, AL, USA",
+      "blurb": "Twelve-week accelerator run by gener8tor with the HudsonAlpha Institute for Biotechnology. The sixth cohort of 10 startups ran in autumn 2025; applications for the next cohort were not yet open in December 2026.",
       "call": "Cohorts"
     },
     {
@@ -894,6 +1342,22 @@ window.CAPITAL_MAP = {
       "hq": "Bethesda, MD, USA",
       "blurb": "Virtual entrepreneurship programme run with NSF for current NIH Phase I SBIR/STTR companies. Teams get a grant supplement to do customer interviews and refine their commercial plan; 2026 cohorts ran after reauthorisation.",
       "call": "Cohorts"
+    },
+    {
+      "id": "ihfc-i-hub-foundation-for-cobotics-iit-delhi",
+      "name": "IHFC – I-Hub Foundation for Cobotics (IIT Delhi)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Mixed",
+      "stage": "Seed",
+      "amount": "Up to ₹5 crore co-investment",
+      "geo": "India",
+      "region": "Asia-Pacific",
+      "focus": "Medtech, medical robotics and healthcare technology startups",
+      "url": "https://ihfc.co.in/",
+      "hq": "New Delhi, India",
+      "blurb": "IIT Delhi's technology innovation hub under the Department of Science and Technology. Its MedTech Impact Call 2026 with India Accelerator offered up to ₹5 crore co-investment; a separate call with ARTPARK and Siemens offered grants.",
+      "call": "Recurring"
     },
     {
       "id": "illumina-accelerator",
@@ -928,6 +1392,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "impact-hub-manila-incubate",
+      "name": "Impact Hub Manila INCUBATE",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind",
+      "geo": "Philippines and Southeast Asia",
+      "region": "Asia-Pacific",
+      "focus": "Impact startups in health, agritech, climate and energy, inclusive finance",
+      "url": "https://impacthub.ph/article-incubate-2026.html",
+      "hq": "Manila, Philippines",
+      "blurb": "Six-month residency for impact startups with mentoring, legal and IP help, cloud credits and investor access. The 2026 cohort of 12 ventures was chosen from 487 applicants in four countries; applications for 2027 opened on 1 September 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "incate-incubator-for-antimicrobial-therapies-in-europe",
       "name": "INCATE (Incubator for Antimicrobial Therapies in Europe)",
       "type": "Accelerator",
@@ -944,6 +1424,54 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "inits-vienna-scaleup-and-health-hub-vienna",
+      "name": "INiTS Vienna (SCALEup and Health Hub Vienna)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed",
+      "amount": "Up to €100K (STARTKapital)",
+      "geo": "Vienna, Austria",
+      "region": "Europe",
+      "focus": "High-tech startups; health and life-science startups via Health Hub Vienna",
+      "url": "https://www.inits.at/en/",
+      "hq": "Vienna, Austria",
+      "blurb": "Vienna high-tech incubator in the national AplusB network. Its SCALEup programme starts with a Startup Camp and can add up to €100K of STARTKapital per startup. Health Hub Vienna is its health programme. The last intake closed in November.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "innosphere-ventures-life-sciences-incubator",
+      "name": "Innosphere Ventures Life Sciences Incubator",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind",
+      "geo": "USA; strongest in Colorado and the Mountain West",
+      "region": "North America",
+      "focus": "Biopharma, diagnostics, medical devices and digital health startups",
+      "url": "https://innosphere.org/",
+      "hq": "Fort Collins, CO, USA",
+      "blurb": "Non-profit incubator whose life sciences programme is funded by a US EDA Build to Scale grant. The 2026 cohort of 38 startups from nine states was announced on 18 May 2026, with a showcase in December 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "inovahc-in-cube",
+      "name": "InovaHC In.cube",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind; free",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Early-stage health projects with potential impact on the public system",
+      "url": "https://inovahc.com.br/",
+      "hq": "São Paulo, Brazil",
+      "blurb": "Free entrepreneurship programme of InovaHC, the innovation centre of Hospital das Clínicas (HCFMUSP). Up to 16 teams of two to five people get consulting, workshops and mentoring. The sixth edition ran September 2025 to May 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "iss-national-lab-orbital-edge-accelerator",
       "name": "ISS National Lab Orbital Edge Accelerator",
       "type": "Accelerator",
@@ -957,6 +1485,38 @@ window.CAPITAL_MAP = {
       "url": "https://orbitaledgeaccelerator.com",
       "hq": "Melbourne, FL, USA",
       "blurb": "Accelerator run by the ISS National Laboratory with venture partners. Selected startups get investment, a flight opportunity and mentoring; the 2026 cohort (second year) had a Disrupt track for in-space manufacturing and space biology.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "itu-cekirdek-bio-and-medtech-programme",
+      "name": "İTÜ Çekirdek Bio&MedTech Programme",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind support",
+      "geo": "Türkiye",
+      "region": "Middle East",
+      "focus": "Biotech, medtech and health technology startups",
+      "url": "https://itucekirdek.com/bio-medtech-programi/",
+      "hq": "Istanbul, Türkiye",
+      "blurb": "Sector programme of İTÜ Çekirdek, the incubation centre of İTÜ ARI Teknokent, run with İSEK and Boğaziçi University partners for biotech and medical technology startups. The programme page was taking applications in 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "j-starx-biomedical-jetro",
+      "name": "J-StarX Biomedical (JETRO)",
+      "type": "Accelerator",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind programme",
+      "geo": "Japan",
+      "region": "Asia-Pacific",
+      "focus": "US-based training and team formation for Japanese biomedical startups",
+      "url": "https://www.jetro.go.jp/usa/topics/j-starx-biomedical-pr-2026.html",
+      "hq": "Tokyo, Japan",
+      "blurb": "Government entrepreneur programme run by JETRO that sends Japanese biomedical founders to US-based courses. Five startups were selected for the Biomedical Team Formation Course in February 2026.",
       "call": "Cohorts"
     },
     {
@@ -1008,6 +1568,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "kosmos-innovation-center",
+      "name": "Kosmos Innovation Center",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Ghana, Senegal and Mauritania",
+      "region": "Africa",
+      "focus": "Young entrepreneurs in agriculture and agritech",
+      "url": "https://kosmosinnovationcenter.com/",
+      "hq": "Accra, Ghana",
+      "blurb": "Programme funded by Kosmos Energy that trains and seed-funds young entrepreneurs, mainly in agriculture, through the AgriTech Challenge in Ghana and SAMA in Senegal. SAMA 2026 results were announced in 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "kq-labs-francis-crick-institute",
       "name": "KQ Labs (Francis Crick Institute)",
       "type": "Accelerator",
@@ -1053,6 +1629,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.labcentral.org",
       "hq": "Cambridge, MA",
       "blurb": "Non-profit shared-lab launchpad renting fully-equipped bench-to-suite space to early biotech startups without taking equity. LabCentral First gives eligible first-time founders six months of free bench space.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "lifetech-brussels-medtech-accelerator",
+      "name": "lifetech.brussels MedTech Accelerator",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind; prize of up to €5K",
+      "geo": "Brussels-Capital Region, Belgium",
+      "region": "Europe",
+      "focus": "Early-stage healthtech and medtech projects, startups and spin-offs",
+      "url": "https://lifetech.brussels/en/medtech-accelerator/",
+      "hq": "Brussels, Belgium",
+      "blurb": "Six-month programme of the Brussels regional health cluster covering market validation, business case and regulation, with coaching and a prize of up to €5K. Applications for the 2027 edition open in January 2027.",
       "call": "Cohorts"
     },
     {
@@ -1118,6 +1710,22 @@ window.CAPITAL_MAP = {
       "hq": "Boston, MA",
       "blurb": "Zero-equity accelerator connecting early digital-health startups with industry champions, mentorship, and equity-free cash prizes.",
       "call": "Cohorts"
+    },
+    {
+      "id": "matter",
+      "name": "MATTER",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; membership-based",
+      "geo": "USA and international members; based in Chicago",
+      "region": "Global",
+      "focus": "Healthcare technology startups",
+      "url": "https://matter.health/",
+      "hq": "Chicago, IL, USA",
+      "blurb": "Chicago healthcare incubator with membership programmes and partner accelerators. Its Paratus Digital Health Accelerator, part of the BARDA Accelerator Network, selected 13 startups for a third cohort in 2026.",
+      "call": "Rolling"
     },
     {
       "id": "matwin",
@@ -1216,6 +1824,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "mohammed-bin-rashid-innovation-fund-mbrif-accelerator",
+      "name": "Mohammed Bin Rashid Innovation Fund (MBRIF) Accelerator",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "In-kind; no equity taken",
+      "geo": "Global; startups with UAE relevance",
+      "region": "Global",
+      "focus": "Innovation-led startups across sectors incl. healthtech and agritech",
+      "url": "https://mbrif.ae/",
+      "hq": "Dubai, UAE",
+      "blurb": "Equity-free accelerator of a UAE Ministry of Finance initiative. Its 11th cohort, announced in January 2026, had 21 startups across healthtech, agritech, AI and other sectors. Not bio-specific.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "mranti-malaysian-research-accelerator-for-technology-and-innovation",
+      "name": "MRANTI (Malaysian Research Accelerator for Technology & Innovation)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Malaysia",
+      "region": "Asia-Pacific",
+      "focus": "Technology commercialisation, HealthTech Hub, sandbox and funding connections",
+      "url": "https://mranti.my/",
+      "hq": "Kuala Lumpur, Malaysia",
+      "blurb": "Malaysian government agency that helps early-stage innovators commercialise technology through its park, HealthTech Hub, sandbox and funding links. Ran a National AI in Healthcare series for startups in 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "nato-diana-challenge-programme",
       "name": "NATO DIANA Challenge Programme",
       "type": "Accelerator",
@@ -1310,6 +1950,22 @@ window.CAPITAL_MAP = {
       "hq": "Orange County, CA, USA",
       "blurb": "Pro bono accelerator run by Octane with the Small Business Development Center network. Took 12 Canadian medtech firms into its 2026-27 intake and launched the Mussallem Cardiovascular Accelerator in June 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "oist-innovation-accelerator",
+      "name": "OIST Innovation Accelerator",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "Up to ¥10M project funding",
+      "geo": "Global; 10-month residency in Okinawa",
+      "region": "Global",
+      "focus": "Bioconvergence and sustainability startups from any country",
+      "url": "https://www.oist.jp/innovation",
+      "hq": "Onna, Okinawa, Japan",
+      "blurb": "Residency accelerator at the Okinawa Institute of Science and Technology, backed by Okinawa Prefecture and JST. The call for the 2027-28 cohort ran April to 28 June 2026 with up to ¥10M in non-dilutive project funding.",
+      "call": "Cohorts"
     },
     {
       "id": "one-mind-accelerator",
@@ -1424,6 +2080,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "programa-nacional-de-incubacion-y-aceleracion-para-la-salud-ite-salud",
+      "name": "Programa Nacional de Incubación y Aceleración para la Salud (ITE Salud)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "In-kind; free, 0% equity",
+      "geo": "Mexico",
+      "region": "Latin America",
+      "focus": "Science-based health ventures: devices, biotech, pharma, digital health",
+      "url": "https://www.techpreneur.app/p/pni-aces",
+      "hq": "Mexico City, Mexico",
+      "blurb": "Free five-week hybrid programme presented by ITE Salud and Health IDS with university and health-sector allies. Covers mentoring, regulatory validation and investment readiness; the 2026 call ran 1 to 25 September 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "proveg-incubator",
       "name": "ProVeg Incubator",
       "type": "Accelerator",
@@ -1472,6 +2144,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "reto-zapopan",
+      "name": "Reto Zapopan",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "MXN 825,000 in total awards (2026)",
+      "geo": "Mexico (Zapopan, Jalisco)",
+      "region": "Latin America",
+      "focus": "Municipal accelerator with equity-free awards; biotech, agritech in 2026 cohort",
+      "url": "https://retozapopan.com.mx/",
+      "hq": "Zapopan, Jalisco, Mexico",
+      "blurb": "Accelerator of the municipality of Zapopan that gives equity-free cash awards. In 2026 it awarded about MXN 825,000, including MXN 500,000 to agri-biotech startup Microendo.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "roche-accelerator-shanghai",
+      "name": "Roche Accelerator (Shanghai)",
+      "type": "Accelerator",
+      "sector": "Therapeutics",
+      "capital": "Mixed",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "China; extended to South Korea in 2025",
+      "region": "Asia-Pacific",
+      "focus": "Chinese startups in novel modalities, diagnostics and AI-based research",
+      "url": "https://roche.com/innovation/structure/cicor/roche-accelerator",
+      "hq": "Shanghai, China",
+      "blurb": "Roche's in-house accelerator at its Shanghai innovation centre, opened in 2021. Member startups work alongside Roche scientists; it had close to 20 members by late 2024 and announced a South Korea extension in June 2025.",
+      "call": "Rolling"
+    },
+    {
       "id": "rockstart-agrifood",
       "name": "Rockstart AgriFood",
       "type": "Accelerator",
@@ -1486,6 +2190,38 @@ window.CAPITAL_MAP = {
       "hq": "Amsterdam, Netherlands",
       "blurb": "Rockstart's agrifood fund invests in early-stage start-ups and follows on up to Series B, with programme activity in Copenhagen and Amsterdam. Applications are accepted year-round.",
       "call": "Rolling"
+    },
+    {
+      "id": "ruta-n",
+      "name": "Ruta N",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Colombia (Medellín)",
+      "region": "Latin America",
+      "focus": "City innovation centre: startup acceleration and science and technology projects",
+      "url": "https://rutanmedellin.org/",
+      "hq": "Medellín, Colombia",
+      "blurb": "Public innovation and business centre of Medellín. Its 2026 review reports support for the district's science and technology projects, startup growth programmes and digital skills training.",
+      "call": "Rolling"
+    },
+    {
+      "id": "saudi-biotechnology-accelerator-sba",
+      "name": "Saudi Biotechnology Accelerator (SBA)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind",
+      "geo": "Saudi Arabia and international startups",
+      "region": "Global",
+      "focus": "Biotech, life-science, healthtech and medtech startups",
+      "url": "https://saudi-accelerator.com/",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "Riyadh platform set up in 2025. Runs a free 2.5-month Biotechnology Venture Readiness Program, a 2026-2027 Research, Trial & Pilot Project Program with Saudi hospitals and research centres, and a nine-month growth accelerator.",
+      "call": "Cohorts"
     },
     {
       "id": "saudi-ministry-of-health-biotech-accelerator-with-biolabs",
@@ -1520,6 +2256,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "sebrae-catalisa-ict",
+      "name": "Sebrae Catalisa ICT",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Master's and doctoral researchers turning research into deep-tech companies",
+      "url": "https://www.sebrae.com.br/catalisaict",
+      "hq": "Brasília, Brazil",
+      "blurb": "Sebrae programme that takes graduate researchers from training to validation and company creation in stages. The second cycle's validation-stage call was published in July 2025; over 3,000 researchers have taken part.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "selangor-life-sciences-accelerator-programme",
+      "name": "Selangor Life Sciences Accelerator Programme",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Seed",
+      "amount": "RM60K in prizes; up to RM1M possible funding",
+      "geo": "Malaysia",
+      "region": "Asia-Pacific",
+      "focus": "Life-science and health startups in Selangor and wider Malaysia",
+      "url": "https://www.selangorlifesciencesx.com/",
+      "hq": "Shah Alam, Malaysia",
+      "blurb": "Four-month accelerator run by state agency Invest Selangor with venture firm NEXEA. The 2025 cohort of 21 companies started in October 2025 and ended with a Demo Day on 10 February 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "social-alpha",
       "name": "Social Alpha",
       "type": "Accelerator",
@@ -1550,6 +2318,22 @@ window.CAPITAL_MAP = {
       "hq": "San Francisco / New York (SOSV)",
       "blurb": "SOSV's pre-seed programs in San Francisco and New York, renamed from IndieBio at the start of 2026 and widened from biotech to all deep tech; same teams, labs and locations, funding scientist-founders at company formation.",
       "call": "Cohorts"
+    },
+    {
+      "id": "southwest-national-pediatric-device-innovation-consortium-swpdc",
+      "name": "Southwest National Pediatric Device Innovation Consortium (SWPDC)",
+      "type": "Accelerator",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "USA",
+      "region": "North America",
+      "focus": "Paediatric medical devices",
+      "url": "https://www.swpdc.org/",
+      "hq": "Houston, TX, USA",
+      "blurb": "FDA-funded consortium at Texas Children's Hospital and Baylor College of Medicine that works as a free virtual accelerator for paediatric device innovators, with seed funding, engineering and clinical-trial support.",
+      "call": "Rolling"
     },
     {
       "id": "space-f",
@@ -1632,6 +2416,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "startad-nyu-abu-dhabi",
+      "name": "startAD (NYU Abu Dhabi)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "United Arab Emirates",
+      "region": "Middle East",
+      "focus": "University-anchored accelerator; HealthX life sciences track with DoH Abu Dhabi",
+      "url": "https://startad.ae/",
+      "hq": "Abu Dhabi, UAE",
+      "blurb": "Accelerator anchored at NYU Abu Dhabi that runs incubator and corporate programmes. It launched HealthX with the Department of Health Abu Dhabi in 2024 to bring 30 life science startups to the emirate and reported programme news in 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "startlife",
       "name": "StartLife",
       "type": "Accelerator",
@@ -1648,6 +2448,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "startup-braga-global-health-accelerator",
+      "name": "Startup Braga (Global Health Accelerator)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind",
+      "geo": "Portugal and international startups",
+      "region": "Global",
+      "focus": "Health, biotech, digital health and nanotechnology startups",
+      "url": "https://startupbraga.com/",
+      "hq": "Braga, Portugal",
+      "blurb": "Innovation hub of the city of Braga with pre-acceleration, acceleration and incubation programmes. Runs a Global Health Accelerator, in its second edition in 2026; its tenth acceleration programme took applications to 31 March 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "startx-stanford-startx-med",
       "name": "StartX (Stanford) / StartX Med",
       "type": "Accelerator",
@@ -1661,6 +2477,22 @@ window.CAPITAL_MAP = {
       "url": "https://startx.com",
       "hq": "Palo Alto, CA",
       "blurb": "Non-profit, zero-equity accelerator for Stanford-affiliated founders offering mentorship, lab access, and resources across the medical innovation lifecycle.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "sting-health-and-life-science-track",
+      "name": "Sting (Health & Life Science track)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Possible SEK 500K via Propel Capital",
+      "geo": "Sweden",
+      "region": "Europe",
+      "focus": "Tech-driven founders; dedicated health and life-science track",
+      "url": "https://sting.co/",
+      "hq": "Stockholm, Sweden",
+      "blurb": "Stockholm accelerator with open coaching and a Test Drive stage before the six-month Sting Core programme. Offers coaching, investor access and a possible SEK 500K investment through Propel Capital. Applications close 15 January 2027.",
       "call": "Cohorts"
     },
     {
@@ -1712,6 +2544,38 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "tampa-bay-wave-healthtech-x-accelerator",
+      "name": "Tampa Bay Wave HealthTech|X Accelerator",
+      "type": "Accelerator",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "In-kind; zero equity, no fee",
+      "geo": "USA",
+      "region": "North America",
+      "focus": "Healthtech startups; 2026 cohort on behavioral health and addiction technology",
+      "url": "https://tampabaywave.org/healthtech",
+      "hq": "Tampa, FL, USA",
+      "blurb": "Zero-equity accelerator run by non-profit Tampa Bay Wave with partners including Tampa General Hospital, Moffitt, USF Health and Vanderbilt Health. Applications for the 2026 cohort ran 21 August to 18 September 2026.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "tech-foundry-portugal-deep-tech-edition-startup-portugal",
+      "name": "Tech Foundry Portugal – Deep Tech Edition (Startup Portugal)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Portugal",
+      "region": "Europe",
+      "focus": "Science and technology teams; Life Sciences & Biotechnology track",
+      "url": "https://startupportugal.com/programs/tech-foundry-portugal-deep-tech-edition",
+      "hq": "Porto, Portugal",
+      "blurb": "Four-month national accelerator run by Startup Portugal with Hello Tomorrow that takes research teams towards market validation. Up to 40 teams in two tracks; the 2026 edition ran September to December with a demo day in Porto.",
+      "call": "Cohorts"
+    },
+    {
       "id": "techstars-life-science-physical-health",
       "name": "Techstars (Life Science / Physical Health)",
       "type": "Accelerator",
@@ -1726,6 +2590,38 @@ window.CAPITAL_MAP = {
       "hq": "Boulder, CO",
       "blurb": "Mentorship-driven 13-week programs invest via SAFE/CEA into early health and life-science founders across global vertical tracks.",
       "call": "Cohorts"
+    },
+    {
+      "id": "terra-next-cdp-venture-capital-accelerator-network",
+      "name": "Terra Next (CDP Venture Capital accelerator network)",
+      "type": "Accelerator",
+      "sector": "Climate & Industrial Bio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Italy and international startups willing to operate in Italy",
+      "region": "Global",
+      "focus": "Bioeconomy: nutraceuticals, circular biomaterials, regenerative agriculture",
+      "url": "https://www.intesasanpaoloinnovationcenter.com/en/ecosystem-enabling/terranext/",
+      "hq": "Naples, Italy",
+      "blurb": "Bioeconomy accelerator of CDP Venture Capital's national network, run with Intesa Sanpaolo Innovation Center and Cariplo Factory at the Federico II campus. The fourth edition and a scale-up call launched in November 2025.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "the-combine-nebraska",
+      "name": "The Combine (Nebraska)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind",
+      "geo": "Nebraska, USA",
+      "region": "North America",
+      "focus": "Food and agriculture technology companies",
+      "url": "https://www.nebraskacombine.com/",
+      "hq": "Lincoln, NE, USA",
+      "blurb": "State agtech incubator backed by Invest Nebraska and the Nebraska Department of Economic Development. Offers individual incubation support, feedback from a producer network and on-farm testing through its Proving Ground.",
+      "call": "Rolling"
     },
     {
       "id": "the-engine-blueprint",
@@ -1824,6 +2720,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "uic-uppsala-innovation-centre-life-science-impact-track",
+      "name": "UIC – Uppsala Innovation Centre (Life Science impact track)",
+      "type": "Accelerator",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Sweden",
+      "region": "Europe",
+      "focus": "Tech and life-science startups; Build, Accelerate and Scaleup programmes",
+      "url": "https://uic.se/en/",
+      "hq": "Uppsala, Sweden",
+      "blurb": "Business incubator with three programmes by stage: UIC Build for early founders, UIC Accelerate and UIC Scaleup. A Life Science impact track is offered as an add-on. All three programmes were open for applications in December 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "undp-timbuktoo-healthtech-launchpad",
       "name": "UNDP timbuktoo HealthTech LaunchPad",
       "type": "Accelerator",
@@ -1904,6 +2816,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "verdexcelerate-agtech-for-impact-technoserve-bid-lab-argidius",
+      "name": "VerdeXcelerate – Agtech for Impact (TechnoServe, BID Lab, Argidius)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Colombia, Costa Rica, El Salvador, Guatemala, Honduras, Panama",
+      "region": "Latin America",
+      "focus": "Agtech, foodtech and bioeconomy startups serving small farmers",
+      "url": "https://www.technoserve.org/news/verdxcelerate-agtech-startups-central-america-colombia/",
+      "hq": "Arlington, VA, USA",
+      "blurb": "Regional agtech accelerator launched in December 2025 by TechnoServe, BID Lab and Argidius. Offers field validation, acceleration and early-stage financing to startups at TRL 4-5; its 2026 call closed in spring 2026.",
+      "call": "Cohorts"
+    },
+    {
       "id": "villgro-africa",
       "name": "Villgro Africa",
       "type": "Accelerator",
@@ -1917,6 +2845,22 @@ window.CAPITAL_MAP = {
       "url": "https://villgroafrica.org/",
       "hq": "Nairobi, Kenya",
       "blurb": "Incubates early-stage African health and biotech founders with catalytic seed capital, technical support and market access.",
+      "call": "Cohorts"
+    },
+    {
+      "id": "west-africa-agri-food-challenge-alliance-of-bioversity-and-ciat",
+      "name": "West Africa Agri-Food Challenge (Alliance of Bioversity and CIAT)",
+      "type": "Accelerator",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "In-kind; free bootcamp and acceleration",
+      "geo": "Benin, Côte d'Ivoire and Senegal",
+      "region": "Africa",
+      "focus": "Agricultural and agri-food startups with a minimum viable product",
+      "url": "https://agritechchallenge.org/projects/west-africa-agri-food-challenge",
+      "hq": "Rome, Italy",
+      "blurb": "Challenge run by the Alliance's Accelerate for Impact Platform under the International Innovation Hub West Africa project. Funded national bootcamps lead to a three-month acceleration for up to 21 startups. The 2026 call closed on 3 July.",
       "call": "Cohorts"
     },
     {
@@ -2016,6 +2960,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "agoranov",
+      "name": "Agoranov",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "In-kind; labs, offices and coaching",
+      "geo": "Paris region, France",
+      "region": "Europe",
+      "focus": "Science and deep-tech startups, with a HealthCare programme",
+      "url": "https://www.agoranov.com/en/",
+      "hq": "Paris, France",
+      "blurb": "Public science and technology incubator in Paris with more than 600 incubated projects. Startups get a dedicated manager, training, a network and access to labs and offices. New incubatees were announced in 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "agstart-the-lab-agstart",
+      "name": "AgStart (The Lab@AgStart)",
+      "type": "Incubator/Lab Space",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; shared wet-lab benches",
+      "geo": "Northern California, USA",
+      "region": "North America",
+      "focus": "Agriculture, food and health technology startups",
+      "url": "https://www.agstart.org/",
+      "hq": "Woodland, CA, USA",
+      "blurb": "Non-profit that supports agri-food and health entrepreneurs. Its shared wet-lab incubator in Woodland has 55 BSL-1 benches, fermentation and tissue-culture labs and a commercial kitchen.",
+      "call": "Rolling"
+    },
+    {
       "id": "aic-ccmb",
       "name": "AIC-CCMB",
       "type": "Incubator/Lab Space",
@@ -2096,6 +3072,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "bangalore-bioinnovation-centre-bbc",
+      "name": "Bangalore Bioinnovation Centre (BBC)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "India (Karnataka)",
+      "region": "Asia-Pacific",
+      "focus": "Life science incubation, labs and cleanrooms; health, agri, food, climate tech",
+      "url": "https://www.bioinnovationcentre.com/en",
+      "hq": "Bengaluru, India",
+      "blurb": "Karnataka government incubator for life science startups with shared laboratories, 23 cleanrooms, mentoring and links to funding. Reports 527 startups supported and held events through November 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "bayer-co-lab",
       "name": "Bayer Co.Lab",
       "type": "Incubator/Lab Space",
@@ -2109,6 +3101,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.bayer.com/media/en-us/bayer-expands-global-life-science-incubator-network/",
       "hq": "Cambridge, MA, USA",
       "blurb": "Bayer's incubator network for early therapeutics startups, with sites in Cambridge (US), Berlin, Kobe and Shanghai. Added the Co.Lab AdVenture investor platform in September 2025 and runs a yearly Co.Lab Connect call in Basel.",
+      "call": "Rolling"
+    },
+    {
+      "id": "bioindustry-park-silvano-fumero-readytostartup",
+      "name": "Bioindustry Park Silvano Fumero (#ReadytoStartUP!)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; facilities and services",
+      "geo": "Piedmont, Italy",
+      "region": "Europe",
+      "focus": "Life-science and health startups, scale-ups and SMEs",
+      "url": "https://www.bioindustrypark.eu/en/",
+      "hq": "Colleretto Giacosa, Italy",
+      "blurb": "Science park near Turin with a startup track that offers settlement paths, facilities, services and networking. Its #ReadytoStartUP! programme helps plan each project's route to market.",
       "call": "Rolling"
     },
     {
@@ -2224,6 +3232,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "botswana-digital-and-innovation-hub-bdih",
+      "name": "Botswana Digital & Innovation Hub (BDIH)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Botswana",
+      "region": "Africa",
+      "focus": "Science park; biotechnology (agri and health) is a focal sector",
+      "url": "https://www.bih.co.bw/",
+      "hq": "Gaborone, Botswana",
+      "blurb": "State-owned science and technology park that supports startups through innovation programmes. Biotechnology for agriculture and health is one of its focal sectors; it ran a 2025/2026 Acceleration Program call.",
+      "call": "Cohorts"
+    },
+    {
       "id": "bristol-myers-squibb-golden-ticket",
       "name": "Bristol Myers Squibb Golden Ticket",
       "type": "Incubator/Lab Space",
@@ -2256,6 +3280,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "cietec-programa-dna-incubadora-usp-ipen",
+      "name": "Cietec – Programa DNA (Incubadora USP/IPEN)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind; monthly fee applies",
+      "geo": "Brazil; resident in São Paulo or virtual",
+      "region": "Latin America",
+      "focus": "Deep-tech projects and startups; health and bioeconomy among priority areas",
+      "url": "https://lp.cietec.org.br/chamada-de-incubacao",
+      "hq": "São Paulo, Brazil",
+      "blurb": "Incubation programme of the USP/IPEN incubator managed by Cietec, with Discovery, Business and Acceleration cycles, mentoring and shared infrastructure. The fifth call is open until 20 January 2027.",
+      "call": "Recurring"
+    },
+    {
       "id": "ckd-pharm-golden-ticket",
       "name": "CKD Pharm Golden Ticket",
       "type": "Incubator/Lab Space",
@@ -2270,6 +3310,38 @@ window.CAPITAL_MAP = {
       "hq": "Seoul, South Korea",
       "blurb": "2026 contest sponsored by Korean drugmaker Chong Kun Dang (CKD Pharm), awarding a $50,000 LabCentral credit to an early-stage biotech.",
       "call": "Recurring"
+    },
+    {
+      "id": "cqib-centre-quebecois-d-innovation-en-biotechnologie",
+      "name": "CQIB (Centre québécois d'innovation en biotechnologie)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; turnkey labs for rent",
+      "geo": "Quebec, Canada",
+      "region": "North America",
+      "focus": "Life-science and health-technology startups",
+      "url": "https://www.cqib.org/",
+      "hq": "Laval, Canada",
+      "blurb": "Non-profit incubator operating in Laval since 1996. Rents turnkey labs and offices for one to five years, gives access to shared equipment and offers pre-startup and business coaching.",
+      "call": "Rolling"
+    },
+    {
+      "id": "cube-incubation-teknopark-istanbul",
+      "name": "Cube Incubation (Teknopark İstanbul)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind incubation",
+      "geo": "Türkiye",
+      "region": "Middle East",
+      "focus": "Deep tech incubation; portfolio includes biotechnology and health startups",
+      "url": "https://www.cubeincubation.com/",
+      "hq": "Istanbul, Türkiye",
+      "blurb": "Deep tech incubation centre of Teknopark İstanbul offering infrastructure, training and programmes. Its portfolio includes biotechnology, bioprocess and diagnostics startups; it ran the HASAT 2026 programme final in December 2026.",
+      "call": "Cohorts"
     },
     {
       "id": "daiichi-sankyo-golden-ticket",
@@ -2320,6 +3392,54 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "eurasante-bio-incubator",
+      "name": "Eurasanté Bio-incubator",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind",
+      "geo": "Hauts-de-France, France",
+      "region": "Europe",
+      "focus": "Health startup projects: biotech, medtech, e-health and nutrition",
+      "url": "https://www.eurasante.com/en/",
+      "hq": "Loos, France",
+      "blurb": "Health incubator of the Eurasanté agency on the Lille university hospital campus. Supports founders of health innovation projects and selects new projects by periodic calls; the latest call closed on 10 November.",
+      "call": "Recurring"
+    },
+    {
+      "id": "first-flight-venture-center",
+      "name": "First Flight Venture Center",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; lab and office space",
+      "geo": "North Carolina, USA",
+      "region": "North America",
+      "focus": "Science-based startups; life science and hardware",
+      "url": "https://www.ffvcnc.org/",
+      "hq": "Research Triangle Park, NC, USA",
+      "blurb": "Non-profit research incubator with configurable labs and flexible leases. Programmes include Propeller for idea assessment, LiftOff for non-dilutive grant funding and the Hangar6 prototyping shop.",
+      "call": "Rolling"
+    },
+    {
+      "id": "fitci-frederick-innovative-technology-center",
+      "name": "FITCI (Frederick Innovative Technology Center)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; labs and offices",
+      "geo": "Maryland, USA",
+      "region": "North America",
+      "focus": "Biotech and technology startups in Frederick County",
+      "url": "https://fitci.org/",
+      "hq": "Frederick, MD, USA",
+      "blurb": "Non-profit incubator and accelerator in Frederick with member offices and lab space. Programmes include The Edge Accelerator and The Clinical Bridge.",
+      "call": "Rolling"
+    },
+    {
       "id": "fogarty-innovation",
       "name": "Fogarty Innovation",
       "type": "Incubator/Lab Space",
@@ -2350,6 +3470,22 @@ window.CAPITAL_MAP = {
       "hq": "Geneva, Switzerland",
       "blurb": "Fund attached to the FONGIT incubator and backed by the State of Geneva, with Tech, Digital and Impact tracks. Awards were announced through 2025 and 2026; recent recipients include medtech and neurotech startups.",
       "call": "Recurring"
+    },
+    {
+      "id": "forward-biolabs",
+      "name": "Forward BIOLABS",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; shared lab membership",
+      "geo": "Wisconsin, USA",
+      "region": "North America",
+      "focus": "Early-stage life science startups needing equipped lab benches",
+      "url": "https://www.forwardbiolabs.org/",
+      "hq": "Madison, WI, USA",
+      "blurb": "Non-profit co-working lab network in Madison that gives startups equipped and maintained labs, training, safety and waste services and introductions to mentors and investors. Membership applications are open year-round.",
+      "call": "Rolling"
     },
     {
       "id": "genopole",
@@ -2432,6 +3568,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "incubascience-cetene",
+      "name": "IncubaScience (CETENE)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "In-kind incubation",
+      "geo": "Brazil (Northeast)",
+      "region": "Latin America",
+      "focus": "Deep-tech startups incl. biotechnology and nanotechnology",
+      "url": "https://www.gov.br/cetene/pt-br/assuntos/incubascience",
+      "hq": "Recife, Brazil",
+      "blurb": "Incubator of the Centro de Tecnologias Estratégicas do Nordeste, a federal research unit under MCTI. Selects science-based startups through public notices; Edital 02/2026 listed biotechnology among eligible technologies.",
+      "call": "Recurring"
+    },
+    {
+      "id": "ipeps-the-healthtech-hub-paris-brain-institute",
+      "name": "iPEPS – The Healthtech Hub (Paris Brain Institute)",
+      "type": "Incubator/Lab Space",
+      "sector": "Neuroscience",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; labs, offices and expert access",
+      "geo": "France and international startups",
+      "region": "Global",
+      "focus": "Medtech, biotech and digital health startups for brain diseases",
+      "url": "https://ipeps.institutducerveau-icm.org",
+      "hq": "Paris, France",
+      "blurb": "Startup incubator of the Paris Brain Institute at Pitié-Salpêtrière hospital. Its start-up studio call for non-incorporated deep-tech projects closed in June 2025, and the NeurAL programme gives two years of free incubation.",
+      "call": "Recurring"
+    },
+    {
       "id": "jumar-bioincubator",
       "name": "Jumar Bioincubator",
       "type": "Incubator/Lab Space",
@@ -2462,6 +3630,54 @@ window.CAPITAL_MAP = {
       "hq": "Seongnam, South Korea",
       "blurb": "CHA Biotech runs this health-ministry and KHIDI-backed centre in Pangyo's Cell Gene Bioplatform with Cambridge Innovation Center. Thirteen start-ups at TRL 3 or above will be picked for 2027; applications close 5 January 2027.",
       "call": "Cohorts"
+    },
+    {
+      "id": "kenya-climate-innovation-center-kcic",
+      "name": "Kenya Climate Innovation Center (KCIC)",
+      "type": "Incubator/Lab Space",
+      "sector": "Climate & Industrial Bio",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Kenya",
+      "region": "Africa",
+      "focus": "Climate enterprises in agribusiness, renewable energy, water and waste",
+      "url": "https://www.kenyacic.org/",
+      "hq": "Nairobi, Kenya",
+      "blurb": "Incubator and financier for climate-focused small businesses in Kenya, including agribusiness. Reports more than 3,500 climate enterprises supported since 2012 and published programme updates through November 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "kiit-technology-business-incubator-kiit-tbi",
+      "name": "KIIT Technology Business Incubator (KIIT-TBI)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by scheme",
+      "geo": "India (Odisha)",
+      "region": "Asia-Pacific",
+      "focus": "BIRAC BioNEST bioincubator; implements BIG, SPARSH and seed fund schemes",
+      "url": "https://kiitincubator.in/",
+      "hq": "Bhubaneswar, India",
+      "blurb": "University incubator with a BIRAC-backed BioNEST bioincubator and analytical labs. Acts as an implementing partner for BIRAC grant schemes and government seed funds; ran programmes and workshops through December 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "king-fahd-medical-research-center-health-innovation-incubator-kau",
+      "name": "King Fahd Medical Research Center Health Innovation Incubator (KAU)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "In-kind incubation",
+      "geo": "Saudi Arabia",
+      "region": "Middle East",
+      "focus": "Health research outputs from researchers, innovators and health project teams",
+      "url": "https://kau.edu.sa/en/page/king-fahd-medical-research-center-health-innovation-incubator",
+      "hq": "Jeddah, Saudi Arabia",
+      "blurb": "Specialised incubator at King Abdulaziz University's King Fahd Medical Research Center that helps researchers and health project teams turn ideas and research outputs into solutions that can be commercialised.",
+      "call": "Rolling"
     },
     {
       "id": "leiden-bio-science-park-unlock",
@@ -2592,6 +3808,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "oregon-bioscience-incubator-otradi",
+      "name": "Oregon Bioscience Incubator (OTRADI)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind",
+      "geo": "Oregon, USA",
+      "region": "North America",
+      "focus": "Early-stage bioscience companies",
+      "url": "https://www.otradi.org/",
+      "hq": "Portland, OR, USA",
+      "blurb": "Bioscience incubator of the non-profit Oregon Translational Research and Development Institute, with mentors, training and industry connections. BioIgnite and BioBuild programmes were announced as coming soon in 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "oslo-cancer-cluster-incubator",
+      "name": "Oslo Cancer Cluster Incubator",
+      "type": "Incubator/Lab Space",
+      "sector": "Oncology & Immunology",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; lab and office space",
+      "geo": "Norway and international startups",
+      "region": "Global",
+      "focus": "Oncology startups in pharma, diagnostics, medtech and digital health",
+      "url": "https://oslocancercluster.no/incubator/",
+      "hq": "Oslo, Norway",
+      "blurb": "Incubator next to the Radium Hospital with private and shared labs, flexible offices, mentoring, business development and IP and regulatory guidance, plus access to an investor and life-science network.",
+      "call": "Rolling"
+    },
+    {
       "id": "outset-ventures",
       "name": "Outset Ventures",
       "type": "Incubator/Lab Space",
@@ -2672,6 +3920,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "planet-b-io-biotech-campus-delft",
+      "name": "Planet B.io (Biotech Campus Delft)",
+      "type": "Incubator/Lab Space",
+      "sector": "Climate & Industrial Bio",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; lab and pilot facilities",
+      "geo": "Global; based in the Netherlands",
+      "region": "Global",
+      "focus": "Industrial biotech for food, chemicals, materials and water",
+      "url": "https://www.planet-b.io/",
+      "hq": "Delft, Netherlands",
+      "blurb": "Not-for-profit innovation hub on the Biotech Campus Delft offering lab and office space, expert guidance and an Industrial Biotech Bootcamp. The 2026 bootcamp cohort had nine teams.",
+      "call": "Recurring"
+    },
+    {
+      "id": "savli-technology-and-business-incubator-stbi",
+      "name": "Savli Technology & Business Incubator (STBI)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "India",
+      "region": "Asia-Pacific",
+      "focus": "Biotechnology and life-science startups; G-BioX biotech and medtech accelerator",
+      "url": "https://stbi.gujarat.gov.in/",
+      "hq": "Vadodara, India",
+      "blurb": "Incubator under Gujarat's Department of Science and Technology offering incubation, seed support and NIDHI PRAYAS grants. Its 12-week acceleration programme for 15 biotech and medtech companies took applications to 17 December 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "science-creates-incubators-and-scvc-fund",
       "name": "Science Creates (incubators and SCVC fund)",
       "type": "Incubator/Lab Space",
@@ -2720,6 +4000,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "sharelab",
+      "name": "ShareLab",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; shared lab membership",
+      "geo": "Norway",
+      "region": "Europe",
+      "focus": "Biotech startups and academic spin-outs needing wet labs",
+      "url": "https://www.sharelab.no/",
+      "hq": "Oslo, Norway",
+      "blurb": "Biotech lab incubator in Oslo Science Park. Members rent lab bays, suites or desks in an equipped and managed lab and get coaching and a commercial and scientific network.",
+      "call": "Rolling"
+    },
+    {
       "id": "shonan-health-innovation-park-shonan-ipark",
       "name": "Shonan Health Innovation Park (Shonan iPark)",
       "type": "Incubator/Lab Space",
@@ -2752,6 +4048,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "supera-parque",
+      "name": "SUPERA Parque",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Brazil (São Paulo state)",
+      "region": "Latin America",
+      "focus": "Technology park and incubator for health, biotech and agro startups",
+      "url": "https://www.superaparque.com.br/",
+      "hq": "Ribeirão Preto, Brazil",
+      "blurb": "Technology park and incubator linked to USP Ribeirão Preto and the city. Its incubator took in seven new startups in December 2026, and a Health to Business Center with shared labs is being built with Finep.",
+      "call": "Cohorts"
+    },
+    {
       "id": "the-impulse-by-chiesi-golden-ticket",
       "name": "The Impulse by Chiesi Golden Ticket",
       "type": "Incubator/Lab Space",
@@ -2766,6 +4078,54 @@ window.CAPITAL_MAP = {
       "hq": "Parma, Italy",
       "blurb": "Contest sponsored by Chiesi's AIR and CARE units for early preclinical startups working on regenerative respiratory therapies. The 2026 round took applications until 13 March 2026.",
       "call": "Recurring"
+    },
+    {
+      "id": "the-innovation-hub-gauteng",
+      "name": "The Innovation Hub (Gauteng)",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Africa (Gauteng)",
+      "region": "Africa",
+      "focus": "Science park and incubation incl. bioscience; TIA Seed Fund implementing partner",
+      "url": "https://www.theinnovationhub.com/",
+      "hq": "Pretoria, South Africa",
+      "blurb": "Innovation agency and science park of the Gauteng provincial government with incubation and accelerator programmes. In October 2026 it opened applications with TIA for the 2026/27 Seed Fund Programme.",
+      "call": "Recurring"
+    },
+    {
+      "id": "toscana-life-sciences-bioincubator",
+      "name": "Toscana Life Sciences Bioincubator",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; labs and services",
+      "geo": "Tuscany, Italy",
+      "region": "Europe",
+      "focus": "Biotech, pharma, diagnostics and medical device companies",
+      "url": "https://www.toscanalifesciences.org/en/",
+      "hq": "Siena, Italy",
+      "blurb": "Bioincubator run by the non-profit Fondazione Toscana Life Sciences in Siena. Hosts 43 companies and research groups and offers incubation services within a network of public and private life-science partners.",
+      "call": "Rolling"
+    },
+    {
+      "id": "uf-innovate-sid-martin-biotech",
+      "name": "UF Innovate | Sid Martin Biotech",
+      "type": "Incubator/Lab Space",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; wet labs and shared equipment",
+      "geo": "Florida, USA",
+      "region": "North America",
+      "focus": "Biotech R&D and process-development ventures",
+      "url": "https://innovate.research.ufl.edu/sid-martin-biotech/",
+      "hq": "Alachua, FL, USA",
+      "blurb": "University of Florida biotech incubator with 25 wet labs, shared scientific instruments, an animal facility and greenhouses. Companies apply for residency on a rolling basis.",
+      "call": "Rolling"
     },
     {
       "id": "umea-biotech-incubator",
@@ -2925,6 +4285,22 @@ window.CAPITAL_MAP = {
       "url": "https://a16z.com/bio-health/",
       "hq": "Menlo Park, CA",
       "blurb": "Andreessen Horowitz's bio franchise leads seed rounds in therapeutics platforms and tech-enabled health at company creation.",
+      "call": "Rolling"
+    },
+    {
+      "id": "abell-foundation-direct-investments",
+      "name": "Abell Foundation Direct Investments",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "$150,000–$500,000 initial investment",
+      "geo": "US (Baltimore)",
+      "region": "North America",
+      "focus": "Family foundation investing directly in startups that create jobs in Baltimore",
+      "url": "https://abell.org/direct-investments/",
+      "hq": "Baltimore, MD, USA",
+      "blurb": "Foundation that invests in startups with proprietary innovations that bring jobs to Baltimore City. Current investments include gene therapy developer Cove, biologics firm Gliknik and a rapid UTI test maker.",
       "call": "Rolling"
     },
     {
@@ -3776,22 +5152,6 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
-      "id": "breakthrough-victoria",
-      "name": "Breakthrough Victoria",
-      "type": "Pre-seed/Seed VC",
-      "sector": "Cross-cutting / All Biotech",
-      "capital": "Equity",
-      "stage": "Pre-seed",
-      "amount": "Varies",
-      "geo": "Australia (Victoria)",
-      "region": "Asia-Pacific",
-      "focus": "State innovation fund; co-funds university pre-seed funds and invests directly",
-      "url": "https://breakthroughvictoria.com/",
-      "hq": "Melbourne, Australia",
-      "blurb": "Victorian Government-owned investment company. Its University Innovation Platform (up to A$100M) co-funds pre-seed funds with Victorian universities, which had backed 39 ventures by early 2026.",
-      "call": "Rolling"
-    },
-    {
       "id": "broadview-ventures",
       "name": "Broadview Ventures",
       "type": "Pre-seed/Seed VC",
@@ -4368,6 +5728,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "draper-cygnus",
+      "name": "Draper Cygnus",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Latin American founders worldwide",
+      "region": "Latin America",
+      "focus": "Early-stage deep tech incl. synthetic biology, biomanufacturing and longevity",
+      "url": "https://www.drapercygnus.vc/",
+      "hq": "Buenos Aires, Argentina",
+      "blurb": "Early-stage deep-tech fund in the Draper Venture Network that backs Latino founders. Bio is one of its listed portfolio areas alongside AI, space and materials; published new portfolio write-ups through 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "e14-fund",
       "name": "E14 Fund",
       "type": "Pre-seed/Seed VC",
@@ -4381,6 +5757,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.e14.vc",
       "hq": "Cambridge, MA, USA",
       "blurb": "MIT Media Lab-affiliated fund backing companies founded by MIT community members. Runs a pre-seed fellowship investment programme alongside larger core investments.",
+      "call": "Rolling"
+    },
+    {
+      "id": "east-ventures",
+      "name": "East Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Indonesia and South-East Asia",
+      "region": "Asia-Pacific",
+      "focus": "Generalist seed investor with healthtech, agritech and climate tech verticals",
+      "url": "https://east.vc/",
+      "hq": "Jakarta, Indonesia",
+      "blurb": "Venture firm that backs South-East Asian founders from seed to growth stage across sectors including healthtech and agritech. Its 2026 Climate Impact Innovations Challenge awarded Rp15 billion in October 2026.",
       "call": "Rolling"
     },
     {
@@ -5136,6 +6528,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "icehouse-ventures",
+      "name": "Icehouse Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "New Zealand",
+      "region": "Asia-Pacific",
+      "focus": "New Zealand venture investor from pre-seed onward; runs angel and seed funds",
+      "url": "https://www.icehouseventures.co.nz",
+      "hq": "Auckland, New Zealand",
+      "blurb": "Investor that reports $1B+ put into 400+ New Zealand companies since 2003, from first cheque onward. Portfolio includes Number 8 Bio; founders use the 'Apply now' link on its founders page.",
+      "call": "Rolling"
+    },
+    {
       "id": "ideaspring-capital",
       "name": "Ideaspring Capital",
       "type": "Pre-seed/Seed VC",
@@ -5280,6 +6688,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "breakthrough-victoria",
+      "name": "Innovation Victoria (formerly Breakthrough Victoria)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed",
+      "amount": "Varies",
+      "geo": "Australia (Victoria)",
+      "region": "Asia-Pacific",
+      "focus": "State innovation agency; co-funds university pre-seed funds and invests directly",
+      "url": "https://www.innovationvictoria.com/",
+      "hq": "Melbourne, Australia",
+      "blurb": "Victorian Government agency formed when Breakthrough Victoria and LaunchVic combined; their programmes and investments continue under it. Its University Innovation Platform (up to A$100M) co-funds pre-seed funds with Victorian universities.",
+      "call": "Rolling"
+    },
+    {
+      "id": "innovative-startups-and-smes-fund-issf",
+      "name": "Innovative Startups and SMEs Fund (ISSF)",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Jordan",
+      "region": "Middle East",
+      "focus": "Direct and fund investments in Jordanian startups, all sectors",
+      "url": "https://issfjo.com/",
+      "hq": "Amman, Jordan",
+      "blurb": "Jordanian investment fund set up with the Central Bank of Jordan and the World Bank. Invests in venture funds and directly in startups; in June 2026 it committed US$7 million to Endeavor Catalyst Fund V.",
+      "call": "Rolling"
+    },
+    {
       "id": "innovestor-life-science-and-health-fund",
       "name": "Innovestor (Life Science & Health Fund)",
       "type": "Pre-seed/Seed VC",
@@ -5405,6 +6845,22 @@ window.CAPITAL_MAP = {
       "url": "https://ixplifesciences.com",
       "hq": "Hyderabad, India",
       "blurb": "First fund of IXP, backed by JV Ventures, launched in February 2025 with a Rs 200 crore corpus. It targets 20–25 B2B life-science startups from pre-seed to Series A and offers lab space through PoweRx.",
+      "call": "Rolling"
+    },
+    {
+      "id": "jelix-ventures",
+      "name": "Jelix Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Platforms & Tools",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Australia and New Zealand",
+      "region": "Asia-Pacific",
+      "focus": "Deep tech, AI, climate tech and biotech tools from pre-seed to Series A",
+      "url": "https://www.jelix.vc/",
+      "hq": "Sydney, Australia",
+      "blurb": "Early-stage venture firm investing in Australian and New Zealand technology companies. Led the A$2.2 million pre-seed round of Gelomics, which makes 3D cell cultures for animal-free drug testing; investing into 2025.",
       "call": "Rolling"
     },
     {
@@ -5597,6 +7053,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.kostgroup.co/capital",
       "hq": "Copenhagen, Denmark",
       "blurb": "Food-focused venture firm investing €250K–€1M at pre-seed and seed in ingredients and bio, nutrition and enabling technologies; part of Kost Group with a studio arm.",
+      "call": "Rolling"
+    },
+    {
+      "id": "kptl",
+      "name": "KPTL",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Early-stage tech funds incl. agtech, health and Amazon bioeconomy",
+      "url": "https://www.kptl.com.br/",
+      "hq": "São Paulo, Brazil",
+      "blurb": "Brazilian venture capital manager formed by the merger of A5 Capital Partners and Inseed Investimentos. Manages early-stage funds across agtech, health and bioeconomy and hosts the Bioeconomy Amazon Summit.",
       "call": "Rolling"
     },
     {
@@ -5869,6 +7341,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.luxcapital.com",
       "hq": "New York, NY",
       "blurb": "Backs counter-conventional science and biotech founders early, often mining academia to co-create companies at seed.",
+      "call": "Rolling"
+    },
+    {
+      "id": "madica",
+      "name": "Madica",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed",
+      "amount": "Up to US$200,000",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "Sector-agnostic pre-seed programme; portfolio includes biotech",
+      "url": "https://www.madica.vc/",
+      "hq": "Nairobi, Kenya",
+      "blurb": "Structured 18-month investment programme for pre-seed companies in Africa, backed by Flourish Ventures. In October 2026 it secured a further US$6 million to back 25–30 more startups.",
       "call": "Rolling"
     },
     {
@@ -6240,6 +7728,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "noaber",
+      "name": "Noaber",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Benelux, Nordics, DACH, UK",
+      "region": "Europe",
+      "focus": "Dutch family foundation investing (pre-)seed capital in digital health startups",
+      "url": "https://www.noaber.com/en/investments",
+      "hq": "Ede, Netherlands",
+      "blurb": "Family foundation with 25+ years of healthcare investing. It backs European digital health startups with (pre-)seed capital, mainly in the Benelux, Nordics, DACH and UK. Founders reach it through the contact details on its site.",
+      "call": "Rolling"
+    },
+    {
       "id": "nordic-foodtech-vc",
       "name": "Nordic Foodtech VC",
       "type": "Pre-seed/Seed VC",
@@ -6336,6 +7840,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "nuance-capital",
+      "name": "Nuance Capital",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Platforms & Tools",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "New Zealand",
+      "region": "Asia-Pacific",
+      "focus": "Deep tech fund; portfolio includes medical devices",
+      "url": "https://www.nuance.vc/",
+      "hq": "New Zealand",
+      "blurb": "New Zealand deep tech venture fund. In February 2026 it led the first close of a NZ$7.28 million pre-Series A round for Wellumio, which is developing a portable brain scanner for stroke detection.",
+      "call": "Rolling"
+    },
+    {
       "id": "nucleus-capital",
       "name": "Nucleus Capital",
       "type": "Pre-seed/Seed VC",
@@ -6365,6 +7885,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.nucleusfundutah.com",
       "hq": "Salt Lake City, UT, USA",
       "blurb": "$40M evergreen, state-backed fund (formerly Utah Innovation Fund) for deep-tech firms from Utah research. Agreed in December 2026 to take life science pre-seed and seed referrals from Altitude Lab and put $250K into Intactis Bio in 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "nzgcp-aspire-nz-seed-fund",
+      "name": "NZGCP Aspire NZ Seed Fund",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "New Zealand",
+      "region": "Asia-Pacific",
+      "focus": "Government seed co-investment in technology startups, all sectors",
+      "url": "https://www.nzgcp.co.nz/",
+      "hq": "Auckland, New Zealand",
+      "blurb": "Government-owned fund that invests in New Zealand technology startups at proof of concept, seed and early expansion stages alongside private investors. Budget 2026 allocated it NZ$24 million over four years.",
       "call": "Rolling"
     },
     {
@@ -6541,6 +8077,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.overwater.vc",
       "hq": "Palo Alto, CA, USA",
       "blurb": "Leads pre-seed and seed rounds for companies commercialising new technology in human wellbeing. Listed seed deals include Feanix Biotechnologies (December 2025) and Apaluma (July 2026).",
+      "call": "Rolling"
+    },
+    {
+      "id": "oxonian-ventures",
+      "name": "Oxonian Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Global (Oxford alumni founders)",
+      "region": "Global",
+      "focus": "Alumni-funded early-stage fund for companies founded by Oxford alumni",
+      "url": "https://www.oxonianventures.com",
+      "hq": "United States",
+      "blurb": "Independent fund investing Oxford alumni capital in early-stage companies with Oxford-educated founders. Portfolio includes AOA Dx (ovarian cancer liquid biopsy) and biotx.ai. It announced a first close of Fund III; founders apply by form.",
       "call": "Rolling"
     },
     {
@@ -6896,6 +8448,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "qb-capital",
+      "name": "QB Capital",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Japan (Kyushu)",
+      "region": "Asia-Pacific",
+      "focus": "University spin-outs and hard-tech startups from Kyushu, incl. biopharma",
+      "url": "https://qbc.co.jp/",
+      "hq": "Fukuoka, Japan",
+      "blurb": "Venture firm that backs university-origin and hard-tech startups, mainly in Kyushu, from the technology-seed stage. Announced investments in Serve Biopharma in November 2025 and Eight Knot in September 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "qiming-venture-partners",
       "name": "Qiming Venture Partners",
       "type": "Pre-seed/Seed VC",
@@ -7040,6 +8608,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "richard-king-mellon-foundation-social-impact-investments",
+      "name": "Richard King Mellon Foundation Social-Impact Investments",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US (impact in Southwestern Pennsylvania)",
+      "region": "North America",
+      "focus": "Foundation risk capital for mission-driven for-profit companies, incl. health",
+      "url": "https://www.rkmf.org/funding-programs/social-impact-investments",
+      "hq": "Pittsburgh, PA, USA",
+      "blurb": "Programme that invests in for-profit companies in the foundation's four areas, including Health & Well-Being. Companies can be anywhere in the US, but the social benefit must accrue to Southwestern Pennsylvania. Applications are online.",
+      "call": "Rolling"
+    },
+    {
       "id": "rock-health-capital",
       "name": "Rock Health Capital",
       "type": "Pre-seed/Seed VC",
@@ -7136,6 +8720,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "scale-investors",
+      "name": "Scale Investors",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Australia",
+      "region": "Asia-Pacific",
+      "focus": "Women-led investor network and fund backing women-led startups",
+      "url": "https://scaleinvestors.com.au",
+      "hq": "Australia",
+      "blurb": "Investor group that describes itself as Australia's first women-led VC fund backing women-led startups. Portfolio includes VeinTech (portable ultrasound), Milkdrop (breast pump) and Agscent (livestock diagnostics).",
+      "call": "Rolling"
+    },
+    {
       "id": "scifounders",
       "name": "SciFounders",
       "type": "Pre-seed/Seed VC",
@@ -7229,6 +8829,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.seventure.fr/en/",
       "hq": "Paris, France",
       "blurb": "Paris VC investing in life sciences and digital technologies, known for its Health for Life Capital microbiome funds. Reported new portfolio financings in November 2026.",
+      "call": "Rolling"
+    },
+    {
+      "id": "sfc-capital",
+      "name": "SFC Capital",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "UK",
+      "region": "Europe",
+      "focus": "SEIS fund and angel syndicate; medtech is one of its portfolio sectors",
+      "url": "https://sfccapital.com",
+      "hq": "London, UK",
+      "blurb": "Seed investor combining an SEIS fund with an angel syndicate. Its site counts 64 medtech companies in the portfolio and cites PitchBook data naming it the UK's most active SEIS fund in 2026. Founders apply online.",
       "call": "Rolling"
     },
     {
@@ -7696,6 +9312,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "um6p-ventures",
+      "name": "UM6P Ventures",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Morocco and Africa",
+      "region": "Africa",
+      "focus": "Deep tech in agriculture, greentech, chemicals and healthtech",
+      "url": "https://um6pventures.com/",
+      "hq": "Benguerir, Morocco",
+      "blurb": "Early-stage venture firm of Mohammed VI Polytechnic University with a Deeptech Ventures fund and a digital fund. Its deeptech call targets pre-seed and seed startups; investor databases list a seed deal in February 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "untethered-ventures",
       "name": "Untethered Ventures",
       "type": "Pre-seed/Seed VC",
@@ -7773,6 +9405,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.venrock.com",
       "hq": "Palo Alto, CA, USA",
       "blurb": "Healthcare and technology investor that incubates and seed-funds biotechs such as Kelonia Therapeutics; joined the seed financing of Expedition Therapeutics in March 2025.",
+      "call": "Rolling"
+    },
+    {
+      "id": "ventures-platform",
+      "name": "Ventures Platform",
+      "type": "Pre-seed/Seed VC",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "Generalist pre-seed and seed fund; portfolio includes health companies",
+      "url": "https://www.venturesplatform.com/",
+      "hq": "Abuja, Nigeria",
+      "blurb": "Pan-African early-stage fund that backs founders across sectors, with health companies such as Remedial Health in its portfolio. It closed its Pan-African Fund II at US$84 million after a first close in November 2025.",
       "call": "Rolling"
     },
     {
@@ -9360,6 +11008,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "cites-centro-de-innovacion-tecnologica-empresarial-y-social",
+      "name": "CITES (Centro de Innovación Tecnológica, Empresarial y Social)",
+      "type": "Venture Studio",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Argentina, Uruguay and Latin America",
+      "region": "Latin America",
+      "focus": "Science-based startups in biotech, medtech, nanotech and agri-food",
+      "url": "https://cites-gss.com/",
+      "hq": "Sunchales, Santa Fe, Argentina",
+      "blurb": "Company builder and investor backed by Grupo Sancor Seguros that incubates and funds science-based startups. Ran its Deeptech Boost Uruguay venture-builder programme in 2025 and made follow-on portfolio investments.",
+      "call": "Rolling"
+    },
+    {
       "id": "clavystbio",
       "name": "ClavystBio",
       "type": "Venture Studio",
@@ -9518,6 +11182,22 @@ window.CAPITAL_MAP = {
       "hq": "Hørsholm, Denmark",
       "blurb": "Venture creation unit of Danish biotech Gubra, announced 10 February 2026 and led by Zoë Johnson. Builds independent biotech companies, each with its own governance and leadership.",
       "call": "Rolling"
+    },
+    {
+      "id": "lab-institut-pasteur-de-montevideo",
+      "name": "LAB+ (Institut Pasteur de Montevideo)",
+      "type": "Venture Studio",
+      "sector": "Therapeutics",
+      "capital": "Equity",
+      "stage": "Pre-seed",
+      "amount": "US$750,000 per startup",
+      "geo": "Uruguay and Latin America",
+      "region": "Latin America",
+      "focus": "Life-science company builder: therapeutics, diagnostics, biotech platforms",
+      "url": "https://labplus.uy/",
+      "hq": "Montevideo, Uruguay",
+      "blurb": "Company builder of the Institut Pasteur de Montevideo that turns life-science ideas into companies. Its second cohort of three startups joined in July 2026, each receiving US$750,000.",
+      "call": "Cohorts"
     },
     {
       "id": "longwood-fund",
@@ -9709,6 +11389,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.samsaracap.com",
       "hq": "Palo Alto, CA",
       "blurb": "Takes a long-term company-building approach, partnering with scientist-entrepreneurs to translate advances into new therapeutics companies.",
+      "call": "Rolling"
+    },
+    {
+      "id": "savant",
+      "name": "Savant",
+      "type": "Venture Studio",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "South Africa and Africa",
+      "region": "Africa",
+      "focus": "Deep-tech and hardware startups incl. medical devices and biotech",
+      "url": "https://www.savant.co.za/",
+      "hq": "Cape Town, South Africa",
+      "blurb": "Supports African deep-tech and hardware startups through its Foundry incubation, Build and Funding arms. Takes funding applications on its site and published team and portfolio news in April 2026.",
       "call": "Rolling"
     },
     {
@@ -10624,6 +12320,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "hkumedxelerate",
+      "name": "HKUMedXelerate",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to HK$1.5M per project",
+      "geo": "Hong Kong (HKUMed teams)",
+      "region": "Asia-Pacific",
+      "focus": "Biomedical projects moving towards a startup",
+      "url": "https://tech-transfer.med.hku.hk/en/HKUMedXelerate2026Application",
+      "hq": "Hong Kong, China",
+      "blurb": "Accelerator of the HKUMed Technology Transfer Unit. Up to five projects a year each receive up to HK$1.5M from the Tam Wing Fan Innovation Start-Up Grant, plus mentoring and commercialisation support. The 2026 round opened in August 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "hong-kong-biotechnology-fund-hkust-and-siic-capital",
       "name": "Hong Kong Biotechnology Fund (HKUST and SIIC Capital)",
       "type": "University/Gap Fund",
@@ -10638,6 +12350,22 @@ window.CAPITAL_MAP = {
       "hq": "Hong Kong, China",
       "blurb": "Fund announced in March 2025 with HKUST and SIIC as anchor investors and SIIC Capital as manager, the first vehicle under HKUST's Redbird Innovation Fund. No portfolio companies were found in public reports.",
       "call": "Rolling"
+    },
+    {
+      "id": "hubtec-chile-go-and-grow",
+      "name": "HUBTEC Chile – GO! and GROW",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "CLP 25 million (GROW)",
+      "geo": "Chile (partner universities)",
+      "region": "Latin America",
+      "focus": "Science and technology-based university spin-offs",
+      "url": "https://www.hubtec.cl/",
+      "hq": "Santiago, Chile",
+      "blurb": "Technology-transfer hub for Chilean universities. Its GROW programme gives science-based university startups CLP 25 million in non-dilutive pre-seed funding plus mentoring; the GO! and GROW 2026 call was run in 2026.",
+      "call": "Recurring"
     },
     {
       "id": "i-and-i-prague",
@@ -10798,6 +12526,22 @@ window.CAPITAL_MAP = {
       "hq": "Hamilton, New Zealand",
       "blurb": "Consortium of New Zealand universities and research institutes that invests government PreSeed Accelerator Fund money in early research commercialisation. Reported NZ$41M invested to June 2026; a 2027 round is planned.",
       "call": "Rolling"
+    },
+    {
+      "id": "know-hub-chile",
+      "name": "Know Hub Chile",
+      "type": "University/Gap Fund",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "Varies",
+      "geo": "Chile",
+      "region": "Latin America",
+      "focus": "Maturing university technologies and science-based startups (Ignition)",
+      "url": "https://www.knowhub.cl/",
+      "hq": "Santiago, Chile",
+      "blurb": "Technology-transfer hub funded by Chile's science ministry and ANID. Matures and links technologies from universities and research centres and validates science-based startups through its Ignition programme; active in December 2026.",
+      "call": "Recurring"
     },
     {
       "id": "kyoto-university-innovation-capital-kyoto-icap",
@@ -11374,6 +13118,22 @@ window.CAPITAL_MAP = {
       "hq": "Palaiseau, France",
       "blurb": "Alumni-backed fund for the École Polytechnique ecosystem, at €28M in July 2026 toward a €30M–€40M target. Set aside 5% for pre-seed cheques; portfolio includes biotechs bYoRNA and One Biosciences.",
       "call": "Rolling"
+    },
+    {
+      "id": "programa-inova-fiocruz",
+      "name": "Programa Inova Fiocruz",
+      "type": "University/Gap Fund",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Brazil (Fiocruz units)",
+      "region": "Latin America",
+      "focus": "Health innovation projects from Fiocruz researchers",
+      "url": "https://inova.fiocruz.br/",
+      "hq": "Rio de Janeiro, Brazil",
+      "blurb": "Internal innovation funding programme of Fundação Oswaldo Cruz with calls for ideas, products and entrepreneurship. Published final results of its Inova Empreendedorismo call in 2025 and a digital health call in March 2026.",
+      "call": "Recurring"
     },
     {
       "id": "purdue-innovates-trask-innovation-fund-and-ag-celerator",
@@ -12384,6 +14144,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "atal-innovation-mission-aim",
+      "name": "Atal Innovation Mission (AIM)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by programme",
+      "geo": "India",
+      "region": "Asia-Pacific",
+      "focus": "Atal Incubation Centres and Atal New India Challenge grants, all sectors",
+      "url": "https://aim.gov.in/",
+      "hq": "New Delhi, India",
+      "blurb": "Indian government innovation programme under NITI Aayog. Funds a network of 72 Atal Incubation Centres and gives challenge grants to startups; its site reports more than 3,500 startups supported and 2026 activity.",
+      "call": "Recurring"
+    },
+    {
       "id": "auscelerate-formerly-mtpconnect-ttra",
       "name": "AUScelerate (formerly MTPConnect) – TTRA",
       "type": "Government Grant",
@@ -12624,6 +14400,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "brin-riim-startup-brin-rise",
+      "name": "BRIN RIIM Startup (BRIN RISE)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Up to Rp300 million",
+      "geo": "Indonesia",
+      "region": "Asia-Pacific",
+      "focus": "Research-based startups (PPBR) in all fields incl. health, food and agriculture",
+      "url": "https://www.brin.go.id/",
+      "hq": "Jakarta, Indonesia",
+      "blurb": "Funding scheme of Indonesia's National Research and Innovation Agency for research-based startups. The BRIN RISE 2026 call took applications from 21 October to 13 November 2026 for 20 startups.",
+      "call": "Recurring"
+    },
+    {
       "id": "business-finland-deep-tech-accelerator-and-research-to-business",
       "name": "Business Finland (Deep Tech Accelerator & Research to Business)",
       "type": "Government Grant",
@@ -12736,6 +14528,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "cnpq-brazil",
+      "name": "CNPq (Brazil)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "National research grants, fellowships and innovation scholarships, all fields",
+      "url": "https://www.gov.br/cnpq/pt-br",
+      "hq": "Brasília, Brazil",
+      "blurb": "Brazil's National Council for Scientific and Technological Development. Funds researchers and research-based companies through public calls and fellowships; its portal lists 2026 calls, prizes and committee renewals.",
+      "call": "Recurring"
+    },
+    {
       "id": "colorado-advanced-industries-accelerator-grants",
       "name": "Colorado Advanced Industries Accelerator Grants",
       "type": "Government Grant",
@@ -12765,6 +14573,22 @@ window.CAPITAL_MAP = {
       "url": "https://cdmrp.health.mil",
       "hq": "Fort Detrick, MD, USA",
       "blurb": "DoD-managed medical research funding set by Congress: $1.27B for 34 programmes in FY26. Companies, including foreign and small firms, can apply to idea, translational and clinical trial award mechanisms.",
+      "call": "Recurring"
+    },
+    {
+      "id": "cooperative-research-centres-projects-crc-p-grants",
+      "name": "Cooperative Research Centres Projects (CRC-P) Grants",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "A$100,000–A$3 million (matched)",
+      "geo": "Australia",
+      "region": "Asia-Pacific",
+      "focus": "Industry-led collaborative R&D projects with SMEs and research organisations",
+      "url": "https://business.gov.au/grants-and-programs/cooperative-research-centres-projects-crcp-grants",
+      "hq": "Canberra, Australia",
+      "blurb": "Australian government matched grants for short industry-led research collaborations that must include a small or medium business. Round 19 outcomes, announced 20 November 2026, gave A$81 million to 30 projects.",
       "call": "Recurring"
     },
     {
@@ -12846,6 +14670,22 @@ window.CAPITAL_MAP = {
       "hq": "Canberra, Australia",
       "blurb": "Dollar-matched funding for Australian startups and small businesses to run research projects with CSIRO, including in agriculture, food and biotechnology. Guidelines were updated in August 2026.",
       "call": "Rolling"
+    },
+    {
+      "id": "czechinvest-technology-incubation-tech4life-hub",
+      "name": "CzechInvest Technology Incubation (Tech4Life hub)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed",
+      "amount": "Up to CZK 5M (4.5M direct, 0.5M in services)",
+      "geo": "Czech Republic",
+      "region": "Europe",
+      "focus": "Early-stage tech startups; Tech4Life hub covers medtech, diagnostics and pharma",
+      "url": "https://technologickainkubace.org/en/",
+      "hq": "Prague, Czech Republic",
+      "blurb": "State incubation project funded by the Ministry of Industry and Trade. Startups get up to two years of incubation and up to CZK 5M without giving up equity. The seventh call ran 24 November 2025 to 12 January 2026.",
+      "call": "Recurring"
     },
     {
       "id": "darpa-biological-technologies-office-bto",
@@ -12960,6 +14800,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "dost-pchrd-philippine-council-for-health-research-and-development",
+      "name": "DOST-PCHRD (Philippine Council for Health Research and Development)",
+      "type": "Government Grant",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Philippines",
+      "region": "Asia-Pacific",
+      "focus": "Health R&D grants; also lists a Startup Research Grant Program",
+      "url": "https://www.pchrd.dost.gov.ph/",
+      "hq": "Taguig, Philippines",
+      "blurb": "Health research council of the Philippine science department. Its 2026 call for health R&D proposals (for 2028 funding) took concept proposals in March 2026; it also lists a research grant programme for health startups.",
+      "call": "Recurring"
+    },
+    {
       "id": "dtra-chemical-and-biological-technologies-baa",
       "name": "DTRA Chemical and Biological Technologies BAA",
       "type": "Government Grant",
@@ -13054,6 +14910,22 @@ window.CAPITAL_MAP = {
       "hq": "Brasília, Brazil",
       "blurb": "Brazilian agency co-funds pre-competitive R&D with non-dilutive grants, backing early health and biotech innovation projects.",
       "call": "Recurring"
+    },
+    {
+      "id": "endpoints-capital-r-and-d-tax-incentive-loans",
+      "name": "Endpoints Capital (R&D tax incentive loans)",
+      "type": "Government Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "Varies (advance on the annual R&D tax refund)",
+      "geo": "Australia",
+      "region": "Asia-Pacific",
+      "focus": "Private lender advancing Australian R&D tax refunds to biotech and medtech firms",
+      "url": "https://endpointscapital.com.au",
+      "hq": "Sydney, Australia",
+      "blurb": "Private lender, not a grant: its Accelerator Loan advances the R&D tax refund to biotechs running preclinical or clinical work in Australia, repaid when the refund arrives. Its site said in July 2026 that funding was available.",
+      "call": "Rolling"
     },
     {
       "id": "enterprise-ireland-commercialisation-fund",
@@ -13152,6 +15024,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "fapemig",
+      "name": "FAPEMIG",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Brazil (Minas Gerais)",
+      "region": "Latin America",
+      "focus": "State research and innovation grants incl. innovation and ICT-company calls",
+      "url": "https://www.fapemig.br/",
+      "hq": "Belo Horizonte, Brazil",
+      "blurb": "Research foundation of the state of Minas Gerais. Funds research, innovation and training through public calls; call 19/2026 opened in November 2026 and its site lists innovation support lines.",
+      "call": "Recurring"
+    },
+    {
+      "id": "faperj",
+      "name": "FAPERJ",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Brazil (Rio de Janeiro)",
+      "region": "Latin America",
+      "focus": "State research grants, fellowships and startup support (HUB RJ)",
+      "url": "https://www.faperj.br/",
+      "hq": "Rio de Janeiro, Brazil",
+      "blurb": "Research foundation of the state of Rio de Janeiro. Funds research and technology-based companies through public notices; its HUB RJ Inova 2026 event in December 2026 showcased supported startups.",
+      "call": "Recurring"
+    },
+    {
       "id": "fapesp-pipe",
       "name": "FAPESP PIPE",
       "type": "Government Grant",
@@ -13197,6 +15101,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.fda.gov/industry/medical-products-rare-diseases-and-conditions/pediatric-device-consortia-grants-program",
       "hq": "Silver Spring, MD, USA",
       "blurb": "FDA funds five regional consortia that pass on seed grants, advice and pitch-competition awards to paediatric device innovators. Consortia ran grant competitions in 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "finep",
+      "name": "Finep",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by call",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Innovation grants, credit and startup investment, incl. health and bio",
+      "url": "https://www.finep.gov.br/",
+      "hq": "Rio de Janeiro, Brazil",
+      "blurb": "Brazil's federal innovation agency. Supports research and company innovation through public calls for grants, credit and investment; it announced the Prêmio Finep de Inovação 2026 winners and a new R$50 million call in December 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "fonsti-cote-d-ivoire",
+      "name": "FONSTI (Côte d'Ivoire)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Côte d'Ivoire",
+      "region": "Africa",
+      "focus": "National fund for science, technology and innovation projects",
+      "url": "https://fonsti.org/",
+      "hq": "Abidjan, Côte d'Ivoire",
+      "blurb": "Côte d'Ivoire's Fund for Science, Technology and Innovation. Funds research and innovation projects through calls for applications and signed new university and international partnerships in late 2026.",
       "call": "Recurring"
     },
     {
@@ -13360,6 +15296,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "idb-lab",
+      "name": "IDB Lab",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Latin America and the Caribbean",
+      "region": "Latin America",
+      "focus": "Early-stage innovation incl. deep tech, health and bioeconomy; funds and grants",
+      "url": "https://bidlab.org/en",
+      "hq": "Washington, DC, USA",
+      "blurb": "Innovation and venture arm of the Inter-American Development Bank. Provides grants, loans and equity to early-stage ventures and funds; an investment in the GRIDX III deep-tech fund was in its 2026 pipeline.",
+      "call": "Rolling"
+    },
+    {
       "id": "illinois-sbir-sttr-match-program",
       "name": "Illinois SBIR/STTR Match Program",
       "type": "Government Grant",
@@ -13373,6 +15325,22 @@ window.CAPITAL_MAP = {
       "url": "https://dceo.illinois.gov/whyillinois/sbir-sttr-phase1.html",
       "hq": "Springfield, IL, USA",
       "blurb": "Illinois Department of Commerce and Economic Opportunity grants that top up federal SBIR/STTR awards won by Illinois small businesses. A 2026 funding notice was open through mid-2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "indian-council-of-medical-research-icmr-extramural-grants",
+      "name": "Indian Council of Medical Research (ICMR) Extramural Grants",
+      "type": "Government Grant",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by scheme",
+      "geo": "India",
+      "region": "Asia-Pacific",
+      "focus": "Investigator-initiated biomedical research grants and fellowships",
+      "url": "https://www.icmr.gov.in/",
+      "hq": "New Delhi, India",
+      "blurb": "India's national biomedical research agency. Its call for ICMR Small Extramural (ANVESHAN) Grants 2027 is open until 20 January 2027, alongside follow-on grants and fellowships.",
       "call": "Recurring"
     },
     {
@@ -13518,6 +15486,22 @@ window.CAPITAL_MAP = {
       "hq": "Oslo, Norway",
       "blurb": "Phased start-up grants from Norway's state innovation agency for young companies with an innovative idea; a third phase of up to NOK 2M has been piloted. Applications are accepted year-round.",
       "call": "Rolling"
+    },
+    {
+      "id": "innpulsa-colombia",
+      "name": "iNNpulsa Colombia",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by call",
+      "geo": "Colombia",
+      "region": "Latin America",
+      "focus": "National entrepreneurship agency: seed capital and ALDEA acceleration calls",
+      "url": "https://www.innpulsacolombia.com/",
+      "hq": "Bogotá, Colombia",
+      "blurb": "Colombia's national entrepreneurship and innovation agency. Runs open calls with non-reimbursable seed capital and acceleration (ALDEA) for startups in all sectors; its site listed open 2026 calls, including bioeconomy.",
+      "call": "Recurring"
     },
     {
       "id": "inovait",
@@ -13712,6 +15696,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "kosgeb",
+      "name": "KOSGEB",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Türkiye",
+      "region": "Middle East",
+      "focus": "SME and entrepreneur support incl. R&D, product development and innovation",
+      "url": "https://www.kosgeb.gov.tr/",
+      "hq": "Ankara, Türkiye",
+      "blurb": "Türkiye's SME development agency funds new and small companies through its Entrepreneur Support Programme and R&D and innovation supports. It announced a renewed Entrepreneur Support Programme model in November 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "launch-tennessee-sbir-sttr-matching-fund",
       "name": "Launch Tennessee SBIR/STTR Matching Fund",
       "type": "Government Grant",
@@ -13824,6 +15824,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "mauritius-research-and-innovation-council-mric",
+      "name": "Mauritius Research and Innovation Council (MRIC)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by scheme",
+      "geo": "Mauritius",
+      "region": "Africa",
+      "focus": "Proof of Concept, Innovation Boost, Collaborative R&I and SME incubator schemes",
+      "url": "https://www.mric.mu/",
+      "hq": "Ebène, Mauritius",
+      "blurb": "Mauritian public body that funds research and innovation through schemes such as the Proof of Concept Scheme, Innovation Boost Grant and National SME Incubator Scheme. Applications were open under its Call for Proposals 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "medical-cbrn-defense-consortium-mcdc",
       "name": "Medical CBRN Defense Consortium (MCDC)",
       "type": "Government Grant",
@@ -13886,6 +15902,22 @@ window.CAPITAL_MAP = {
       "hq": "Lansing, MI, USA",
       "blurb": "Michigan Strategic Fund programme, run with the Michigan SBDC, that commits matching dollars to SBIR/STTR proposals from Michigan technology companies.",
       "call": "Rolling"
+    },
+    {
+      "id": "minciencias-colombia-convocatorias",
+      "name": "Minciencias Colombia – Convocatorias",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Colombia",
+      "region": "Latin America",
+      "focus": "National science ministry calls for R&D, innovation and researcher training",
+      "url": "https://minciencias.gov.co/convocatorias",
+      "hq": "Bogotá, Colombia",
+      "blurb": "Colombia's Ministry of Science, Technology and Innovation funds research, technological development and innovation projects through an annual plan of calls. Its 2025–2026 plan of calls is published on the site.",
+      "call": "Recurring"
     },
     {
       "id": "mlsc-access-and-accelerate-grant-program",
@@ -13984,6 +16016,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "nafosted-vietnam",
+      "name": "NAFOSTED (Vietnam)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Vietnam",
+      "region": "Asia-Pacific",
+      "focus": "National fund for basic and applied research and technology development tasks",
+      "url": "https://nafosted.gov.vn/",
+      "hq": "Hanoi, Vietnam",
+      "blurb": "Vietnam's National Foundation for Science and Technology Development. Funds research tasks at institutes and universities; it held its 2026 year-end review on 23 December 2026 and set directions for 2027.",
+      "call": "Recurring"
+    },
+    {
       "id": "national-health-innovation-centre-singapore-nhic-i2d-and-i2start",
       "name": "National Health Innovation Centre Singapore (NHIC) – I2D and I2Start",
       "type": "Government Grant",
@@ -14013,6 +16061,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.nia.or.th/",
       "hq": "Bangkok, Thailand",
       "blurb": "Thai public agency funding innovation-based start-ups. In 2026 it offered market-expansion grants of up to THB 2M, Corporate SPARK grants of up to THB 5M and a Deep Tech Venture programme covering health tech, food and agriculture.",
+      "call": "Recurring"
+    },
+    {
+      "id": "national-research-fund-kenya",
+      "name": "National Research Fund (Kenya)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Kenya",
+      "region": "Africa",
+      "focus": "Research and innovation grants across sciences incl. health and agriculture",
+      "url": "https://www.nrf.go.ke/",
+      "hq": "Nairobi, Kenya",
+      "blurb": "Kenyan state fund that finances research and innovation through competitive grant calls and manages a national grants system. Its site showed grant announcements and training activity through November 2026.",
       "call": "Recurring"
     },
     {
@@ -14061,6 +16125,22 @@ window.CAPITAL_MAP = {
       "url": "https://sbir.cancer.gov",
       "hq": "Rockville, MD, USA",
       "blurb": "NCI's small-business office runs cancer-specific SBIR/STTR grants and contract topics plus investor and I-Corps programmes. After the 2026 reauthorisation it added a matched Phase IIB Strategic Breakthrough Award.",
+      "call": "Recurring"
+    },
+    {
+      "id": "ncst-rwanda-national-research-and-innovation-fund",
+      "name": "NCST Rwanda – National Research and Innovation Fund",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Rwanda",
+      "region": "Africa",
+      "focus": "Research and innovation grants incl. transition-to-scale calls",
+      "url": "https://www.ncst.gov.rw/",
+      "hq": "Kigali, Rwanda",
+      "blurb": "Rwanda's National Council for Science and Technology runs competitive research and innovation grant calls. In November 2026 it launched a request for proposals on transition to scale and uptake of research and innovation.",
       "call": "Recurring"
     },
     {
@@ -14624,6 +16704,38 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "pmuc-program-management-unit-for-competitiveness-thailand",
+      "name": "PMUC (Program Management Unit for Competitiveness, Thailand)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by call",
+      "geo": "Thailand",
+      "region": "Asia-Pacific",
+      "focus": "Industry-linked R&D funding incl. health and medical and high-value food plans",
+      "url": "https://pmuc.or.th/",
+      "hq": "Bangkok, Thailand",
+      "blurb": "Thai research funding unit under the higher education and science ministry that co-funds R&D with companies to raise competitiveness. Its plans include health and medicine and high-value food; news posted through December 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "prociencia-concytec-peru",
+      "name": "ProCiencia (CONCYTEC Peru)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Peru",
+      "region": "Latin America",
+      "focus": "Science, innovation and technology-transfer competitions",
+      "url": "https://prociencia.gob.pe/",
+      "hq": "Lima, Peru",
+      "blurb": "Peru's national programme for scientific research, linked to CONCYTEC. Runs competitions for research, scholarships, equipment and innovation and technology transfer; its 2026 site lists open and evaluated competitions.",
+      "call": "Recurring"
+    },
+    {
       "id": "programa-centelha",
       "name": "Programa Centelha",
       "type": "Government Grant",
@@ -14653,6 +16765,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.gob.pe/proinnovate",
       "hq": "Lima, Peru",
       "blurb": "Peruvian production ministry's innovation programme. Its StartUp Perú competition gives non-repayable seed capital; the 13th generation call ran for 2026 and biotechnology ventures were among those funded.",
+      "call": "Recurring"
+    },
+    {
+      "id": "promotora-costarricense-de-innovacion-e-investigacion",
+      "name": "Promotora Costarricense de Innovación e Investigación",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies by call",
+      "geo": "Costa Rica",
+      "region": "Latin America",
+      "focus": "Innovation, research and startup calls incl. Fondo Propyme",
+      "url": "https://www.promotora.go.cr/",
+      "hq": "San José, Costa Rica",
+      "blurb": "Costa Rica's public innovation and research agency. Runs calls for research, innovation and entrepreneurship funding, including Fondo Propyme, and posted news and programme updates through December 2026.",
       "call": "Recurring"
     },
     {
@@ -14832,6 +16960,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "rdia-saudi-innovation-grants-program",
+      "name": "RDIA – Saudi Innovation Grants Program",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Saudi Arabia",
+      "region": "Middle East",
+      "focus": "National RDI priorities incl. health; researcher and innovation grants",
+      "url": "https://rdia.gov.sa/en",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "Saudi Arabia's Research, Development and Innovation Authority funds researchers and innovators through its Saudi Innovation Grants Program and researcher grants. Health and wellness is one of four national priorities.",
+      "call": "Recurring"
+    },
+    {
       "id": "research-council-of-norway-commercialisation-project",
       "name": "Research Council of Norway – Commercialisation Project",
       "type": "Government Grant",
@@ -14912,6 +17056,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "saudi-national-institute-of-health-saudi-nih-grants",
+      "name": "Saudi National Institute of Health (Saudi NIH) Grants",
+      "type": "Government Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Saudi Arabia",
+      "region": "Middle East",
+      "focus": "Health and translational research grants and initiatives",
+      "url": "https://snih.gov.sa/en",
+      "hq": "Riyadh, Saudi Arabia",
+      "blurb": "National body for health research funding in Saudi Arabia. Lists grants and initiatives such as an applied-outcomes programme for specialised diseases (2024–2025) and a disability research funding initiative.",
+      "call": "Recurring"
+    },
+    {
       "id": "sbri-healthcare",
       "name": "SBRI Healthcare",
       "type": "Government Grant",
@@ -14976,6 +17136,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "secihti-mexico-convocatorias",
+      "name": "SECIHTI (Mexico) – Convocatorias",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Mexico",
+      "region": "Latin America",
+      "focus": "Federal calls for science, technology development and innovation",
+      "url": "https://secihti.mx/convocatorias/",
+      "hq": "Mexico City, Mexico",
+      "blurb": "Mexico's Secretariat of Science, Humanities, Technology and Innovation (successor to CONAHCYT). Publishes calls for research, technology development and innovation projects; its site listed open 2026 calls.",
+      "call": "Recurring"
+    },
+    {
       "id": "skattefunn-r-and-d-tax-incentive-norway",
       "name": "SkatteFUNN R&D Tax Incentive (Norway)",
       "type": "Government Grant",
@@ -15008,6 +17184,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "sprk-capital-r-and-d-tax-credit-and-grant-advances",
+      "name": "SPRK Capital (R&D tax credit and grant advances)",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies (3–12 month loans against R&D claims or grants)",
+      "geo": "UK",
+      "region": "Europe",
+      "focus": "Private lender advancing UK R&D tax credits and Innovate UK grant payments",
+      "url": "https://www.sprkcapital.co.uk",
+      "hq": "London, UK",
+      "blurb": "Private lender, not a grant: it lends against expected R&D tax credits or awarded grants, repaid when HMRC or the funder pays. Pre-revenue firms are eligible. The British Business Bank agreed a £25M facility in Dec 2026.",
+      "call": "Rolling"
+    },
+    {
       "id": "sr-and-ed-tax-incentive-canada",
       "name": "SR&ED Tax Incentive (Canada)",
       "type": "Government Grant",
@@ -15021,6 +17213,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.canada.ca/en/revenue-agency/services/scientific-research-experimental-development-tax-incentive-program.html",
       "hq": "Ottawa, Canada",
       "blurb": "This is a tax credit, not a grant. Companies doing eligible R&D in Canada claim a deduction and an investment tax credit with their tax return; the credit is refundable for qualifying small Canadian-controlled firms.",
+      "call": "Rolling"
+    },
+    {
+      "id": "sti-op-innovation-fund-uganda",
+      "name": "STI-OP Innovation Fund (Uganda)",
+      "type": "Government Grant",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Uganda",
+      "region": "Africa",
+      "focus": "Pathogen economy (vaccines, therapeutics, diagnostics); industrial value chains",
+      "url": "https://sti.go.ug/",
+      "hq": "Kampala, Uganda",
+      "blurb": "Science, Technology and Innovation Secretariat in Uganda's Office of the President, which funds local innovators through its Innovation Fund. In December 2026 it reported the launch of six Ugandan-made antimalarial medicines.",
+      "call": "Rolling"
+    },
+    {
+      "id": "tamwilcom-fonds-innov-invest",
+      "name": "Tamwilcom – Fonds Innov Invest",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Mixed",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Morocco",
+      "region": "Africa",
+      "focus": "Innovative startups in all sectors via labelled incubators and funds",
+      "url": "https://www.tamwilcom.ma/",
+      "hq": "Rabat, Morocco",
+      "blurb": "Moroccan public financing institution that backs startups through its Innov Invest fund and partners. Its MAD 700 million Startup Venture Building offer, targeting 800 startups over three years, entered its operational phase in April 2026.",
       "call": "Rolling"
     },
     {
@@ -15101,6 +17325,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.itf.gov.hk/en/support-measures/tsssu/index.html",
       "hq": "Hong Kong, China",
       "blurb": "Innovation and Technology Fund scheme, run since 2014, that funds start-ups founded by students, alumni and faculty of six Hong Kong universities. TSSSU+ matches private investment dollar for dollar; 2027-28 calls ran in autumn 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "tuseb-project-supports",
+      "name": "TÜSEB Project Supports",
+      "type": "Government Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by call",
+      "geo": "Türkiye",
+      "region": "Middle East",
+      "focus": "Health R&D: drugs, vaccines, medical devices, diagnostics",
+      "url": "https://www.tuseb.gov.tr/",
+      "hq": "Istanbul, Türkiye",
+      "blurb": "The Health Institutes of Türkiye fund health science and technology R&D through A, B, C and D group project calls plus themed calls. In 2026 it ran B Group calls and calls on diagnostic kits, stents and surgical robotics.",
+      "call": "Recurring"
+    },
+    {
+      "id": "twas-gtcr-mena-research-grants",
+      "name": "TWAS GTCR-MENA Research Grants",
+      "type": "Government Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Algeria, Egypt, Iraq, Jordan, Lebanon, Libya, Morocco, Palestine, Syria, Tunisia, Yemen",
+      "region": "Middle East",
+      "focus": "Research grants incl. biotechnology and health research with German partner labs",
+      "url": "https://twas.org/opportunity/grants-transformative-and-collaborative-research-middle-east-and-north-africa-gtcr-mena",
+      "hq": "Trieste, Italy",
+      "blurb": "UNESCO-TWAS grants funded by Germany's research ministry for PhD-holding researchers in MENA countries to buy equipment and consumables and work with German labs. The 2026 call closed on 18 June 2026.",
       "call": "Recurring"
     },
     {
@@ -15376,6 +17632,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "african-academy-of-sciences-aas",
+      "name": "African Academy of Sciences (AAS)",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by programme",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "ARISE early-career research grants, APTI postdoctoral training, prizes",
+      "url": "https://aasciences.africa/",
+      "hq": "Nairobi, Kenya",
+      "blurb": "Pan-African academy that runs funding programmes for African scientists, including ARISE for early-career researchers and the APTI postdoctoral initiative. It held its 16th conference and awarded prizes in December 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "aga-research-foundation",
       "name": "AGA Research Foundation",
       "type": "Philanthropic Grant",
@@ -15389,6 +17661,22 @@ window.CAPITAL_MAP = {
       "url": "https://gastro.org/research-and-awards/",
       "hq": "Bethesda, MD, USA",
       "blurb": "Foundation of the American Gastroenterological Association funding research scholar and pilot awards; current awards have deadlines from September 2026 to February 2027.",
+      "call": "Recurring"
+    },
+    {
+      "id": "al-jalila-foundation-seed-grants-and-fellowships",
+      "name": "Al Jalila Foundation – Seed Grants and Fellowships",
+      "type": "Philanthropic Grant",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to AED 300,000",
+      "geo": "United Arab Emirates",
+      "region": "Middle East",
+      "focus": "Biomedical research: cancer, cardiovascular, diabetes, obesity, mental health",
+      "url": "https://aljalilafoundation.ae/en/what-we-do/research/",
+      "hq": "Dubai, UAE",
+      "blurb": "Dubai Health's philanthropic foundation funds biomedical research in the UAE through seed grants of up to AED 300,000 for basic, applied or clinical projects and through research fellowships.",
       "call": "Recurring"
     },
     {
@@ -17152,6 +19440,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "fundacion-copec-uc",
+      "name": "Fundación Copec-UC",
+      "type": "Philanthropic Grant",
+      "sector": "Climate & Industrial Bio",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Up to UF 4,000 over two years",
+      "geo": "Chile",
+      "region": "Latin America",
+      "focus": "Science-based R&D in aquaculture, agri-food, forestry, biocontrol and health",
+      "url": "https://www.fcuc.cl/",
+      "hq": "Santiago, Chile",
+      "blurb": "Foundation of Copec and the Pontificia Universidad Católica that funds science-based R&D projects through its I+D para Innovar and Aplica tu Idea contests. Its 2026 contests offer up to UF 4,000 over two years plus advisory support.",
+      "call": "Recurring"
+    },
+    {
       "id": "gates-foundation-grand-challenges",
       "name": "Gates Foundation Grand Challenges",
       "type": "Philanthropic Grant",
@@ -17632,6 +19936,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "instituto-serrapilheira",
+      "name": "Instituto Serrapilheira",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Early-career researchers in life sciences and other natural sciences",
+      "url": "https://serrapilheira.org/en/",
+      "hq": "Rio de Janeiro, Brazil",
+      "blurb": "Private non-profit that funds fundamental science in Brazil through public calls for early-career researchers, including life sciences. Its site lists a 10th public call for science support and a 2025 annual report.",
+      "call": "Recurring"
+    },
+    {
       "id": "international-myeloma-foundation-brian-d-novis-research-grants",
       "name": "International Myeloma Foundation (Brian D. Novis Research Grants)",
       "type": "Philanthropic Grant",
@@ -17694,6 +20014,22 @@ window.CAPITAL_MAP = {
       "hq": "Cincinnati, OH, USA",
       "blurb": "Funds Rett syndrome research through Innovation, Bridge and Scout awards, the last run with biotech partners; pre-applications for 2026 awards were due in July 2026.",
       "call": "Recurring"
+    },
+    {
+      "id": "investing-in-innovation-i3",
+      "name": "Investing in Innovation (i3)",
+      "type": "Philanthropic Grant",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "Varies (US$4.21M in direct grants to date)",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "African health-tech and health product distribution startups",
+      "url": "https://innovationsinafrica.com/",
+      "hq": "Nairobi, Kenya",
+      "blurb": "Pan-African initiative that gives health startups grants, introductions to major healthcare organisations and partnership support. Reports US$4.21M in direct grants to its innovators and held its Access to Markets event in 2025.",
+      "call": "Cohorts"
     },
     {
       "id": "irish-cancer-society-research",
@@ -17837,6 +20173,22 @@ window.CAPITAL_MAP = {
       "url": "https://kaw.wallenberg.org/en/funding-guide/calls",
       "hq": "Stockholm, Sweden",
       "blurb": "Proof of Concept grants help researchers with prior Wallenberg funding at Swedish universities move results toward innovation; 17 grants were awarded in the 2026 calls, 10 in life science.",
+      "call": "Recurring"
+    },
+    {
+      "id": "kuwait-foundation-for-the-advancement-of-sciences-kfas",
+      "name": "Kuwait Foundation for the Advancement of Sciences (KFAS)",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Kuwait",
+      "region": "Middle East",
+      "focus": "Research grants, prizes and capacity building across sciences incl. health",
+      "url": "https://www.kfas.org.kw/",
+      "hq": "Kuwait City, Kuwait",
+      "blurb": "Private non-profit foundation funded by Kuwaiti companies that awards research grants and science prizes. It marked its 50th anniversary in December 2026 and lists research grants on its site.",
       "call": "Recurring"
     },
     {
@@ -19376,6 +21728,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "takeda-science-foundation",
+      "name": "Takeda Science Foundation",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by grant",
+      "geo": "Japan",
+      "region": "Asia-Pacific",
+      "focus": "Research grants and scholarships in life science and medicine",
+      "url": "https://www.takeda-sci.or.jp/",
+      "hq": "Osaka, Japan",
+      "blurb": "Foundation that awards research grants, scholarships and the Takeda Medical Prize in Japan. It published the details of its fiscal 2027 research grant call on 16 December 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "target-als",
       "name": "Target ALS",
       "type": "Philanthropic Grant",
@@ -19648,6 +22016,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "tony-elumelu-foundation-entrepreneurship-programme",
+      "name": "Tony Elumelu Foundation Entrepreneurship Programme",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "US$5,000 seed capital",
+      "geo": "Africa (all 54 countries)",
+      "region": "Africa",
+      "focus": "Sector-agnostic seed capital and training for African entrepreneurs",
+      "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+      "hq": "Lagos, Nigeria",
+      "blurb": "Annual programme that gives African entrepreneurs in any sector, including health and agriculture, training, mentoring and non-refundable seed capital. Its site was taking interest for the TEF2027 cycle in December 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "tourette-association-of-america",
       "name": "Tourette Association of America",
       "type": "Philanthropic Grant",
@@ -19677,6 +22061,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.tscalliance.org",
       "hq": "Silver Spring, MD, USA",
       "blurb": "Runs an annual research grants programme (pilot grants, research grants, fellowships) and a Preclinical Consortium that tests candidate TSC therapies with industry partners.",
+      "call": "Recurring"
+    },
+    {
+      "id": "uehara-memorial-foundation",
+      "name": "Uehara Memorial Foundation",
+      "type": "Philanthropic Grant",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by grant",
+      "geo": "Japan",
+      "region": "Asia-Pacific",
+      "focus": "Life science research grants, fellowships and the Uehara Prize",
+      "url": "https://www.ueharazaidan.or.jp/",
+      "hq": "Tokyo, Japan",
+      "blurb": "Japanese foundation that funds life science researchers through research grants, overseas fellowships and prizes. It revised its grant and award programmes from fiscal 2026, adding support for work combining life science with other fields.",
       "call": "Recurring"
     },
     {
@@ -19888,6 +22288,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "africa-research-excellence-fund-aref",
+      "name": "Africa Research Excellence Fund (AREF)",
+      "type": "Fellowship",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Sub-Saharan Africa",
+      "region": "Africa",
+      "focus": "Fellowships and training for early-career African health researchers",
+      "url": "https://africaresearchexcellencefund.org.uk/",
+      "hq": "London, UK",
+      "blurb": "Charity that supports early-career health researchers in Africa with research development fellowships and training. Published a new theory of change in October 2026 and signed a new partner agreement in May 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "beckman-young-investigator-program",
       "name": "Beckman Young Investigator Program",
       "type": "Fellowship",
@@ -19901,6 +22317,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.beckman-foundation.org/",
       "hq": "Irvine, CA, USA",
       "blurb": "Arnold and Mabel Beckman Foundation awards for tenure-track faculty in the first years of appointment. Twelve 2026 awardees, announced 9 June 2026, share $7.2M.",
+      "call": "Recurring"
+    },
+    {
+      "id": "biochem-start-poznan-science-and-technology-park",
+      "name": "BioChem Start (Poznań Science and Technology Park)",
+      "type": "Fellowship",
+      "sector": "Platforms & Tools",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to PLN 200K",
+      "geo": "Poland",
+      "region": "Europe",
+      "focus": "Researchers with a doctorate in chemistry or biotechnology",
+      "url": "https://ppnt.poznan.pl/en/biochem-start-200-000-pln-for-the-development-of-ideas-by-young-doctors-from-field-of-chemistry-and-biotechnology/",
+      "hq": "Poznań, Poland",
+      "blurb": "Programme of the science park of the Adam Mickiewicz University Foundation. Funds a research and implementation project with up to PLN 200K and a one-year incubation stage with employment at the foundation. The 2026 call closed on 2 March.",
       "call": "Recurring"
     },
     {
@@ -19997,6 +22429,22 @@ window.CAPITAL_MAP = {
       "url": "https://chainreaction.anl.gov",
       "hq": "Lemont, IL, USA",
       "blurb": "DOE Lab-Embedded Entrepreneurship Program node at Argonne. Founders get a two-year fellowship and access to lab facilities; the 2026 cohort has five startups and 2027 applications opened in September 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "croucher-foundation",
+      "name": "Croucher Foundation",
+      "type": "Fellowship",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by award",
+      "geo": "Hong Kong",
+      "region": "Asia-Pacific",
+      "focus": "Study awards and research fellowships in natural science and medicine",
+      "url": "https://croucher.org.hk/en",
+      "hq": "Hong Kong",
+      "blurb": "Private foundation that supports Hong Kong scientists through postgraduate study awards, early and mid-career research fellowships and scientific exchange grants. Its 2026 Science Week and 2027 institutes are listed on its site.",
       "call": "Recurring"
     },
     {
@@ -20176,6 +22624,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "l-oreal-unesco-for-women-in-science",
+      "name": "L'Oréal-UNESCO For Women in Science",
+      "type": "Fellowship",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies by programme",
+      "geo": "Global",
+      "region": "Global",
+      "focus": "International awards and regional Young Talents fellowships for women scientists",
+      "url": "https://www.forwomeninscience.com/en",
+      "hq": "Paris, France",
+      "blurb": "Programme of the Fondation L'Oréal and UNESCO. Names five international laureates a year and runs national and regional Young Talents programmes for doctoral and postdoctoral women, including in Africa, the Middle East and Latin America.",
+      "call": "Recurring"
+    },
+    {
       "id": "life-sciences-research-foundation-lsrf-postdoctoral-fellowships",
       "name": "Life Sciences Research Foundation (LSRF) Postdoctoral Fellowships",
       "type": "Fellowship",
@@ -20352,6 +22816,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "snow-medical-research-foundation-snow-fellowship",
+      "name": "Snow Medical Research Foundation – Snow Fellowship",
+      "type": "Fellowship",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Up to A$1 million a year for 8 years",
+      "geo": "Australia",
+      "region": "Asia-Pacific",
+      "focus": "Long-term fellowships for emerging biomedical research leaders",
+      "url": "https://www.snowmedical.org.au/",
+      "hq": "Canberra, Australia",
+      "blurb": "Family foundation that gives eight-year fellowships to early and mid-career biomedical researchers in Australia. It named three Snow Fellows for 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "south-park-commons-founder-fellowship",
       "name": "South Park Commons Founder Fellowship",
       "type": "Fellowship",
@@ -20432,6 +22912,22 @@ window.CAPITAL_MAP = {
       "call": "Cohorts"
     },
     {
+      "id": "unu-biolac-fellowship-programme",
+      "name": "UNU-BIOLAC Fellowship Programme",
+      "type": "Fellowship",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Latin America and the Caribbean",
+      "region": "Latin America",
+      "focus": "Biotechnology research training fellowships and courses",
+      "url": "https://unu.edu/biolac",
+      "hq": "Caracas, Venezuela",
+      "blurb": "United Nations University Programme for Biotechnology in Latin America and the Caribbean. Runs an annual open call for research fellowships; winners of the 2026 fellowship programme were announced in August 2025.",
+      "call": "Recurring"
+    },
+    {
       "id": "uplifting-athletes-young-investigator-draft",
       "name": "Uplifting Athletes Young Investigator Draft",
       "type": "Fellowship",
@@ -20480,6 +22976,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "acf-investors-angel-cofund",
+      "name": "ACF Investors (Angel CoFund)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "£100K–£1M, up to 49% of a round",
+      "geo": "UK",
+      "region": "Europe",
+      "focus": "Co-investment fund that invests only alongside angel syndicates",
+      "url": "https://www.acfinvestors.com",
+      "hq": "Sheffield, UK",
+      "blurb": "Fund that co-invests £100K–£1M with angel syndicates in UK SMEs, in any sector; proposals come through the lead syndicate. Portfolio includes Cumulus Neuroscience, Foventa Therapeutics, Helus Pharma and Neurovalens.",
+      "call": "Rolling"
+    },
+    {
       "id": "african-business-angel-network-aban",
       "name": "African Business Angel Network (ABAN)",
       "type": "Angel/Syndicate",
@@ -20512,6 +23024,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "alamo-ventures-formerly-alamo-angels",
+      "name": "Alamo Ventures (formerly Alamo Angels)",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "US (Texas)",
+      "region": "North America",
+      "focus": "San Antonio investor community; defense tech, medtech, AI and consumer",
+      "url": "https://alamoventures.vc",
+      "hq": "San Antonio, TX, USA",
+      "blurb": "Member investor community with 70+ investments across Texas, from first checks into seed companies to later allocations. Medtech is one of four named areas; founders use the 'Apply for Funding' form.",
+      "call": "Rolling"
+    },
+    {
       "id": "alliance-of-angels",
       "name": "Alliance of Angels",
       "type": "Angel/Syndicate",
@@ -20525,6 +23053,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.allianceofangels.com/",
       "hq": "Seattle, Washington",
       "blurb": "PNW's most active angel group; roughly half its fund backs therapeutics, biomaterials and biotech at seed.",
+      "call": "Rolling"
+    },
+    {
+      "id": "alsace-business-angels",
+      "name": "Alsace Business Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "France (Alsace / Grand Est)",
+      "region": "Europe",
+      "focus": "Regional angel association; biomaterials and cell therapy among recent deals",
+      "url": "https://www.alsacebusinessangels.com",
+      "hq": "Strasbourg, France",
+      "blurb": "Association of about 80 angels, active since 2006, reporting 47 investments and €7.5M invested. It backed ALBUPAD's €1.3M round (albumin biomaterials for drug release, Mar 2026) and joined StemInov's pre-Series A (Oct 2025).",
       "call": "Rolling"
     },
     {
@@ -20672,6 +23216,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "astia",
+      "name": "Astia",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Global",
+      "region": "Global",
+      "focus": "Investor network and fund backing companies with women leaders; health focus",
+      "url": "https://www.astia.org",
+      "hq": "United States",
+      "blurb": "Organisation founded in 2000 that invests in companies with women at the helm, in health, climate and prosperity. It reports 180+ investments and $65M+ under management; founders use the 'Apply' page.",
+      "call": "Rolling"
+    },
+    {
+      "id": "ban-flanders",
+      "name": "BAN Flanders",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies (recent deals €100K–€300K)",
+      "geo": "Belgium (Flanders)",
+      "region": "Europe",
+      "focus": "Flemish business angel network; generalist with medtech and health deals",
+      "url": "https://ban.be",
+      "hq": "Flanders, Belgium",
+      "blurb": "Network that has matched entrepreneurs with private investors for 29+ years and lists each deal online. 2026 deals include Co-Medic (€275K, October) and medical device firm ElmediX (€100K, June). Entrepreneurs register on the site.",
+      "call": "Rolling"
+    },
+    {
       "id": "band-of-angels",
       "name": "Band of Angels",
       "type": "Angel/Syndicate",
@@ -20701,6 +23277,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.bansea.org/",
       "hq": "Singapore",
       "blurb": "Southeast Asia's oldest angel network, funding early-stage healthtech and deeptech founders across the region.",
+      "call": "Recurring"
+    },
+    {
+      "id": "baystartup-investor-network",
+      "name": "BayStartUP Investor Network",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Germany (Bavaria)",
+      "region": "Europe",
+      "focus": "Bavarian startup agency running one of Germany's largest business angel networks",
+      "url": "https://www.baystartup.de",
+      "hq": "Bavaria, Germany",
+      "blurb": "Network of 400+ business angels and family offices, with 200+ venture investors using its deal flow. It reports 578 financing rounds and €627M arranged since 2014, at pre-seed, seed and Series A, for technology-based startups.",
+      "call": "Rolling"
+    },
+    {
+      "id": "beangels",
+      "name": "BeAngels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Belgium / Luxembourg",
+      "region": "Europe",
+      "focus": "Brussels angel network with a Health Expert Committee and monthly pitch nights",
+      "url": "https://www.beangels.eu/en",
+      "hq": "Brussels, Belgium",
+      "blurb": "Angel network active for 26 years, with a Luxembourg chapter, a co-investment link with PMV and a named Health Expert Committee. Monthly Investors Nights are scheduled for January–March 2027.",
       "call": "Recurring"
     },
     {
@@ -20784,6 +23392,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "broad-street-angels",
+      "name": "Broad Street Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US (Mid-Atlantic)",
+      "region": "North America",
+      "focus": "Philadelphia angel club of Union League members; medical devices in portfolio",
+      "url": "https://broadstreetangels.com",
+      "hq": "Philadelphia, PA, USA",
+      "blurb": "Angel club of about 125 accredited investors that has put $7.75M+ into 30 companies since 2017, including $1.4M in 2025. Portfolio includes medical device firm Strados Labs. Its next screening meeting is 19 January 2027.",
+      "call": "Recurring"
+    },
+    {
+      "id": "business-angels-frankfurtrheinmain",
+      "name": "Business Angels FrankfurtRheinMain",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Germany",
+      "region": "Europe",
+      "focus": "Frankfurt angel association with a life sciences and health startup track",
+      "url": "https://www.ba-frm.de",
+      "hq": "Frankfurt am Main, Germany",
+      "blurb": "Association that has matched angels with startups since 2000. It has a member focus group for life sciences and eHealth and a page for life sciences and health startups; founders apply online for pre-seed/seed matching events.",
+      "call": "Recurring"
+    },
+    {
       "id": "cambridge-angels",
       "name": "Cambridge Angels",
       "type": "Angel/Syndicate",
@@ -20797,6 +23437,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.cambridgeangels.com/",
       "hq": "Cambridge, United Kingdom",
       "blurb": "Cambridge network with deep pharma and PhD bench, backing early-stage life-science and digital-health founders.",
+      "call": "Rolling"
+    },
+    {
+      "id": "cambridge-capital-group",
+      "name": "Cambridge Capital Group",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "UK",
+      "region": "Europe",
+      "focus": "Cambridge angel network for IP-rich startups; medtech and biotech focus sector",
+      "url": "https://www.cambridgecapitalgroup.co.uk",
+      "hq": "Cambridge, UK",
+      "blurb": "Angel network established in 2000 whose members have invested £50M+ in research-led UK startups. Medtech and biotech is a listed focus sector, with past exits such as Expedeon and Oval Medical; founders apply via the site.",
+      "call": "Rolling"
+    },
+    {
+      "id": "capital-angel-network",
+      "name": "Capital Angel Network",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Canada (Ottawa region)",
+      "region": "North America",
+      "focus": "Ottawa angel group; generalist portfolio that includes biotech and agtech",
+      "url": "https://www.capitalangels.ca",
+      "hq": "Ottawa, Canada",
+      "blurb": "Angel group for Ottawa, Gatineau and Kanata that has backed 180 companies, including biotech, and reports $41M invested since 2021. Founders apply online; it also runs the MASHUP pitchfest for pre-seed founders.",
       "call": "Rolling"
     },
     {
@@ -20848,6 +23520,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "chemical-angels",
+      "name": "Chemical Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Platforms & Tools",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "US / Canada",
+      "region": "North America",
+      "focus": "Angel network for startups with a chemistry component, incl. biotech and devices",
+      "url": "https://www.chemicalangels.com",
+      "hq": "United States",
+      "blurb": "Angel network founded in 2011 with 70+ members and 60+ startups funded. It takes pre-seed and seed companies in the US or Canada; listed sectors include life sciences and biotech, medical devices and agriculture.",
+      "call": "Rolling"
+    },
+    {
       "id": "club-degli-investitori",
       "name": "Club degli Investitori",
       "type": "Angel/Syndicate",
@@ -20861,6 +23549,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.clubdeglinvestitori.it",
       "hq": "Turin, Italy",
       "blurb": "Turin-based business angel network with a 2022 partnership with Italian Angels for Biotech to invest in life sciences. Co-investor in Aptadir Therapeutics' seed round.",
+      "call": "Rolling"
+    },
+    {
+      "id": "co-fund-ni-clarendon-fund-managers",
+      "name": "Co-Fund NI (Clarendon Fund Managers)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "£100K–£500K typical initial investment",
+      "geo": "UK (Northern Ireland)",
+      "region": "Europe",
+      "focus": "Co-investment fund that invests alongside private investors and angel syndicates",
+      "url": "https://www.clarendon-fm.co.uk/co-fund-ni/",
+      "hq": "Belfast, UK",
+      "blurb": "£95M fund managed for Invest Northern Ireland that co-invests in deals led by private investors. Clarendon's portfolio includes CV6 Therapeutics, drug discovery firm Amply and liquid biopsy developer Biomarx.",
+      "call": "Rolling"
+    },
+    {
+      "id": "cobin-angels",
+      "name": "COBIN Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Poland / CEE",
+      "region": "Europe",
+      "focus": "Polish business angel club; generalist with biotech portfolio companies",
+      "url": "https://www.cobinangels.com",
+      "hq": "Warsaw, Poland",
+      "blurb": "Polish business angel club that publishes yearly investment reports (latest for 2025) and posted news throughout 2026. Portfolio includes microbiome biotech Human Biome; startups use the 'Submit your Project' form.",
       "call": "Rolling"
     },
     {
@@ -20976,6 +23696,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "eastern-angels-formerly-anglia-capital-group",
+      "name": "Eastern Angels (formerly Anglia Capital Group)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "UK (East of England)",
+      "region": "Europe",
+      "focus": "Angel network for the East of England, based at the University of East Anglia",
+      "url": "https://www.easternangels.co.uk",
+      "hq": "Norwich, UK",
+      "blurb": "Angel group established in 2015 that has backed 77 businesses and co-invests with regional funds. Its latest news reports members backing health-tech company Stride. Founders follow the pitching guide on the site.",
+      "call": "Rolling"
+    },
+    {
       "id": "eban-european-business-angel-network",
       "name": "EBAN (European Business Angel Network)",
       "type": "Angel/Syndicate",
@@ -21005,6 +23741,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.equitygap.co.uk",
       "hq": "Edinburgh, UK",
       "blurb": "Angel syndicate matching private investors with early-stage Scottish companies, often alongside Scottish Enterprise. Backed lentiviral vector company Lentitek's £725K round.",
+      "call": "Rolling"
+    },
+    {
+      "id": "femmes-business-angels",
+      "name": "Femmes Business Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies (€260K into METHYS Dx, Feb 2026)",
+      "geo": "France",
+      "region": "Europe",
+      "focus": "Network of women angels; generalist with diagnostics and biotech deals",
+      "url": "https://femmesbusinessangels.org",
+      "hq": "Paris, France",
+      "blurb": "Network of about 170 women investors that reports 200+ startups funded. It put €260K into liquid-biopsy startup METHYS Dx's €1.2M round (Feb 2026) and joined SeaBeLife's round (Oct 2025).",
+      "call": "Rolling"
+    },
+    {
+      "id": "frontier-angels",
+      "name": "Frontier Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US (Montana / Rockies)",
+      "region": "North America",
+      "focus": "Montana angel network; medtech and health care are its largest portfolio sectors",
+      "url": "https://www.frontierangels.com",
+      "hq": "Bozeman, MT, USA",
+      "blurb": "Network of 100+ accredited investors that has funded 45+ companies; its site counts 14 medtech and 7 health care investments. It runs quarterly pitch nights, published newsletters through Dec 2026 and takes applications online.",
       "call": "Rolling"
     },
     {
@@ -21040,6 +23808,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "grenoble-angels",
+      "name": "Grenoble Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "France (Isère / Auvergne-Rhône-Alpes)",
+      "region": "Europe",
+      "focus": "Angel network of the Grenoble area; deeptech and medtech startups",
+      "url": "https://www.grenoble-angels.com",
+      "hq": "Grenoble, France",
+      "blurb": "Business angel network for the Isère area. It joined medtech Twinsight's €1.6M seed round (surgical planning software, Sep 2026) and co-led deeptech Anodine's €2.5M round with Sowefund (Jan 2026).",
+      "call": "Rolling"
+    },
+    {
+      "id": "gtan-golden-triangle-angel-network",
+      "name": "GTAN (Golden Triangle Angel Network)",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies (joins rounds of $750K–$5M)",
+      "geo": "Canada",
+      "region": "North America",
+      "focus": "Waterloo Region angel network; software, deep tech and medtech",
+      "url": "https://www.gtan.ca",
+      "hq": "Kitchener, Canada",
+      "blurb": "Community of angels, family offices and funds investing in Canadian tech since 2008, with 250+ startups backed, medtech included. Its pitch path takes angel to seed rounds of $750K–$5M; founders apply online.",
+      "call": "Rolling"
+    },
+    {
       "id": "gulf-south-angels",
       "name": "Gulf South Angels",
       "type": "Angel/Syndicate",
@@ -21069,6 +23869,38 @@ window.CAPITAL_MAP = {
       "url": "https://gundvisionfund.org/",
       "hq": "Columbia, MD",
       "blurb": "Venture arm invests in early companies developing gene, cell and gene-agnostic therapies for retinal degenerations.",
+      "call": "Rolling"
+    },
+    {
+      "id": "harvard-business-school-alumni-angels-of-greater-new-york",
+      "name": "Harvard Business School Alumni Angels of Greater New York",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US",
+      "region": "North America",
+      "focus": "Alumni angel group with sector teams, including one for life science",
+      "url": "https://www.hbsangelsny.com",
+      "hq": "New York, NY, USA",
+      "blurb": "Alumni angel group of 300+ investors that reports $40M+ invested in 157+ companies. It has sector leads in 25+ areas including life science and holds monthly pitch nights; founders use the 'Apply to Pitch' page.",
+      "call": "Recurring"
+    },
+    {
+      "id": "hawai-i-angels",
+      "name": "Hawaiʻi Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Agtech & Food",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US (Hawaiʻi)",
+      "region": "North America",
+      "focus": "Hawaiʻi angel group; generalist, with aquaculture and bio-based companies",
+      "url": "https://www.hawaiiangels.org",
+      "hq": "Honolulu, HI, USA",
+      "blurb": "Angel group active since 2002 with $75M+ invested by members and partners. In May 2026 it backed shellfish breeding company Pacific Hybreed's $1M round. Founders use the 'Submit your startup' form for monthly meetings.",
       "call": "Rolling"
     },
     {
@@ -21104,6 +23936,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "hyderabad-angels",
+      "name": "Hyderabad Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "India",
+      "region": "Asia-Pacific",
+      "focus": "Angel network in India's pharma hub; healthcare is a named domain",
+      "url": "https://hyderabadangels.in",
+      "hq": "Hyderabad, India",
+      "blurb": "Angel network established in 2010. Healthcare is one of its named domains and its portfolio has a healthtech category, including cardiac-monitoring company Monitra Healthcare. Startups apply through the site.",
+      "call": "Rolling"
+    },
+    {
       "id": "indian-angel-network",
       "name": "IAN Group (formerly Indian Angel Network)",
       "type": "Angel/Syndicate",
@@ -21117,6 +23965,38 @@ window.CAPITAL_MAP = {
       "url": "https://iangroup.vc/",
       "hq": "Gurugram / New Delhi, India",
       "blurb": "India's largest angel network, actively seed-funding biotech and healthtech founders including recent biotech deals.",
+      "call": "Rolling"
+    },
+    {
+      "id": "innovestor-angel-cofund",
+      "name": "Innovestor Angel CoFund",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "€50K–€300K initial investment",
+      "geo": "Finland",
+      "region": "Europe",
+      "focus": "Co-invests with syndicates of at least three angels in Finnish seed companies",
+      "url": "https://innovestorgroup.com/venture-capital/angel-cofund/",
+      "hq": "Helsinki, Finland",
+      "blurb": "€30M fund that invests alongside angel syndicates in Finnish seed companies in any sector. A syndicate of at least three new angels submits the proposal. It reported more deals in the first eight months of 2026 than in all of 2025.",
+      "call": "Rolling"
+    },
+    {
+      "id": "irishangels",
+      "name": "IrishAngels",
+      "type": "Angel/Syndicate",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "US",
+      "region": "North America",
+      "focus": "Notre Dame alumni investor network; digital health among most active sectors",
+      "url": "https://www.irishangels.com",
+      "hq": "United States",
+      "blurb": "Network of 200+ Notre Dame alumni investors that invests at pre-seed and seed and reports $70M deployed in 110+ companies. Portfolio includes Abilitech Medical, Babyscripts, Biomesense and Catalyst OrthoScience.",
       "call": "Rolling"
     },
     {
@@ -21184,6 +24064,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "lagos-angel-network",
+      "name": "Lagos Angel Network",
+      "type": "Angel/Syndicate",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "Nigeria / Africa",
+      "region": "Africa",
+      "focus": "Nigerian angel network; generalist with a healthtech portfolio category",
+      "url": "https://lagosangelnetwork.net",
+      "hq": "Lagos, Nigeria",
+      "blurb": "Angel network founded in 2011 with 120+ angels and $5M+ deployed in 100+ startups. Its portfolio has a healthtech category (for example lab-test platform Chekker Health); founders use the 'Apply for funding' form.",
+      "call": "Rolling"
+    },
+    {
       "id": "launchpad-venture-group",
       "name": "Launchpad Venture Group",
       "type": "Angel/Syndicate",
@@ -21197,6 +24093,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.launchpadventuregroup.com/",
       "hq": "Newton, Massachusetts",
       "blurb": "One of the Northeast's most active angel groups, seed-funding diagnostics, medical devices and healthcare-IT startups.",
+      "call": "Rolling"
+    },
+    {
+      "id": "les-business-angels-des-grandes-ecoles-badge",
+      "name": "Les Business Angels des Grandes Écoles (BADGE)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "France / Europe",
+      "region": "Europe",
+      "focus": "Alumni angel network of French grandes écoles; regular biotech and health deals",
+      "url": "https://business-angels.info",
+      "hq": "Paris, France",
+      "blurb": "Angel network active since 2005 with €60M+ invested by members. It co-invested €500K in biotech Plantibodies with Angels Santé and Investessor (Jan 2026) and backed SeaBeLife and StemInov in 2025. Founders file a dossier online.",
       "call": "Rolling"
     },
     {
@@ -21296,6 +24208,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "michigan-capital-network",
+      "name": "Michigan Capital Network",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US (Michigan / Midwest)",
+      "region": "North America",
+      "focus": "Angel groups and venture funds; life sciences is its first listed industry",
+      "url": "https://michigancapitalnetwork.com",
+      "hq": "Grand Rapids, MI, USA",
+      "blurb": "Organisation managing five venture funds and angel groups, with $250M+ under management and 100+ companies funded. Life sciences is a listed industry; portfolio includes cell-separation company Akadeum Life Sciences.",
+      "call": "Rolling"
+    },
+    {
       "id": "mid-atlantic-bio-angels",
       "name": "Mid-Atlantic Bio Angels",
       "type": "Angel/Syndicate",
@@ -21392,6 +24320,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "northinvest",
+      "name": "NorthInvest",
+      "type": "Angel/Syndicate",
+      "sector": "Digital & Data / TechBio",
+      "capital": "Equity",
+      "stage": "Pre-seed–Seed",
+      "amount": "Varies",
+      "geo": "UK (North of England)",
+      "region": "Europe",
+      "focus": "Not-for-profit angel network for northern tech startups; healthtech is a focus",
+      "url": "https://northinvest.co.uk",
+      "hq": "Leeds, UK",
+      "blurb": "Not-for-profit that connects northern English startups with about 220 angels and reports £41M+ of equity investment facilitated. It names healthtech among its most active sectors; founders apply after an eligibility check.",
+      "call": "Rolling"
+    },
+    {
       "id": "nufund-venture-group",
       "name": "NuFund Venture Group",
       "type": "Angel/Syndicate",
@@ -21456,6 +24400,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "perth-angels",
+      "name": "Perth Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Australia (Western Australia)",
+      "region": "Asia-Pacific",
+      "focus": "Western Australian angel group; medical/health is a listed interest area",
+      "url": "https://www.perthangels.com",
+      "hq": "Perth, Australia",
+      "blurb": "Angel group that marked 15 years in December 2025 and held its 57th pitch night in February 2025. It lists medical and health among member sectors and runs medtech investing sessions; entrepreneurs apply via the site.",
+      "call": "Rolling"
+    },
+    {
       "id": "portfolia",
       "name": "Portfolia",
       "type": "Angel/Syndicate",
@@ -21470,6 +24430,22 @@ window.CAPITAL_MAP = {
       "hq": "Palo Alto, CA",
       "blurb": "Member-led venture funds letting individual investors back early-stage women's-health and femtech biotech companies.",
       "call": "Rolling"
+    },
+    {
+      "id": "princeton-alumni-angels",
+      "name": "Princeton Alumni Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US / Global",
+      "region": "Global",
+      "focus": "Alumni angel network with healthcare & biotech and life sciences categories",
+      "url": "https://www.princetonalumniangels.org",
+      "hq": "United States",
+      "blurb": "Network of 300+ accredited investors that reports $15M+ invested in 40+ companies since 2018. Portfolio includes Concarlo Therapeutics, QSM Diagnostics and Goldilocks Therapeutics. Startups apply for its pitch nights.",
+      "call": "Recurring"
     },
     {
       "id": "propel-x",
@@ -21501,6 +24477,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.qca.com/",
       "hq": "Cincinnati, Ohio",
       "blurb": "Life sciences is its top sector; provides early equity, syndication and mentoring to therapeutics and biotech founders.",
+      "call": "Rolling"
+    },
+    {
+      "id": "robin-hood-ventures",
+      "name": "Robin Hood Ventures",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "$250,000–$1,000,000",
+      "geo": "US (Mid-Atlantic)",
+      "region": "North America",
+      "focus": "Philadelphia angel group; software/healthcare IT, hardtech and life sciences",
+      "url": "https://www.robinhoodventures.com",
+      "hq": "Philadelphia, PA, USA",
+      "blurb": "Angel group investing since 1999 in early-stage Mid-Atlantic startups, usually $250K–$1M per round and often syndicated. Life sciences is one of three named sectors; entrepreneurs apply via the site.",
       "call": "Rolling"
     },
     {
@@ -21600,6 +24592,38 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "swan-impact-network",
+      "name": "SWAN Impact Network",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "US",
+      "region": "North America",
+      "focus": "Impact angel network investing in health, climate, education and equity",
+      "url": "https://swanimpact.org",
+      "hq": "Austin, TX, USA",
+      "blurb": "Angel network reporting $18M+ invested in 51+ companies; health and wellness is one of its portfolio categories. Funding applications are taken in quarterly rounds, with a deadline of 26 March 2027 for the second quarter.",
+      "call": "Recurring"
+    },
+    {
+      "id": "sydney-angels",
+      "name": "Sydney Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "A$100K–A$1M initial round",
+      "geo": "Australia",
+      "region": "Asia-Pacific",
+      "focus": "Sydney angel group with a sidecar fund; generalist, diagnostics in portfolio",
+      "url": "https://www.sydneyangels.net.au",
+      "hq": "Sydney, Australia",
+      "blurb": "Group of 100+ angels investing in Australian startups since 2008, with a sidecar fund. Portfolio includes Atomo Diagnostics, which listed on the ASX in 2020. Founders apply online; 2027 application dates are posted.",
+      "call": "Recurring"
+    },
+    {
       "id": "t1d-fund-a-breakthrough-t1d-venture",
       "name": "T1D Fund: A Breakthrough T1D Venture",
       "type": "Angel/Syndicate",
@@ -21629,6 +24653,22 @@ window.CAPITAL_MAP = {
       "url": "https://tcaventuregroup.com/",
       "hq": "Southern California",
       "blurb": "Large multi-chapter California angel network funding earliest-stage life science, biotech and medtech founders.",
+      "call": "Rolling"
+    },
+    {
+      "id": "tricapital-angels",
+      "name": "TRICAPITAL Angels",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "£250K–£2M (rounds it leads)",
+      "geo": "UK (Scotland)",
+      "region": "Europe",
+      "focus": "Scottish angel syndicate; life sciences and healthtech is a named sector",
+      "url": "https://www.tricapital.co.uk",
+      "hq": "Scotland, UK",
+      "blurb": "Angel syndicate founded in 2004 that has backed 100+ companies and leads rounds of £250K–£2M. Life sciences and healthtech, including biotech and medtech, is one of its listed sectors; founders apply through the site.",
       "call": "Rolling"
     },
     {
@@ -21677,6 +24717,22 @@ window.CAPITAL_MAP = {
       "url": "https://visiontech-partners.com/",
       "hq": "Indianapolis, Indiana",
       "blurb": "Midwest angel network backing early-stage drug discovery, diagnostics and medical-device startups across Indiana and Ohio.",
+      "call": "Rolling"
+    },
+    {
+      "id": "wa4steam-women-angels-for-steam",
+      "name": "WA4STEAM (Women Angels for STEAM)",
+      "type": "Angel/Syndicate",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "About €92K average ticket",
+      "geo": "Spain / International",
+      "region": "Global",
+      "focus": "Women angel investors backing women-led science and technology startups",
+      "url": "https://wa4steam.com",
+      "hq": "Sant Cugat del Vallès, Spain",
+      "blurb": "Association of 174 women angels that reports €3.8M invested in 36 startups over 71 rounds. Portfolio includes a colorectal cancer diagnostics startup and biotech Enzymlogic. Startups use the 'Apply for Funding' form.",
       "call": "Rolling"
     },
     {
@@ -21760,6 +24816,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "africa-young-innovators-for-health-award",
+      "name": "Africa Young Innovators for Health Award",
+      "type": "Prize/Competition",
+      "sector": "Global & Infectious Health",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "US$15,000 per first prize (2026 edition)",
+      "geo": "Africa",
+      "region": "Africa",
+      "focus": "Young African health innovators (aged 18–35)",
+      "url": "https://www.ifpma.org/initiatives/africa-young-innovators-for-health-award/",
+      "hq": "Geneva, Switzerland",
+      "blurb": "Award run by IFPMA and Speak Up Africa that gives young health innovators cash support, mentorship and IP guidance. The third edition, on AI for family planning, took applications until 6 November 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "alabama-launchpad",
       "name": "Alabama Launchpad",
       "type": "Prize/Competition",
@@ -21805,6 +24877,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.azcommerce.com/programs/arizona-innovation-challenge/",
       "hq": "Phoenix, AZ, USA",
       "blurb": "Twice-yearly Arizona Commerce Authority competition. Awardees enter the Venture Ready Accelerator and receive non-dilutive money against milestones. Fall 2025 and Fall 2026 awardees were named.",
+      "call": "Recurring"
+    },
+    {
+      "id": "bayer-foundation-legado-with-endeavor",
+      "name": "Bayer Foundation LEGADO (with Endeavor)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Seed",
+      "amount": "US$20K prize pool; 10 startups mentored",
+      "geo": "Ten Latin American countries incl. Argentina, Chile, Colombia, Peru",
+      "region": "Latin America",
+      "focus": "Impact startups in health, agriculture and food security",
+      "url": "https://www.bayer.com/es/co/legado2026",
+      "hq": "Leverkusen, Germany",
+      "blurb": "Equity-free programme of Bayer Foundation and Endeavor. The 2026 edition took applications to 31 May 2026 and picks 10 startups with working solutions for mentoring, with US$20K in prizes for the top teams.",
       "call": "Recurring"
     },
     {
@@ -21949,6 +25037,38 @@ window.CAPITAL_MAP = {
       "url": "https://www.invent.org/collegiate-inventors",
       "hq": "North Canton, OH, USA",
       "blurb": "National Inventors Hall of Fame competition for student inventors at US colleges, judged by inductees and USPTO officials. The 2026 edition ran; entries are due each June.",
+      "call": "Recurring"
+    },
+    {
+      "id": "concurso-de-agrobioemprendimiento-de-impacto-latam-iica-and-fontagro",
+      "name": "Concurso de Agrobioemprendimiento de Impacto LATAM (IICA and FONTAGRO)",
+      "type": "Prize/Competition",
+      "sector": "Agtech & Food",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "Vouchers of up to US$15K for six winners",
+      "geo": "Latin America and the Caribbean",
+      "region": "Latin America",
+      "focus": "Bioeconomy and agri-biotech ventures",
+      "url": "https://fontagro.org/en/noticias/agrobioemprendimiento2",
+      "hq": "San José, Costa Rica",
+      "blurb": "Competition of IICA's agro-bioentrepreneurship centre with FONTAGRO. The 2025 edition drew over 1,100 entries from 20 countries; winners were named in April 2026 and 30 projects entered a 2026-2027 support programme.",
+      "call": "Closed"
+    },
+    {
+      "id": "dubai-future-solutions-prototypes-for-humanity",
+      "name": "Dubai Future Solutions – Prototypes for Humanity",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "US$100,000 joint prize (2026)",
+      "geo": "Global (event in Dubai)",
+      "region": "Global",
+      "focus": "University research prototypes incl. health and life-science solutions",
+      "url": "https://www.prototypesforhumanity.com/",
+      "hq": "Dubai, UAE",
+      "blurb": "Annual programme for university students, graduates and professors, run by Art Dubai Group with Dubai Future Foundation. The 2026 edition ran 18–21 November with a US$100,000 joint prize and a venture-building programme.",
       "call": "Recurring"
     },
     {
@@ -22144,6 +25264,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "hkust-sino-one-million-dollar-entrepreneurship-competition",
+      "name": "HKUST-SINO One Million Dollar Entrepreneurship Competition",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Hong Kong and Greater Bay Area",
+      "region": "Asia-Pacific",
+      "focus": "University startup competition open to technology ventures in all sectors",
+      "url": "https://ec.hkust.edu.hk/",
+      "hq": "Hong Kong",
+      "blurb": "Annual startup competition run by the HKUST Entrepreneurship Center with Sino Group. The centre's site lists the 2026 edition alongside its training programmes and entrepreneurship funds.",
+      "call": "Recurring"
+    },
+    {
       "id": "hult-prize",
       "name": "Hult Prize",
       "type": "Prize/Competition",
@@ -22221,6 +25357,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.kidneyx.org/",
       "hq": "Washington, DC, USA",
       "blurb": "Public-private partnership of the US health department and the American Society of Nephrology that runs prize challenges. Named nine winners of a $4M challenge in August 2026.",
+      "call": "Recurring"
+    },
+    {
+      "id": "latam-health-champions-fifarma-and-innos",
+      "name": "Latam Health Champions (FIFARMA and INNOS)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Pre-seed–Seed",
+      "amount": "In-kind; Boston mission and IP mentoring",
+      "geo": "Latin America",
+      "region": "Latin America",
+      "focus": "Health innovations with an intellectual property strategy",
+      "url": "https://latamhealthchampions.com/",
+      "hq": "Bogotá, Colombia",
+      "blurb": "Regional programme of FIFARMA and INNOS with Universidad El Bosque and Universidad Nacional de Córdoba. Up to five winners get a mission to Boston in April 2027 and IP mentoring. Open to startups; applications close 7 March 2027.",
       "call": "Recurring"
     },
     {
@@ -22334,6 +25486,22 @@ window.CAPITAL_MAP = {
       "hq": "Cambridge, MA, USA",
       "blurb": "Two-year programme and prize competition supporting women faculty who want to turn biotech research into companies, with training, mentoring and prize funding. A new cohort was reported in February 2026.",
       "call": "Cohorts"
+    },
+    {
+      "id": "mn-cup-university-of-minnesota",
+      "name": "MN Cup (University of Minnesota)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "$25K per division winner; grand prize on top",
+      "geo": "Minnesota, USA",
+      "region": "North America",
+      "focus": "Startup competition with Life Science/Health IT and food and ag divisions",
+      "url": "https://carlsonschool.umn.edu/mn-cup",
+      "hq": "Minneapolis, MN, USA",
+      "blurb": "Statewide startup competition at the Carlson School with nine divisions. In 2026 medical device startup Octin Health won the Life Science/Health IT division and the grand prize; total cash prizes exceeded $400K.",
+      "call": "Recurring"
     },
     {
       "id": "nature-awards-healthspan-accelerator",
@@ -22464,6 +25632,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "science-to-innovation-award-argentina",
+      "name": "Science to Innovation Award (Argentina)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Argentina",
+      "region": "Latin America",
+      "focus": "Biotechnology research projects with product potential",
+      "url": "https://www.argentina.gob.ar/ciencia/convocatorias/cerradas-cyt/science-innovation-award-2026",
+      "hq": "Buenos Aires, Argentina",
+      "blurb": "National prize for scientific projects in biotechnology with potential to become products or services. The 2026 edition named a winner in agri-food and special mentions in health and environment.",
+      "call": "Recurring"
+    },
+    {
       "id": "seeding-the-future-global-food-system-challenge",
       "name": "Seeding The Future Global Food System Challenge",
       "type": "Prize/Competition",
@@ -22477,6 +25661,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.welthungerhilfe.org/global-food-system-challenge/your-application",
       "hq": "Bonn, Germany",
       "blurb": "Annual $1M challenge funded by the Seeding The Future Foundation and hosted by Welthungerhilfe (previously IFT). 2026 winners were announced in June; the next round opens 1 January 2027 and closes 15 February.",
+      "call": "Recurring"
+    },
+    {
+      "id": "stars-of-science-qatar-foundation",
+      "name": "Stars of Science (Qatar Foundation)",
+      "type": "Prize/Competition",
+      "sector": "Diagnostics & Devices",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies",
+      "geo": "Arab world",
+      "region": "Middle East",
+      "focus": "Arab innovators with science and technology inventions, many in health",
+      "url": "https://www.starsofscience.com/",
+      "hq": "Doha, Qatar",
+      "blurb": "Qatar Foundation's televised innovation competition, in which Arab inventors develop prototypes with mentors and compete for seed funding. Season 17 aired in September and October 2025.",
       "call": "Recurring"
     },
     {
@@ -22592,6 +25792,22 @@ window.CAPITAL_MAP = {
       "call": "Recurring"
     },
     {
+      "id": "xplorer-prize-new-cornerstone-science-foundation",
+      "name": "XPLORER Prize (New Cornerstone Science Foundation)",
+      "type": "Prize/Competition",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "RMB 3 million over 5 years",
+      "geo": "China",
+      "region": "Asia-Pacific",
+      "focus": "Young scientists in ten fields incl. life sciences and medical science",
+      "url": "https://www.xplorerprize.org/",
+      "hq": "Shenzhen, China",
+      "blurb": "Annual prize backed by Tencent that gives 50 young scientists in mainland China, Hong Kong and Macao RMB 3 million each over five years to spend freely. The eighth list of winners was announced on 24 August 2026.",
+      "call": "Recurring"
+    },
+    {
       "id": "xprize-healthspan",
       "name": "XPRIZE Healthspan",
       "type": "Prize/Competition",
@@ -22656,6 +25872,70 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "captable",
+      "name": "Captable",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Brazil",
+      "region": "Latin America",
+      "focus": "Brazilian equity crowdfunding platform; offers include biotech and healthtech",
+      "url": "https://captable.com.br",
+      "hq": "Porto Alegre, Brazil",
+      "blurb": "Equity crowdfunding platform for startups. Companies listed on the site include Future Cow, a precision-fermentation biotech making milk proteins, and an eye-diagnostics healthtech. Startups apply to raise through the platform.",
+      "call": "Rolling"
+    },
+    {
+      "id": "companisto",
+      "name": "Companisto",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Germany / DACH",
+      "region": "Europe",
+      "focus": "German equity crowdfunding platform with an angel club; medtech raises",
+      "url": "https://www.companisto.com",
+      "hq": "Berlin, Germany",
+      "blurb": "Equity crowdfunding platform reporting €392M committed over 509 rounds since 2012. Raises listed in December 2026 include cancer diagnostics firm Refined Diagnostics and medical drone maker Jedsy. Startups apply via the site.",
+      "call": "Rolling"
+    },
+    {
+      "id": "crowdcube",
+      "name": "Crowdcube",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "UK / Europe",
+      "region": "Europe",
+      "focus": "Equity crowdfunding platform with regular medtech and biotech raises",
+      "url": "https://www.crowdcube.com",
+      "hq": "Exeter, UK",
+      "blurb": "Equity crowdfunding platform. Health raises in 2025–26 include clinical AI firm HealthOrbit (Mar 2026), eye-device maker Occuity (Sep 2025) and Anastasis Biotec (Jul 2025). Companies apply to raise through the site.",
+      "call": "Rolling"
+    },
+    {
+      "id": "diabetes-research-connection",
+      "name": "Diabetes Research Connection",
+      "type": "Crowdfunding",
+      "sector": "Therapeutics",
+      "capital": "Non-dilutive",
+      "stage": "Idea",
+      "amount": "Varies (seed grants raised from donors per project)",
+      "geo": "US",
+      "region": "North America",
+      "focus": "Donor-funded seed projects on type 1 diabetes by early-career scientists",
+      "url": "https://diabetesresearchconnection.org",
+      "hq": "San Diego, CA, USA",
+      "blurb": "Non-profit crowdfunding site for type 1 diabetes research. Early-career scientists apply, projects are peer-reviewed, and donors pick which to fund. It reports about $4.1M distributed and published a 2025 annual report.",
+      "call": "Rolling"
+    },
+    {
       "id": "experiment-com",
       "name": "Experiment.com",
       "type": "Crowdfunding",
@@ -22672,6 +25952,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "fundinno",
+      "name": "FUNDINNO",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Japan",
+      "region": "Asia-Pacific",
+      "focus": "Japanese equity crowdfunding platform; includes medical and biotech issuers",
+      "url": "https://fundinno.com",
+      "hq": "Tokyo, Japan",
+      "blurb": "Equity crowdfunding platform reporting about ¥20B invested in total and roughly 90 offerings a year (to Oct 2025). Past issuers include cell-therapy developer Innovacell, which raised about ¥1.06B in Nov 2024.",
+      "call": "Rolling"
+    },
+    {
       "id": "netcapital",
       "name": "Netcapital",
       "type": "Crowdfunding",
@@ -22685,6 +25981,22 @@ window.CAPITAL_MAP = {
       "url": "https://netcapital.com",
       "hq": "Boston, MA",
       "blurb": "Reg CF funding portal for early-stage companies. In August 2026 the SEC filed a civil fraud complaint against parent Netcapital Inc. and five individuals; the allegations are not proven. Check the portal's status before you list.",
+      "call": "Rolling"
+    },
+    {
+      "id": "pledgeme",
+      "name": "PledgeMe",
+      "type": "Crowdfunding",
+      "sector": "Diagnostics & Devices",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "New Zealand",
+      "region": "Asia-Pacific",
+      "focus": "New Zealand crowdfunding platform with equity campaigns, including medtech",
+      "url": "https://pledgeme.co.nz",
+      "hq": "New Zealand",
+      "blurb": "New Zealand's first crowdfunding platform, running project, equity and lending campaigns since 2012. Funded equity campaigns shown on its site include medtech platform Veriphi (NZ$344,975 pledged) and CDA Health (NZ$1.5M).",
       "call": "Rolling"
     },
     {
@@ -22720,6 +26032,22 @@ window.CAPITAL_MAP = {
       "call": "Rolling"
     },
     {
+      "id": "sowefund",
+      "name": "Sowefund",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "France",
+      "region": "Europe",
+      "focus": "French co-investment crowdfunding platform; tech, impact and biotech raises",
+      "url": "https://sowefund.com",
+      "hq": "Paris, France",
+      "blurb": "Licensed crowdfunding platform reporting €185M+ raised across 150+ rounds. It co-led Anodine's €2.5M round with Grenoble Angels (Jan 2026) and in December 2026 listed a live raise for an industrial biotech company.",
+      "call": "Rolling"
+    },
+    {
       "id": "startengine",
       "name": "StartEngine",
       "type": "Crowdfunding",
@@ -22733,6 +26061,22 @@ window.CAPITAL_MAP = {
       "url": "https://www.startengine.com",
       "hq": "Los Angeles, CA",
       "blurb": "Equity crowdfunding platform enabling startups, including healthcare and biotech, to raise from the public plus secondary trading.",
+      "call": "Rolling"
+    },
+    {
+      "id": "startupxplore",
+      "name": "Startupxplore",
+      "type": "Crowdfunding",
+      "sector": "Cross-cutting / All Biotech",
+      "capital": "Equity",
+      "stage": "Seed",
+      "amount": "Varies",
+      "geo": "Spain",
+      "region": "Europe",
+      "focus": "Spanish syndicate investment platform regulated by CNMV; includes biotech raises",
+      "url": "https://startupxplore.com/en",
+      "hq": "Valencia, Spain",
+      "blurb": "Investment platform where members co-invest with lead investors; it reports €23M+ invested in 90+ operations. In December 2026 it listed an open early-stage raise for biotech company MATCH biosystems.",
       "call": "Rolling"
     },
     {
