@@ -62,7 +62,9 @@ from more than one region. The free-text `geo` field holds the detail, for examp
 Disease · Longevity & Aging · Global & Infectious Health · Biosecurity & Biodefense · Diagnostics &
 Devices · Genomics ·
 Platforms & Tools · Digital & Data / TechBio · Synbio & Biomanufacturing · Agtech & Food ·
-Climate & Industrial Bio · Cross-cutting / All Biotech. Sector is a soft theme tag that comes
+Climate & Industrial Bio · Cross-cutting / All Biotech · General (any field). Use
+`General (any field)` for a funder that is not bio-specific but takes biotech and science
+founders, for example a general accelerator or a builder fellowship. Sector is a soft theme tag that comes
 from each entry's focus text, so you can slice the map by area. A source has one main
 `sector`. The optional `sectors` array adds more, for example
 `sectors: ["Biosecurity & Biodefense"]` on a general fund that also backs biodefense

@@ -26,7 +26,7 @@
     "Diagnostics & Devices",
     "Genomics", "Platforms & Tools", "Digital & Data / TechBio",
     "Synbio & Biomanufacturing", "Agtech & Food", "Climate & Industrial Bio",
-    "Cross-cutting / All Biotech"
+    "Cross-cutting / All Biotech", "General (any field)"
   ];
   var CAPITALS = ["Non-dilutive", "Equity", "Convertible/SAFE", "Mixed"];
   var STAGES = ["Idea", "Pre-seed", "Pre-seed–Seed", "Seed"];
