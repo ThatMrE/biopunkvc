@@ -18,6 +18,7 @@ A fast, framework-free static site. Everything is plain HTML, CSS and JS, with n
 index.html          Landing page + the interactive Capital Map
 favicon.svg          Tab icon
 assets/styles.css    Styles (dark / neon-green / punk-pink brand)
+assets/segments.js   Deal level and funding amount rules (no DOM; also runs in Node)
 assets/data.js       THE DATA — the directory of funding sources (edit this to contribute)
 assets/app.js        Rendering, search, filtering, sorting, submit-form logic
 assets/og.png        Social preview image (Open Graph and Twitter)
@@ -66,6 +67,22 @@ separate axes: a "Pre-seed/Seed VC" can also be "Agtech & Food". The filter bar 
 Category and Sector visible and puts region, capital, stage, status and sort behind a
 "More filters" disclosure. Active filters appear as removable pills. The grid shows 60 cards
 at a time and a "Show more" button loads the next 60.
+
+**Deal level and funding amount:** the map has two more filters that come from the fields
+above, so an entry needs no new field. `assets/segments.js` holds the rules.
+
+- *Deal level* is a row of buttons: Grants & non-dilutive · Angel · Accelerator · Pre-seed ·
+  Seed. Angel/Syndicate, Crowdfunding and DeSci/DAO are "Angel". Accelerator,
+  Incubator/Lab Space and Venture Studio are "Accelerator". Grant categories with
+  `Non-dilutive` capital are "Grants". Each fund goes to "Pre-seed", "Seed" or both, from its
+  `stage`.
+- *Funding amount* reads the `amount` text, changes it to approximate US dollars and puts
+  the entry in each band that its range reaches: Under $50K · $50K–$250K · $250K–$1M ·
+  $1M–$5M · Over $5M. An entry with no published figure goes to "In-kind (no cash)" or
+  "Amount not published". Write `amount` as a figure for one recipient, for example
+  `$250K–$1M` or `Up to €50K`. The reader ignores fund sizes and programme totals.
+- To correct a derived value, add `level: "Seed"` (or a list) or `amountUsd: [250000, 1000000]`
+  to the entry.
 
 **Application status (`call`):** `Rolling` (apply anytime) · `Cohorts` (batch intake) ·
 `Recurring` (cyclical call/RFA) · `Closed` (dormant). Each card shows this state and the
