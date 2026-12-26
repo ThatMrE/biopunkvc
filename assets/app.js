@@ -2,6 +2,7 @@
    BIOPUNK — The Early-Stage Biotech Capital Map
    Vanilla JS: render + search + filter + sort + submit.
    Data lives in assets/data.js (window.CAPITAL_MAP).
+   Deal level and funding amount bands come from assets/segments.js.
    ============================================================ */
 (function () {
   "use strict";
@@ -31,8 +32,20 @@
   var STAGE_RANK = { "Idea": 0, "Pre-seed": 1, "Pre-seed–Seed": 2, "Seed": 3 };
   var CALLS = ["Rolling", "Cohorts", "Recurring", "Closed"];
 
+  // Deal level and funding amount come from assets/segments.js.
+  var SEG = window.CapitalSegments || null;
+  var LEVELS = SEG ? SEG.LEVELS : [];
+  var BANDS = SEG ? SEG.BANDS : [];
+  var BAND_LABEL = {};
+  BANDS.forEach(function (b) { BAND_LABEL[b.key] = b.label; });
+  SOURCES.forEach(function (s) {
+    s._levels = SEG ? SEG.levelsOf(s) : [];
+    s._bands = SEG ? SEG.bandsOf(s) : [];
+    s._range = SEG ? SEG.amountRange(s) : null;
+  });
+
   // ---- State ----
-  var state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", openOnly: false, sort: "type" };
+  var state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", level: "", band: "", openOnly: false, sort: "type" };
   var shown = PAGE;
   // which state keys are "advanced" (live in the collapsible panel)
   var ADVANCED = ["region", "capital", "stage", "call", "openOnly"];
@@ -60,6 +73,8 @@
   }
 
   function matches(item) {
+    if (state.level && item._levels.indexOf(state.level) === -1) return false;
+    if (state.band && item._bands.indexOf(state.band) === -1) return false;
     if (state.type && item.type !== state.type) return false;
     if (state.sector && item.sector !== state.sector) return false;
     if (state.region && item.region !== state.region) return false;
@@ -69,7 +84,8 @@
     if (state.openOnly && item.call === "Closed") return false;
     if (state.q) {
       var hay = (item.name + " " + item.focus + " " + item.sector + " " + item.geo + " " + (item.region || "") + " " +
-                 item.hq + " " + item.blurb + " " + item.type + " " + item.capital + " " + item.stage).toLowerCase();
+                 item.hq + " " + item.blurb + " " + item.type + " " + item.capital + " " + item.stage + " " +
+                 item._levels.join(" ") + " " + (item.amount || "")).toLowerCase();
       var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
       for (var i = 0; i < terms.length; i++) { if (hay.indexOf(terms[i]) === -1) return false; }
     }
@@ -81,6 +97,16 @@
     if (state.sort === "stage") {
       var d = (STAGE_RANK[a.stage] || 9) - (STAGE_RANK[b.stage] || 9);
       return d !== 0 ? d : a.name.localeCompare(b.name);
+    }
+    if (state.sort === "level") {
+      var la = LEVELS.indexOf(a._levels[0]), lb = LEVELS.indexOf(b._levels[0]);
+      return la !== lb ? la - lb : a.name.localeCompare(b.name);
+    }
+    if (state.sort === "amount-up" || state.sort === "amount-down") {
+      // Sources with no published amount go last in both directions.
+      if (!a._range || !b._range) return a._range ? -1 : b._range ? 1 : a.name.localeCompare(b.name);
+      var da = state.sort === "amount-up" ? a._range[0] - b._range[0] : b._range[1] - a._range[1];
+      return da !== 0 ? da : a.name.localeCompare(b.name);
     }
     if (state.sort === "sector") {
       var sa = SECTORS.indexOf(a.sector), sb = SECTORS.indexOf(b.sector);
@@ -105,6 +131,7 @@
       : esc(item.name);
     var meta = [];
     if (item.amount) meta.push('<span class="card-amount">' + esc(item.amount) + '</span>');
+    if (item._levels.length) meta.push('<span><b>Level</b> ' + esc(item._levels.join(" · ")) + '</span>');
     if (item.stage)  meta.push('<span><b>Stage</b> ' + esc(item.stage) + '</span>');
     if (item.geo)    meta.push('<span><b>Where</b> ' + esc(item.geo) + '</span>');
     if (item.sector) meta.push('<span><b>Sector</b> ' + esc(item.sector) + '</span>');
@@ -127,6 +154,8 @@
   // ---- Active-filter pills ----
   var PILL_DEFS = [
     { key: "q",        label: "Search",   get: function () { return state.q ? '“' + state.q + '”' : ""; }, clear: function () { state.q = ""; var s = $("#search"); if (s) s.value = ""; } },
+    { key: "level",    label: "Level",    get: function () { return state.level ? SEG.LEVEL_LABEL[state.level] : ""; }, clear: function () { state.level = ""; } },
+    { key: "band",     label: "Amount",   get: function () { return state.band ? BAND_LABEL[state.band] : ""; }, clear: function () { state.band = ""; sync("#f-band"); } },
     { key: "type",     label: "Category", get: function () { return state.type; },    clear: function () { state.type = ""; sync("#f-type"); } },
     { key: "sector",   label: "Sector",   get: function () { return state.sector; },  clear: function () { state.sector = ""; sync("#f-sector"); } },
     { key: "region",   label: "Region",   get: function () { return state.region; },  clear: function () { state.region = ""; sync("#f-region"); } },
@@ -180,7 +209,46 @@
   }
 
   // A filter change starts again from the first page. "Show more" does not.
-  function update() { shown = PAGE; renderPills(); render(); }
+  function update() { shown = PAGE; renderLevels(); renderPills(); render(); }
+
+  // ---- Deal-level chips ----
+  function renderLevels() {
+    var chips = document.querySelectorAll("#level-chips .chip");
+    for (var i = 0; i < chips.length; i++) {
+      chips[i].setAttribute("aria-pressed", String(chips[i].dataset.level === state.level));
+    }
+  }
+  function buildLevels() {
+    var wrap = $("#level-chips");
+    if (!wrap || !SEG) return;
+    var defs = [{ key: "", label: "All", n: SOURCES.length, hint: "Every source" }].concat(LEVELS.map(function (l) {
+      var n = 0;
+      for (var i = 0; i < SOURCES.length; i++) if (SOURCES[i]._levels.indexOf(l) !== -1) n++;
+      return { key: l, label: SEG.LEVEL_LABEL[l], n: n, hint: SEG.LEVEL_HINT[l] };
+    }));
+    defs.forEach(function (d) {
+      var b = el("button", "chip");
+      b.type = "button";
+      b.dataset.level = d.key;
+      b.title = d.hint;
+      b.innerHTML = esc(d.label) + ' <span class="cnt">' + d.n + '</span>';
+      b.addEventListener("click", function () { state.level = d.key; update(); });
+      wrap.appendChild(b);
+    });
+  }
+  function buildBands() {
+    var sel = $("#f-band");
+    if (!sel || !SEG) return;
+    sel.dataset.field = "band";
+    var html = '<option value="">Any amount</option>';
+    BANDS.forEach(function (b) {
+      var n = 0;
+      for (var i = 0; i < SOURCES.length; i++) if (SOURCES[i]._bands.indexOf(b.key) !== -1) n++;
+      if (n) html += '<option value="' + esc(b.key) + '">' + esc(b.label) + ' (' + n + ')</option>';
+    });
+    sel.innerHTML = html;
+    sel.addEventListener("change", function () { state.band = sel.value; update(); });
+  }
 
   // ---- Selects ----
   function fillSelect(sel, values, allLabel, labelFn) {
@@ -195,9 +263,9 @@
   }
 
   function clearAll() {
-    state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", openOnly: false, sort: state.sort };
+    state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", level: "", band: "", openOnly: false, sort: state.sort };
     ["#search"].forEach(function (s) { var e = $(s); if (e) e.value = ""; });
-    ["#f-type", "#f-sector", "#f-region", "#f-capital", "#f-stage", "#f-status"].forEach(sync);
+    ["#f-type", "#f-sector", "#f-region", "#f-capital", "#f-stage", "#f-status", "#f-band"].forEach(sync);
     var oo = $("#open-only"); if (oo) oo.checked = false;
     update();
   }
@@ -261,6 +329,9 @@
     var capSel  = $("#f-capital");  if (capSel)  { capSel.dataset.field = "capital";  fillSelect(capSel, CAPITALS, "Any capital type"); }
     var stgSel  = $("#f-stage");    if (stgSel)  { stgSel.dataset.field = "stage";    fillSelect(stgSel, STAGES, "Any stage"); }
     var calSel  = $("#f-status");   if (calSel)  { calSel.dataset.field = "call";     fillSelect(calSel, CALLS, "Any status", callLabel); }
+
+    buildLevels();
+    buildBands();
 
     var s = $("#search");
     if (s) {
