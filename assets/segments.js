@@ -4,8 +4,8 @@
    usable from Node (module.exports) for tests and data checks.
 
    Deal level: where a source sits on the path from a first grant
-   or angel cheque to a seed round. A source can sit on two steps.
-   Funding amount: the published cheque or award size, changed to
+   or angel check to a seed round. A source can sit on two steps.
+   Funding amount: the published check or award size, changed to
    approximate US dollars and put in a band. Rates are rough and
    are used only to choose a band.
 
@@ -54,7 +54,8 @@
     "SEK": 0.095, "NOK": 0.093, "DKK": 0.145, "PLN": 0.25, "CZK": 0.043,
     "AED": 0.272, "SAR": 0.267, "QAR": 0.275, "₪": 0.27, "ILS": 0.27, "NIS": 0.27,
     "CLP": 0.0011, "COP": 0.00025, "ARS": 0.001, "PEN": 0.27, "UYU": 0.025,
-    "ZAR": 0.055, "R": 0.055, "NGN": 0.00065, "₦": 0.00065, "KES": 0.0077, "KSh": 0.0077
+    "ZAR": 0.055, "R": 0.055, "MYR": 0.22, "RM": 0.22, "THB": 0.028, "IDR": 0.000062, "PHP": 0.017, "VND": 0.00004,
+    "MUR": 0.022, "RWF": 0.0007, "MAD": 0.1, "FCFA": 0.0017, "XOF": 0.0017, "XAF": 0.0017, "OMR": 2.6, "TRY": 0.024, "TL": 0.024, "NGN": 0.00065, "₦": 0.00065, "KES": 0.0077, "KSh": 0.0077
   };
   var UNITS = {
     "k": 1e3, "thousand": 1e3,
@@ -79,14 +80,14 @@
 
   // A number followed by one of these words is the size of a fund or a budget,
   // not what one company or person can get.
-  var NOT_A_CHEQUE = /^[^;.()]{0,40}?\b(fund(?!ing)|funds|pot|pots|purse|commitment|committed|target|budget|aum|under management|endowment|raised|close[d]?|vehicle|valuation|turnover|revenue|in total|total|approved|invested|per peer review|per review)\b/i;
+  var NOT_A_CHECK = /^[^;.()]{0,40}?\b(fund(?!ing)|funds|pot|pots|purse|commitment|committed|target|budget|aum|under management|endowment|raised|close[d]?|vehicle|valuation|turnover|revenue|in total|total|approved|invested|per peer review|per review)\b/i;
   // "$4M to 56 grantees", "A$30M across 69 projects": a total shared by many.
   var SHARED_BY_MANY = /^\+?\s*(?:to|across|among|between)\s+(?:about |over |more than |some )?\d/i;
   // "₩18,000/m² per month": a rent, not an award.
   var IS_A_RENT = /^\s?(?:\/|per )\s?(?:m²|m2|sq|bench|desk)/i;
-  var BEFORE_NOT_A_CHEQUE = /\b(fund of|funds of|budget of|pot of|pool of funds of|endowment of|turnover (?:under|of|below)|revenue (?:under|of|below)|raised|valued at|valuation of|investor tickets from|tickets from)\s*(?:about|around|over|up to|~)?\s*$/i;
+  var BEFORE_NOT_A_CHECK = /\b(fund of|budget of|pot of|pool of funds of|endowment of|turnover (?:under|of|below)|revenue (?:under|of|below)|raised|valued at|valuation of|investor tickets from|tickets from)\s*(?:about|around|over|up to|~)?\s*$/i;
   // A source whose amount is "Varies (...)" gets a band only when the note gives a
-  // size for one recipient, not a programme total.
+  // size for one recipient, not a program total.
   var PER_RECIPIENT = /typical|usually|generally|reported|received|per |each|up to|from |average|median|initial|first|cheque|check|ticket|awards? of|grants? of|range|between|about \S+ per|–/i;
   // Peso amounts are written with a code and a dollar sign: "CLP $15M".
   var PESO_RE = /\b(CLP|COP|ARS|MXN|PEN|UYU)\s?\$/g;
@@ -126,7 +127,7 @@
         }
       }
       var after = text.slice(end);
-      if (NOT_A_CHEQUE.test(after) || SHARED_BY_MANY.test(after) || IS_A_RENT.test(after) || BEFORE_NOT_A_CHEQUE.test(before)) continue;
+      if (NOT_A_CHECK.test(after) || SHARED_BY_MANY.test(after) || IS_A_RENT.test(after) || BEFORE_NOT_A_CHECK.test(before)) continue;
       // "₹15L–₹75L (~$18K–$90K)": the bracket already gives the dollar value.
       if (/\(\s*(?:[~≈]|about |approx\.? )\s*$/.test(before)) approx = approx.concat(vals);
       found = found.concat(vals);
@@ -137,12 +138,16 @@
     return [Math.min.apply(null, found), Math.max.apply(null, found)];
   }
 
-  var INKIND_RE = /^\s*(in-kind|in kind|no cash|non-cash|free\b|lab space|space\b|residency|mentoring|membership)/i;
+  // No figure, and the text describes support in kind: space, a bench, mentoring.
+  var INKIND_RE = /\b(in-kind|in kind|no cash|non-cash|equity-free program|free program|lab space|lab bench|lab access|bench space|wet labs?|wet-lab|rent-free|rental|residenc(?:y|ies)|membership|mentoring|golden ticket|co-working|coworking)/i;
 
   /** Keys of every band the source's published amount reaches. */
   function bandsOf(item) {
     var r = amountRange(item);
-    if (!r) return [INKIND_RE.test(String((item && item.amount) || "")) ? "inkind" : "na"];
+    if (!r) {
+      var text = String((item && item.amount) || "");
+      return [!/^\s*varies/i.test(text) && INKIND_RE.test(text) ? "inkind" : "na"];
+    }
     var out = [];
     for (var i = 0; i < BANDS.length; i++) {
       var b = BANDS[i];

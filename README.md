@@ -80,7 +80,7 @@ above, so an entry needs no new field. `assets/segments.js` holds the rules.
   the entry in each band that its range reaches: Under $50K · $50K–$250K · $250K–$1M ·
   $1M–$5M · Over $5M. An entry with no published figure goes to "In-kind (no cash)" or
   "Amount not published". Write `amount` as a figure for one recipient, for example
-  `$250K–$1M` or `Up to €50K`. The reader ignores fund sizes and programme totals.
+  `$250K–$1M` or `Up to €50K`. The reader ignores fund sizes and program totals.
 - To correct a derived value, add `level: "Seed"` (or a list) or `amountUsd: [250000, 1000000]`
   to the entry.
 
@@ -102,7 +102,9 @@ Two ways, both welcome:
    them before they reach the map.
 2. **Open a PR** — add or correct an object in `assets/data.js`, keeping it valid JS.
    Keep `blurb` to one honest sentence and prefer real, verifiable amounts (approximate
-   ranges are fine; use `"Varies"` when unknown).
+   ranges are fine; use `"Varies"` when unknown). Add `(reported)` when the figure comes
+   from a third party and `(example)` when it is one named deal or award. Write American
+   English (`program`, `check`, `center`); keep the spelling of proper names.
 
 ## Run locally
 
