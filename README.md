@@ -59,10 +59,16 @@ from more than one region. The free-text `geo` field holds the detail, for examp
 `US (Massachusetts)`.
 
 **Sectors (`sector`):** Therapeutics · Oncology & Immunology · Neuroscience · Rare & Genetic
-Disease · Longevity & Aging · Global & Infectious Health · Diagnostics & Devices · Genomics ·
+Disease · Longevity & Aging · Global & Infectious Health · Biosecurity & Biodefense · Diagnostics &
+Devices · Genomics ·
 Platforms & Tools · Digital & Data / TechBio · Synbio & Biomanufacturing · Agtech & Food ·
-Climate & Industrial Bio · Cross-cutting / All Biotech. Sector is a soft theme tag that comes
-from each entry's focus text, so you can slice the map by area. Category and Sector are
+Climate & Industrial Bio · Cross-cutting / All Biotech · General (any field). Use
+`General (any field)` for a funder that is not bio-specific but takes biotech and science
+founders, for example a general accelerator or a builder fellowship. Sector is a soft theme tag that comes
+from each entry's focus text, so you can slice the map by area. A source has one main
+`sector`. The optional `sectors` array adds more, for example
+`sectors: ["Biosecurity & Biodefense"]` on a general fund that also backs biodefense
+companies; the source then shows under each of those sector filters. Category and Sector are
 separate axes: a "Pre-seed/Seed VC" can also be "Agtech & Food". The filter bar keeps
 Category and Sector visible and puts region, capital, stage, status and sort behind a
 "More filters" disclosure. Active filters appear as removable pills. The grid shows 60 cards

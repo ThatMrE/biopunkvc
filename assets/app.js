@@ -22,10 +22,11 @@
   var PAGE = 60; // cards rendered per "Show more" step
   var SECTORS = [
     "Therapeutics", "Oncology & Immunology", "Neuroscience", "Rare & Genetic Disease",
-    "Longevity & Aging", "Global & Infectious Health", "Diagnostics & Devices",
+    "Longevity & Aging", "Global & Infectious Health", "Biosecurity & Biodefense",
+    "Diagnostics & Devices",
     "Genomics", "Platforms & Tools", "Digital & Data / TechBio",
     "Synbio & Biomanufacturing", "Agtech & Food", "Climate & Industrial Bio",
-    "Cross-cutting / All Biotech"
+    "Cross-cutting / All Biotech", "General (any field)"
   ];
   var CAPITALS = ["Non-dilutive", "Equity", "Convertible/SAFE", "Mixed"];
   var STAGES = ["Idea", "Pre-seed", "Pre-seed–Seed", "Seed"];
@@ -66,9 +67,16 @@
   function $(sel, root) { return (root || document).querySelector(sel); }
   function el(tag, cls) { var e = document.createElement(tag); if (cls) e.className = cls; return e; }
 
+  // A source has one main sector and can list more in the optional "sectors" field.
+  function inSector(item, sector) {
+    return item.sector === sector || (!!item.sectors && item.sectors.indexOf(sector) !== -1);
+  }
+
   function count(field, value) {
     var n = 0;
-    for (var i = 0; i < SOURCES.length; i++) if (SOURCES[i][field] === value) n++;
+    for (var i = 0; i < SOURCES.length; i++) {
+      if (field === "sector" ? inSector(SOURCES[i], value) : SOURCES[i][field] === value) n++;
+    }
     return n;
   }
 
@@ -76,14 +84,14 @@
     if (state.level && item._levels.indexOf(state.level) === -1) return false;
     if (state.band && item._bands.indexOf(state.band) === -1) return false;
     if (state.type && item.type !== state.type) return false;
-    if (state.sector && item.sector !== state.sector) return false;
+    if (state.sector && !inSector(item, state.sector)) return false;
     if (state.region && item.region !== state.region) return false;
     if (state.capital && item.capital !== state.capital) return false;
     if (state.stage && item.stage !== state.stage) return false;
     if (state.call && item.call !== state.call) return false;
     if (state.openOnly && item.call === "Closed") return false;
     if (state.q) {
-      var hay = (item.name + " " + item.focus + " " + item.sector + " " + item.geo + " " + (item.region || "") + " " +
+      var hay = (item.name + " " + item.focus + " " + item.sector + " " + (item.sectors || []).join(" ") + " " + item.geo + " " + (item.region || "") + " " +
                  item.hq + " " + item.blurb + " " + item.type + " " + item.capital + " " + item.stage + " " +
                  item._levels.join(" ") + " " + (item.amount || "")).toLowerCase();
       var terms = state.q.toLowerCase().split(/\s+/).filter(Boolean);
@@ -134,7 +142,7 @@
     if (item._levels.length) meta.push('<span><b>Level</b> ' + esc(item._levels.join(" · ")) + '</span>');
     if (item.stage)  meta.push('<span><b>Stage</b> ' + esc(item.stage) + '</span>');
     if (item.geo)    meta.push('<span><b>Where</b> ' + esc(item.geo) + '</span>');
-    if (item.sector) meta.push('<span><b>Sector</b> ' + esc(item.sector) + '</span>');
+    if (item.sector) meta.push('<span><b>Sector</b> ' + esc([item.sector].concat(item.sectors || []).join(" · ")) + '</span>');
 
     return '' +
       '<article class="card" data-type="' + esc(item.type) + '">' +
