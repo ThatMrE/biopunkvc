@@ -195,6 +195,18 @@ section { padding: 70px 0; }
   border-radius: 999px; min-width: 18px; height: 18px; display: inline-flex;
   align-items: center; justify-content: center; padding: 0 5px; font-family: var(--ff-head);
 }
+/* Deal level (grant to seed) and funding amount */
+.level-row { display: flex; align-items: center; gap: 10px; margin-top: 12px; }
+.level-label { font-family: var(--ff-head); font-size: 10.5px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--muted-2); white-space: nowrap; }
+.level-chips { display: flex; gap: 8px; flex: 1 1 auto; min-width: 0; overflow-x: auto; scrollbar-width: none; padding: 2px 0; }
+.level-chips::-webkit-scrollbar { display: none; }
+.level-chips .chip { white-space: nowrap; flex: 0 0 auto; }
+.level-row .select { flex: 0 0 auto; }
+@media (max-width: 780px) {
+  .level-row { flex-wrap: wrap; }
+  .level-chips { flex-basis: 100%; order: 2; flex-wrap: wrap; overflow: visible; }
+  .level-row .select { order: 3; width: 100%; }
+}
 .more-panel { display: flex; flex-wrap: wrap; gap: 10px; align-items: center; margin-top: 12px; padding-top: 14px; border-top: 1px solid var(--line); }
 /* display:flex above would otherwise win over the hidden attribute and keep the panel open */
 .more-panel[hidden] { display: none; }

@@ -76,7 +76,7 @@
       <div class="section-head">
         <span class="kicker">The Map</span>
         <h2>Find the <span class="accent">earliest capital</span> for your biotech</h2>
-        <p>Filter by what you're raising — a non-dilutive grant, a first equity check, a fellowship, a studio to build with. Search across every source.</p>
+        <p>Filter by what you're raising — a non-dilutive grant, a first equity check, a fellowship, a studio to build with. Pick a deal level from grant to seed, then a funding amount. Search across every source.</p>
       </div>
 
       <div class="controls" role="region" aria-label="Filter funding sources">
@@ -93,6 +93,12 @@
           </button>
         </div>
 
+        <div class="level-row">
+          <span class="level-label" id="level-label">Deal level</span>
+          <div class="level-chips" id="level-chips" role="group" aria-labelledby="level-label"><!-- chips injected by app.js --></div>
+          <select id="f-band" class="select" aria-label="Filter by funding amount"></select>
+        </div>
+
         <div class="more-panel" id="more-panel" hidden>
           <select id="f-region" class="select" aria-label="Filter by region"></select>
           <select id="f-capital" class="select" aria-label="Filter by capital type"></select>
@@ -104,6 +110,9 @@
             <option value="sector">Sort: by sector</option>
             <option value="az">Sort: A–Z</option>
             <option value="stage">Sort: by stage</option>
+            <option value="level">Sort: by deal level</option>
+            <option value="amount-up">Sort: amount, smallest first</option>
+            <option value="amount-down">Sort: amount, largest first</option>
           </select>
         </div>
 
@@ -265,6 +274,7 @@
   </form>
 
   <script src="/assets/data.js"></script>
+  <script src="/assets/segments.js"></script>
   <script src="/assets/app.js" defer></script>
 </body>
 </html>
