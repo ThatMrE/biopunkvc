@@ -120,9 +120,15 @@
 
         <div class="controls-foot">
           <span class="result-count" id="result-count" aria-live="polite"></span>
+          <button class="random-btn" id="random" type="button" title="Show one source at random from the current results">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
+            Random source
+          </button>
           <button class="clear-btn" id="clear" type="button">Clear all</button>
         </div>
       </div>
+
+      <div class="random-pick hidden" id="random-pick" aria-live="polite"><!-- random source injected by app.js --></div>
 
       <div class="grid" id="grid" aria-live="polite"><!-- cards injected by app.js --></div>
     </div>
