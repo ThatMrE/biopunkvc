@@ -111,6 +111,9 @@ Two ways, both welcome:
    ranges are fine; use `"Varies"` when unknown). Add `(reported)` when the figure comes
    from a third party and `(example)` when it is one named deal or award. Write American
    English (`program`, `check`, `center`); keep the spelling of proper names.
+   After you change a file in `assets/`, run
+   `python3 .github/checks/check_asset_version.py --write`. It updates the version on the
+   asset links in `index.html`. A check on the PR fails if the version is not current.
 
 ## Run locally
 
@@ -122,8 +125,10 @@ python3 -m http.server 8099    # then open http://127.0.0.1:8099
 
 ## Deploy
 
-Push to `main`. Netlify serves the repo root verbatim, and the map stays current because
-`assets/data.js` carries a no-cache header. `DEPLOYMENT.md` covers the domain, the caching
+Push to `main`. Netlify serves the repo root verbatim. The CDN in front of the site keeps
+`/assets` files for some hours, so `index.html` loads each asset with a version
+(`?v=...`) that is a hash of the asset files. A new deploy has a new version, and
+visitors get the new files at once. `DEPLOYMENT.md` covers the domain, the caching
 rules and the form setup.
 
 ## License
