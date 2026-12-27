@@ -8,7 +8,7 @@ prizes, and crowdfunding.
 Biopunk is a **resource, not a fund.** The investing happens at
 [haus.fund](https://haus.fund). The ecosystem hub is
 [biopunk.community](https://biopunk.community), and the wider house is
-[biopunk.house](https://biopunk.house).
+[haus.fund](https://haus.fund).
 
 ## What is here
 
