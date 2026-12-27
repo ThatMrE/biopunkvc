@@ -90,6 +90,9 @@ a:hover { color: var(--pink); text-shadow: 0 0 10px rgba(255, 51, 102, .5); }
 .nav-links a { color: var(--muted); font-size: 14px; font-weight: 500; }
 .nav-links a:hover { color: var(--green); text-shadow: none; }
 .nav-links .button { padding: 9px 18px; font-size: 14px; }
+/* ".nav-links a" is more specific than ".button", so set the button text color here. */
+.nav-links a.button { color: #071b12; font-weight: 600; }
+.nav-links a.button:hover { color: var(--green); }
 @media (max-width: 780px) { .nav-links a:not(.button) { display: none; } }
 
 @keyframes pulse { 0%,100% { opacity: 1; } 50% { opacity: .45; } }
@@ -230,6 +233,34 @@ section { padding: 70px 0; }
 .result-count b { color: var(--green); font-family: var(--ff-head); }
 .open-toggle { display: inline-flex; align-items: center; gap: 8px; font-size: 13px; color: var(--muted); cursor: pointer; user-select: none; }
 .open-toggle input { accent-color: var(--green); width: 15px; height: 15px; cursor: pointer; }
+.random-btn {
+  display: inline-flex; align-items: center; gap: 8px;
+  background: var(--bg-3); border: 1px solid rgba(0,255,136,.45); color: var(--green);
+  border-radius: var(--radius-sm); padding: 8px 14px;
+  font-family: var(--ff-head); font-size: 14px; font-weight: 600; cursor: pointer; white-space: nowrap; transition: all .18s ease;
+}
+.random-btn:hover { background: rgba(0,255,136,.1); border-color: var(--green); }
+.random-btn:disabled { opacity: .45; cursor: not-allowed; }
+.random-btn svg { width: 16px; height: 16px; }
+.random-pick {
+  margin-bottom: 18px; padding: 14px; border: 1px solid rgba(0,255,136,.45); border-radius: var(--radius);
+  background: rgba(0,255,136,.05); box-shadow: 0 0 26px rgba(0,255,136,.12); scroll-margin-top: 84px;
+}
+.random-pick .card { max-width: 720px; }
+.random-head { display: flex; align-items: center; justify-content: space-between; gap: 12px; flex-wrap: wrap; margin-bottom: 12px; }
+.random-title { font-family: var(--ff-head); font-weight: 700; color: var(--green); font-size: 15px; }
+.random-of { color: var(--muted); font-weight: 500; font-size: 13px; margin-left: 8px; }
+.random-actions { display: inline-flex; align-items: center; gap: 8px; }
+.random-again {
+  background: var(--green); color: #071b12; border: 1px solid var(--green); border-radius: var(--radius-sm);
+  padding: 7px 14px; font-family: var(--ff-head); font-size: 13px; font-weight: 600; cursor: pointer;
+}
+.random-again:hover { background: transparent; color: var(--green); }
+.random-close {
+  background: none; border: 1px solid var(--line); color: var(--muted); border-radius: var(--radius-sm);
+  width: 32px; height: 32px; font-size: 18px; line-height: 1; cursor: pointer;
+}
+.random-close:hover { color: #fff; border-color: var(--muted-2); }
 .clear-btn { background: none; border: none; color: var(--pink); font-size: 13px; cursor: pointer; font-family: var(--ff-head); }
 .clear-btn:hover { text-decoration: underline; }
 

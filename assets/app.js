@@ -200,6 +200,7 @@
   function render() {
     var list = SOURCES.filter(matches).sort(sortItems);
     countEl.innerHTML = '<b>' + list.length + '</b> of ' + SOURCES.length + ' sources';
+    var rnd = $("#random"); if (rnd) rnd.disabled = !list.length;
     if (!list.length) {
       gridEl.innerHTML = '<div class="empty"><h3>No matches</h3><p>Try clearing a filter or broadening your search.</p></div>';
       return;
@@ -216,8 +217,42 @@
     if (btn) btn.addEventListener("click", function () { shown += PAGE; render(); });
   }
 
+  // ---- Random source ----
+  // Shows one source, picked at random from the current results, above the grid.
+  var lastPick = null;
+  function closeRandom() {
+    var box = $("#random-pick");
+    if (box) { box.classList.add("hidden"); box.innerHTML = ""; }
+  }
+  function showRandom() {
+    var box = $("#random-pick");
+    if (!box) return;
+    var list = SOURCES.filter(matches);
+    if (!list.length) { closeRandom(); return; }
+    var pick = list[Math.floor(Math.random() * list.length)];
+    // Do not show the same source two times in a row when there is a choice.
+    for (var tries = 0; tries < 5 && list.length > 1 && pick === lastPick; tries++) {
+      pick = list[Math.floor(Math.random() * list.length)];
+    }
+    lastPick = pick;
+    box.innerHTML =
+      '<div class="random-head">' +
+        '<span class="random-title">Random pick <span class="random-of">1 of ' + list.length +
+          (list.length === SOURCES.length ? '' : ' matching') + ' sources</span></span>' +
+        '<span class="random-actions">' +
+          '<button type="button" class="random-again" id="random-again">Roll again</button>' +
+          '<button type="button" class="random-close" id="random-close" aria-label="Close random pick">×</button>' +
+        '</span>' +
+      '</div>' + cardHTML(pick);
+    box.classList.remove("hidden");
+    $("#random-again").addEventListener("click", function () { showRandom(); var b = $("#random-again"); if (b) b.focus(); });
+    $("#random-close").addEventListener("click", function () { closeRandom(); var b = $("#random"); if (b) b.focus(); });
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (box.scrollIntoView) box.scrollIntoView({ block: "nearest", behavior: calm ? "auto" : "smooth" });
+  }
+
   // A filter change starts again from the first page. "Show more" does not.
-  function update() { shown = PAGE; renderLevels(); renderPills(); render(); }
+  function update() { shown = PAGE; closeRandom(); renderLevels(); renderPills(); render(); }
 
   // ---- Deal-level chips ----
   function renderLevels() {
@@ -359,6 +394,7 @@
     var sortSel = $("#f-sort"); if (sortSel) sortSel.addEventListener("change", function () { state.sort = sortSel.value; shown = PAGE; render(); });
     var openOnly = $("#open-only"); if (openOnly) openOnly.addEventListener("change", function () { state.openOnly = openOnly.checked; update(); });
     var clr = $("#clear"); if (clr) clr.addEventListener("click", clearAll);
+    var rndBtn = $("#random"); if (rndBtn) rndBtn.addEventListener("click", showRandom);
 
     // More-filters disclosure
     var moreBtn = $("#more-toggle"), morePanel = $("#more-panel");
