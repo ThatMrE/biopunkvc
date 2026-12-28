@@ -1,8 +1,9 @@
 name: Checks
 
-# Guards the two things that actually break a static site: a local link or
-# asset that stops resolving, and prose drifting back out of Simplified
-# Technical English. Both checks are stdlib Python, no network, no deps.
+# Guards the things that actually break a static site: a local link or
+# asset that stops resolving, an asset version that is out of date, and prose
+# drifting back out of Simplified Technical English. All checks are stdlib
+# Python, no network, no deps.
 on:
   push:
     branches: [main]
@@ -19,6 +20,15 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - run: python3 .github/checks/check_links.py
+
+  asset-version:
+    name: Asset version is current
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      # The CDN keeps /assets files for hours. index.html loads them with a
+      # version that is a hash of their contents, so a deploy is seen at once.
+      - run: python3 .github/checks/check_asset_version.py
 
   prose:
     name: Prose stays in STE
