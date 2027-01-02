@@ -6,6 +6,7 @@
   <meta name="description" content="The Early-Stage Biotech Capital Map — a continuously updated, open directory of the earliest financing for biotech founders: grants, accelerators, pre-seed & seed VCs, venture studios, fellowships, angels, prizes, and non-dilutive capital." />
   <meta name="keywords" content="biotech funding, early-stage biotech, pre-seed biotech, seed biotech, biotech grants, SBIR, biotech accelerators, venture studios, non-dilutive, life science VC, biotech fellowships, capital map" />
   <meta name="author" content="Biopunk" />
+  <meta name="theme-color" content="#0A0A0A" />
 
   <!-- Open Graph -->
   <meta property="og:title" content="Biopunk — The Early-Stage Biotech Capital Map" />
@@ -13,7 +14,9 @@
   <meta property="og:type" content="website" />
   <meta property="og:url" content="https://biopunkvc.com/" />
   <meta property="og:site_name" content="Biopunk" />
+  <meta property="og:locale" content="en_US" />
   <meta property="og:image" content="https://biopunkvc.com/assets/og.png" />
+  <meta property="og:image:type" content="image/png" />
   <meta property="og:image:width" content="1200" />
   <meta property="og:image:height" content="630" />
   <meta property="og:image:alt" content="Biopunk — The Early-Stage Biotech Capital Map" />
@@ -32,9 +35,12 @@
 
   <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
 
-  <link rel="stylesheet" href="/assets/styles.css?v=6b12c2921c" />
+  <link rel="preload" href="/assets/map-preview.webp?v=97915892e2" as="image" type="image/webp" />
+  <link rel="preload" href="/assets/data.js?v=97915892e2" as="script" />
+  <link rel="stylesheet" href="/assets/styles.css?v=97915892e2" />
 </head>
 <body>
+  <a class="skip-link" href="#main">Skip to content</a>
 
   <!-- ===== Nav ===== -->
   <header class="nav">
@@ -49,6 +55,7 @@
     </div>
   </header>
 
+  <main id="main">
   <!-- ===== Hero ===== -->
   <section class="hero">
     <div class="container hero-inner">
@@ -60,7 +67,26 @@
         <a href="#map" class="button">Explore the map ↓</a>
         <a href="#submit" class="button button-secondary">Add a funding source</a>
       </div>
+    </div>
 
+    <figure class="hero-preview container">
+      <a href="#map">
+        <picture>
+          <source srcset="/assets/map-preview.webp?v=97915892e2" type="image/webp" />
+          <img
+            src="/assets/map-preview.png?v=97915892e2"
+            width="1600"
+            height="1140"
+            alt="Preview of the Biopunk Capital Map with search, deal-level filters, and funding source cards."
+            fetchpriority="high"
+            decoding="async"
+          />
+        </picture>
+      </a>
+      <figcaption>Search, filter, and open any source on the Capital Map.</figcaption>
+    </figure>
+
+    <div class="container hero-inner">
       <div class="hero-stats" role="list">
         <div class="cell" role="listitem"><div class="num" id="stat-total">—</div><div class="lbl">Funding sources</div></div>
         <div class="cell" role="listitem"><div class="num" id="stat-nondil">—</div><div class="lbl">Non-dilutive</div></div>
@@ -83,10 +109,14 @@
         <div class="search-row">
           <div class="search-box">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3"/></svg>
-            <input id="search" type="search" placeholder="Search every source — name, focus, geography…" aria-label="Search funding sources" />
+            <input id="search" type="search" placeholder="Search every source — name, focus, geography…" aria-label="Search funding sources" disabled />
           </div>
-          <select id="f-type" class="select" aria-label="Filter by category"></select>
-          <select id="f-sector" class="select" aria-label="Filter by sector"></select>
+          <select id="f-type" class="select" aria-label="Filter by category" disabled>
+            <option value="">All categories</option>
+          </select>
+          <select id="f-sector" class="select" aria-label="Filter by sector" disabled>
+            <option value="">All sectors</option>
+          </select>
           <button id="more-toggle" class="more-btn" type="button" aria-expanded="false" aria-controls="more-panel">
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 5h18M6 12h12M10 19h4"/></svg>
             More filters <span id="more-count" class="more-count hidden"></span>
@@ -96,16 +126,26 @@
         <div class="level-row">
           <span class="level-label" id="level-label">Deal level</span>
           <div class="level-chips" id="level-chips" role="group" aria-labelledby="level-label"><!-- chips injected by app.js --></div>
-          <select id="f-band" class="select" aria-label="Filter by funding amount"></select>
+          <select id="f-band" class="select" aria-label="Filter by funding amount" disabled>
+            <option value="">Any amount</option>
+          </select>
         </div>
 
         <div class="more-panel" id="more-panel" hidden>
-          <select id="f-region" class="select" aria-label="Filter by region"></select>
-          <select id="f-capital" class="select" aria-label="Filter by capital type"></select>
-          <select id="f-stage" class="select" aria-label="Filter by stage"></select>
-          <select id="f-status" class="select" aria-label="Filter by application status"></select>
-          <label class="open-toggle"><input type="checkbox" id="open-only" /> Accepting applications only</label>
-          <select id="f-sort" class="select" aria-label="Sort">
+          <select id="f-region" class="select" aria-label="Filter by region" disabled>
+            <option value="">Any region</option>
+          </select>
+          <select id="f-capital" class="select" aria-label="Filter by capital type" disabled>
+            <option value="">Any capital type</option>
+          </select>
+          <select id="f-stage" class="select" aria-label="Filter by stage" disabled>
+            <option value="">Any stage</option>
+          </select>
+          <select id="f-status" class="select" aria-label="Filter by application status" disabled>
+            <option value="">Any status</option>
+          </select>
+          <label class="open-toggle"><input type="checkbox" id="open-only" disabled /> Accepting applications only</label>
+          <select id="f-sort" class="select" aria-label="Sort" disabled>
             <option value="type">Sort: by category</option>
             <option value="sector">Sort: by sector</option>
             <option value="az">Sort: A–Z</option>
@@ -119,18 +159,29 @@
         <div class="active-pills hidden" id="active-pills" aria-label="Active filters"></div>
 
         <div class="controls-foot">
-          <span class="result-count" id="result-count" aria-live="polite"></span>
-          <button class="random-btn" id="random" type="button" title="Show one source at random from the current results">
+          <span class="result-count" id="result-count" aria-live="polite">Loading funding sources</span>
+          <button class="random-btn" id="random" type="button" title="Show one source at random from the current results" disabled>
             <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="4"/><circle cx="8.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="15.5" cy="8.5" r="1.2" fill="currentColor"/><circle cx="8.5" cy="15.5" r="1.2" fill="currentColor"/><circle cx="12" cy="12" r="1.2" fill="currentColor"/></svg>
             Random source
           </button>
-          <button class="clear-btn" id="clear" type="button">Clear all</button>
+          <button class="clear-btn" id="clear" type="button" disabled>Clear all</button>
         </div>
       </div>
 
       <div class="random-pick hidden" id="random-pick" aria-live="polite"><!-- random source injected by app.js --></div>
 
-      <div class="grid" id="grid" aria-live="polite"><!-- cards injected by app.js --></div>
+      <noscript>
+        <p class="map-status">Turn on JavaScript to search and filter the Capital Map. The preview above shows the directory.</p>
+      </noscript>
+
+      <div class="grid" id="grid" aria-live="polite" aria-busy="true">
+        <div class="skeleton-card" aria-hidden="true"></div>
+        <div class="skeleton-card" aria-hidden="true"></div>
+        <div class="skeleton-card" aria-hidden="true"></div>
+        <div class="skeleton-card" aria-hidden="true"></div>
+        <div class="skeleton-card" aria-hidden="true"></div>
+        <div class="skeleton-card" aria-hidden="true"></div>
+      </div>
     </div>
   </section>
 
@@ -254,6 +305,7 @@
       </div>
     </div>
   </section>
+  </main>
 
   <!-- ===== Footer ===== -->
   <footer>
@@ -279,8 +331,7 @@
     <textarea name="source-blurb"></textarea><input name="submitter-email" />
   </form>
 
-  <script src="/assets/data.js?v=6b12c2921c"></script>
-  <script src="/assets/segments.js?v=6b12c2921c"></script>
-  <script src="/assets/app.js?v=6b12c2921c" defer></script>
+  <script src="/assets/segments.js?v=97915892e2" defer></script>
+  <script src="/assets/app.js?v=97915892e2" defer></script>
 </body>
 </html>

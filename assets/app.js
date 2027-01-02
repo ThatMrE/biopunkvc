@@ -7,8 +7,9 @@
 (function () {
   "use strict";
 
-  var MAP = window.CAPITAL_MAP || { sources: [], updated: "" };
-  var SOURCES = Array.isArray(MAP.sources) ? MAP.sources.slice() : [];
+  var MAP = { sources: [], updated: "" };
+  var SOURCES = [];
+  var dataReady = false;
 
   var TYPES = [
     "Accelerator", "Incubator/Lab Space", "Pre-seed/Seed VC", "Corporate VC", "Venture Studio",
@@ -39,11 +40,14 @@
   var BANDS = SEG ? SEG.BANDS : [];
   var BAND_LABEL = {};
   BANDS.forEach(function (b) { BAND_LABEL[b.key] = b.label; });
-  SOURCES.forEach(function (s) {
-    s._levels = SEG ? SEG.levelsOf(s) : [];
-    s._bands = SEG ? SEG.bandsOf(s) : [];
-    s._range = SEG ? SEG.amountRange(s) : null;
-  });
+
+  function annotateSources() {
+    SOURCES.forEach(function (s) {
+      s._levels = SEG ? SEG.levelsOf(s) : [];
+      s._bands = SEG ? SEG.bandsOf(s) : [];
+      s._range = SEG ? SEG.amountRange(s) : null;
+    });
+  }
 
   // ---- State ----
   var state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", level: "", band: "", openOnly: false, sort: "type" };
@@ -198,6 +202,7 @@
   }
 
   function render() {
+    if (!dataReady) return;
     var list = SOURCES.filter(matches).sort(sortItems);
     countEl.innerHTML = '<b>' + list.length + '</b> of ' + SOURCES.length + ' sources';
     var rnd = $("#random"); if (rnd) rnd.disabled = !list.length;
@@ -225,6 +230,7 @@
     if (box) { box.classList.add("hidden"); box.innerHTML = ""; }
   }
   function showRandom() {
+    if (!dataReady) return;
     var box = $("#random-pick");
     if (!box) return;
     var list = SOURCES.filter(matches);
@@ -252,7 +258,10 @@
   }
 
   // A filter change starts again from the first page. "Show more" does not.
-  function update() { shown = PAGE; closeRandom(); renderLevels(); renderPills(); render(); }
+  function update() {
+    if (!dataReady) return;
+    shown = PAGE; closeRandom(); renderLevels(); renderPills(); render();
+  }
 
   // ---- Deal-level chips ----
   function renderLevels() {
@@ -306,6 +315,7 @@
   }
 
   function clearAll() {
+    if (!dataReady) return;
     state = { q: "", type: "", sector: "", region: "", capital: "", stage: "", call: "", level: "", band: "", openOnly: false, sort: state.sort };
     ["#search"].forEach(function (s) { var e = $(s); if (e) e.value = ""; });
     ["#f-type", "#f-sector", "#f-region", "#f-capital", "#f-stage", "#f-status", "#f-band"].forEach(sync);
@@ -346,7 +356,8 @@
 
   // ---- Reveal on scroll ----
   function wireReveal() {
-    if (!("IntersectionObserver" in window)) {
+    var calm = window.matchMedia && window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    if (calm || !("IntersectionObserver" in window)) {
       document.querySelectorAll(".reveal").forEach(function (n) { n.classList.add("visible"); });
       return;
     }
@@ -356,10 +367,52 @@
     document.querySelectorAll(".reveal").forEach(function (n) { io.observe(n); });
   }
 
-  // ---- Boot ----
-  function boot() {
-    gridEl = $("#grid");
-    countEl = $("#result-count");
+  function setControlsEnabled(on) {
+    ["#search", "#f-type", "#f-sector", "#f-band", "#f-region", "#f-capital", "#f-stage", "#f-status", "#f-sort", "#open-only", "#clear", "#random"].forEach(function (sel) {
+      var node = $(sel);
+      if (node) node.disabled = !on;
+    });
+  }
+
+  function dataScriptSrc() {
+    var preload = document.querySelector('link[rel="preload"][as="script"][href*="data.js"]');
+    return preload ? preload.getAttribute("href") : "/assets/data.js";
+  }
+
+  function loadDataset() {
+    if (window.CAPITAL_MAP && Array.isArray(window.CAPITAL_MAP.sources)) {
+      return Promise.resolve();
+    }
+    return new Promise(function (resolve, reject) {
+      var existing = document.querySelector("script[data-capital-map]");
+      if (existing) {
+        existing.addEventListener("load", function () { resolve(); });
+        existing.addEventListener("error", function () { reject(new Error("data")); });
+        return;
+      }
+      var script = document.createElement("script");
+      script.src = dataScriptSrc();
+      script.async = true;
+      script.dataset.capitalMap = "1";
+      script.onload = function () { resolve(); };
+      script.onerror = function () { reject(new Error("data")); };
+      document.head.appendChild(script);
+    });
+  }
+
+  function showLoadError() {
+    if (gridEl) {
+      gridEl.setAttribute("aria-busy", "false");
+      gridEl.innerHTML = '<div class="empty"><h3>Could not load the map</h3><p>Refresh the page to try again.</p></div>';
+    }
+    if (countEl) countEl.textContent = "Could not load funding sources";
+  }
+
+  function hydrateMap() {
+    MAP = window.CAPITAL_MAP || { sources: [], updated: "" };
+    SOURCES = Array.isArray(MAP.sources) ? MAP.sources.slice() : [];
+    annotateSources();
+    dataReady = true;
 
     var upd = $("#updated-date"); if (upd && MAP.updated) upd.textContent = MAP.updated;
     var total = $("#stat-total"); if (total) total.textContent = SOURCES.length;
@@ -377,8 +430,35 @@
     buildBands();
 
     var s = $("#search");
+    if (s) s.placeholder = "Search " + SOURCES.length + " sources — name, focus, geography…";
+
+    if (gridEl) gridEl.setAttribute("aria-busy", "false");
+    setControlsEnabled(true);
+    update();
+  }
+
+  function afterFirstPaint(fn) {
+    if (window.requestAnimationFrame) {
+      requestAnimationFrame(function () { requestAnimationFrame(fn); });
+    } else {
+      setTimeout(fn, 0);
+    }
+  }
+
+  // ---- Boot ----
+  function boot() {
+    gridEl = $("#grid");
+    countEl = $("#result-count");
+
+    var typeSel = $("#f-type");
+    var secSel  = $("#f-sector");
+    var regSel  = $("#f-region");
+    var capSel  = $("#f-capital");
+    var stgSel  = $("#f-stage");
+    var calSel  = $("#f-status");
+
+    var s = $("#search");
     if (s) {
-      s.placeholder = "Search " + SOURCES.length + " sources — name, focus, geography…";
       var t = null;
       s.addEventListener("input", function () {
         clearTimeout(t);
@@ -391,7 +471,7 @@
     if (capSel)  capSel.addEventListener("change", function () { state.capital = capSel.value; update(); });
     if (stgSel)  stgSel.addEventListener("change", function () { state.stage = stgSel.value; update(); });
     if (calSel)  calSel.addEventListener("change", function () { state.call = calSel.value; update(); });
-    var sortSel = $("#f-sort"); if (sortSel) sortSel.addEventListener("change", function () { state.sort = sortSel.value; shown = PAGE; render(); });
+    var sortSel = $("#f-sort"); if (sortSel) sortSel.addEventListener("change", function () { if (!dataReady) return; state.sort = sortSel.value; shown = PAGE; render(); });
     var openOnly = $("#open-only"); if (openOnly) openOnly.addEventListener("change", function () { state.openOnly = openOnly.checked; update(); });
     var clr = $("#clear"); if (clr) clr.addEventListener("click", clearAll);
     var rndBtn = $("#random"); if (rndBtn) rndBtn.addEventListener("click", showRandom);
@@ -406,10 +486,13 @@
       });
     }
 
-    update();
     wireForm();
     wireReveal();
     var y = document.getElementById("year"); if (y) y.textContent = "2026";
+
+    afterFirstPaint(function () {
+      loadDataset().then(hydrateMap).catch(showLoadError);
+    });
   }
 
   if (document.readyState === "loading") document.addEventListener("DOMContentLoaded", boot);
