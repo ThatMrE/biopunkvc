@@ -21,6 +21,7 @@ assets/styles.css    Styles (dark / neon-green / punk-pink brand)
 assets/segments.js   Deal level and funding amount rules (no DOM; also runs in Node)
 assets/data.js       THE DATA — the directory of funding sources (edit this to contribute)
 assets/app.js        Rendering, search, filtering, sorting, submit-form logic
+assets/map-preview.webp  Static Capital Map preview for first paint (PNG fallback beside it)
 assets/og.png        Social preview image (Open Graph and Twitter)
 netlify.toml         Netlify config (www→apex redirect, headers, no-cache for data.js)
 _redirects           www→apex redirect
@@ -96,8 +97,9 @@ filter bar accepts it, so a founder can find what is **open to apply to** right 
 deadlines shift, so `call` holds these durable states rather than hard dates. Always
 follow the source's link for the current window.
 
-The site reads this file directly. The counts, filters and category chips all derive
-from the data, so one new entry updates everything.
+The page paints the hero, filters and a static preview first. `assets/app.js` then
+loads `assets/data.js` and fills the counts, filters and cards. One new entry still
+updates everything.
 
 ## Contribute a funding source
 

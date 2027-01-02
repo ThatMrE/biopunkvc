@@ -15,7 +15,10 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parents[2]
-ASSETS = ["assets/styles.css", "assets/data.js", "assets/segments.js", "assets/app.js"]
+ASSETS = [
+    "assets/styles.css", "assets/data.js", "assets/segments.js", "assets/app.js",
+    "assets/map-preview.webp", "assets/map-preview.png",
+]
 PAGE = ROOT / "index.html"
 
 
